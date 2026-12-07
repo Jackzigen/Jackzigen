@@ -41,3 +41,7 @@ iOS · Python backend · AI agent development — **Jason** · zigenhan@gmail.co
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jackzigen&show_icons=true&theme=default&count_private=true&include_all_commits=true" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jackzigen&layout=compact&langs_count=8&exclude_repo=LeetCode,Algorithms-and-data-structures" />
 </a>
+
+<!-- agy-stats:begin -->
+> 📊 **Live stats** (2026-12-07 15:20 UTC): **67** commits · **79** PRs · **13** reviews · **1** issues · 53 repos · 14★ on own repos · 6 followers
+<!-- agy-stats:end -->
