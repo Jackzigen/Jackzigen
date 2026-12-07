@@ -18,18 +18,23 @@
 
 ## Open-source contributions
 
-**26 merged PRs + 9 in review across 7 major repos (39k–478k stars).** All found, root-caused, fixed and tested by me — no drive-by typo fixes.
+**30 merged PRs + 8 in review across 9 major repos (39k–478k stars).** All found, root-caused, fixed and tested by me — no drive-by typo fixes.
 
 | Repo | Stars | Merged PRs | In review |
 |---|---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | 39k | **24** — data loaders, backtest engine, agent runtime, grounding/eval fixes | 1 |
-| [rea](https://github.com/morluto/rea) | 478k | 1 — config persistence (first merged PR, Nov 2026) | 1 |
+| [OpenIDEA](https://github.com/l0ng-ai/openidea) | new | **3** — Maven OS-profile deactivation, session import fixes (2 merged Dec 6–7) | — |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 83k | 1 — video path bugfix | — |
+| [rea](https://github.com/morluto/rea) | 478k | 1 — config persistence | 2 |
+| [pinky](https://github.com/DIYgod/pinky) (DIYgod) | new | **1** — iOS accessibility session leak (home-screen 90% CPU fix, merged Dec 6) | — |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124k | — | 5 |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 149k | — | 1 |
 | [litellm](https://github.com/BerriAI/litellm) | 64k | — | 1 |
+| [bowel](https://github.com/21stware/bowel) (21stware) | new | — | 1 |
 
 **Latest (Oct–Nov 2026):** 10 issues tackled for [magpie](https://github.com/yetone/magpie) (41k★ desktop AI gateway) — 5 tested fix branches (tray i18n, hit-rate precision, a hanging test, reasoning-token accounting, a pre-start click race) plus 5 deep root-cause analyses posted to issue threads (gateway smart-routing stickiness, Windows orphan processes, per-platform path display, multi-device sync losing model picks), each referencing exact source lines on current main.
+
+**Latest (Dec 2026):** 3-day sprint on [OpenIDEA](https://github.com/l0ng-ai/openidea) (Antigravity-style Rust+Tauri IDE) — 3 merged PRs including a Maven OS-profile deactivation fix and an iOS accessibility session-leak fix merged into [pinky](https://github.com/DIYgod/pinky) (DIYgod) within 6 hours of filing. Also shipped 4 new open-source tools: [agy-guard](https://github.com/Jackzigen/agy-guard) (Antigravity session watchdog), [redgreen](https://github.com/Jackzigen/redgreen) (red/green proof verifier for bugfix PRs, Go), [assertguard](https://github.com/Jackzigen/assertguard) (AST-level AI-test-cheating detector, Rust, 0/50 false positives on real-PR replay), [agy-doctor](https://github.com/Jackzigen/agy-doctor) (China-region access diagnosis skill), and [agy-relay](https://github.com/Jackzigen/agy-relay) (quota-failover relay to official backup engines).
 
 Previously: iOS engineer on apps that served tens of millions of users (fitness, fintech).
 
