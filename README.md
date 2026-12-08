@@ -18,7 +18,7 @@
 
 ## Open-source contributions
 
-**30 merged PRs + 8 in review across 9 major repos (39k–478k stars).** All found, root-caused, fixed and tested by me — no drive-by typo fixes.
+**32 merged PRs + 8 in review across 10 major repos (39k–478k stars).** All found, root-caused, fixed and tested by me — no drive-by typo fixes.
 
 | Repo | Stars | Merged PRs | In review |
 |---|---|---|---|
