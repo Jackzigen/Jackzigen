@@ -7,12 +7,28 @@
 
 📍 深圳（UTC+8，可配合欧美时区）· **开放远程合同 / 外包合作，深圳本地或远程均可**（AI Agent · Python/FastAPI · iOS）· [zigenhan@gmail.com](mailto:zigenhan@gmail.com)
 
+## 开源贡献
+
+主要参与自己熟悉领域或每天在用的开源项目。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余贡献大多来自日常使用的开发工具或遇到的 iOS 底层 Bug。
+
+| 仓库 | 进度 | 主要改动 |
+|---|---|---|
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | 已合入 24 个 · 2 个月 | 数据加载器、回测引擎、Agent 运行时、引用溯源与评估修复 |
+| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | 已合入 11 个 · 持续参与 | Rust/Tauri IDE：Maven 平台配置、Vue/C#/Java 支持修复、GitHub PR 树、终端、VCS、剪贴板 |
+| [orca](https://github.com/stablyai/orca)（stablyai） | 已合入 5 个 · 持续参与 | Agent Hooks、UTF-16 格式化安全、opencode 中继报错、Linear 代理路由、codex 软链处理 |
+| [pinky](https://github.com/DIYgod/pinky)（DIYgod） | 已合入 1 个 | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题 |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（#30726） | 初始化时清理残留的 `projects.json` 临时文件 |
+
+此外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入；另有一些停留在根因排查或暂缓中的协作（`magpie`、`rea`、`OpenMontage`）。以上合计已在 7 个开源仓库合入 45 个 PR。
+
+
 ## 上架产品（独立全栈）
 
 | 产品 | 商店 | 简介 |
 |---|---|---|
 | [深研 DeepInsight](https://apps.apple.com/cn/app/id6790739881) | 国区 App Store | 多 Agent 股票研究 App：SwiftUI 原生客户端 + FastAPI 后端 + 13-Agent 研究流水线 + StoreKit/IAP 订阅 |
 | [StockAgents](https://apps.apple.com/us/app/stockagents/id6802046117) | 美区 App Store | 同一套双 target 代码库构建的海外版，独立上架 |
+
 
 ## 开源工具（MIT）
 
@@ -55,20 +71,6 @@ uv tool install git+https://github.com/Jackzigen/agy-relay.git
 # agy-doctor（纯标准库，无需安装）
 git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 scripts/probe.py
 ```
-
-## 开源贡献
-
-主要参与自己熟悉领域或每天在用的开源项目。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余贡献大多来自日常使用的开发工具或遇到的 iOS 底层 Bug。
-
-| 仓库 | 进度 | 主要改动 |
-|---|---|---|
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | 已合入 24 个 · 2 个月 | 数据加载器、回测引擎、Agent 运行时、引用溯源与评估修复 |
-| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | 已合入 11 个 · 持续参与 | Rust/Tauri IDE：Maven 平台配置、Vue/C#/Java 支持修复、GitHub PR 树、终端、VCS、剪贴板 |
-| [orca](https://github.com/stablyai/orca)（stablyai） | 已合入 5 个 · 持续参与 | Agent Hooks、UTF-16 格式化安全、opencode 中继报错、Linear 代理路由、codex 软链处理 |
-| [pinky](https://github.com/DIYgod/pinky)（DIYgod） | 已合入 1 个 | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题 |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（#30726） | 初始化时清理残留的 `projects.json` 临时文件 |
-
-此外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入；另有一些停留在根因排查或暂缓中的协作（`magpie`、`rea`、`OpenMontage`）。以上合计已在 7 个开源仓库合入 45 个 PR。
 
 ## 远程合同 / 外包合作
 
