@@ -1,46 +1,60 @@
-# Hi, I'm Jason Han 👋
+# Jason Han (Jackzigen)
 
-**iOS/SwiftUI · Python/FastAPI · Multi-agent AI systems** — 12 years shipping apps. Shenzhen, China (UTC+8, flexible overlap with US/EU hours).
+I spent 12 years as an iOS engineer before moving into full-stack AI apps and open source. Earlier, I worked on iOS teams behind fitness and fintech apps serving tens of millions of users. Now I'm shipping solo AI apps to both the CN and US App Stores (SwiftUI, FastAPI, multi-agent pipelines), writing small verification tools for AI-assisted coding, and contributing bug fixes upstream across Python, Go, Rust, TypeScript, and Swift.
 
-## What I can build for you
+📍 Shenzhen, China (`UTC+8`, flexible US/EU overlap) · **Open to remote contract work** (iOS · Python/FastAPI · AI agents) · zigenhan@gmail.com
 
-- 📱 **iOS apps** — SwiftUI/UIKit, from MVP to App Store submission (I've shipped apps to both CN and US storefronts, solo, end to end)
-- 🐍 **Backends & data pipelines** — Python/FastAPI, async, SQLite/Postgres, deployment & monitoring
-- 🤖 **AI agents & LLM integrations** — multi-agent pipelines (LangGraph-style), tool use, RAG, prompt engineering at production scale
-- 🌐 **Web & cross-platform** — TypeScript, WeChat Mini Programs, landing pages
-
-## Currently shipping (solo, full-stack)
+## Shipped apps (solo, full-stack)
 
 | App | Store | What it is |
 |---|---|---|
-| [深研 DeepInsight](https://apps.apple.com/cn/app/id6790739881) | 🇨🇳 CN App Store | AI multi-agent stock research — SwiftUI + FastAPI + 13-agent pipeline, IAP subscriptions |
-| [StockAgents](https://apps.apple.com/us/app/stockagents/id6802046117) | 🇺🇸 US App Store | Global edition — same codebase, dual-target, independent listing |
+| [深研 DeepInsight](https://apps.apple.com/cn/app/id6790739881) | CN App Store | Multi-agent stock research app (SwiftUI, FastAPI, 13-agent pipeline, IAP subscriptions) |
+| [StockAgents](https://apps.apple.com/us/app/stockagents/id6802046117) | US App Store | Global edition from the same dual-target codebase, independent listing |
+
+## Open-source tools (MIT)
+
+I use AI coding agents heavily, and I got tired of agent-written code looking clean while hiding bad assumptions. Runs stall silently, patches skip reproducing the bug, and tests weaken assertions to turn green. I built these tools for myself first: `agy-guard` catches stuck sessions, `redgreen` checks that a fix fails before and passes after, and `assertguard` flags test shortcuts.
+
+### PR quality & LLM runtime
+
+| Tool | What it does | Stack |
+|---|---|---|
+| `redgreen` | Checks that a bugfix fails before the patch and passes after in throwaway worktrees (offline, no LLM, CI Action) | Go · `go install` |
+| `assertguard` | AST detector for AI test cheating: 6 rules checked against real PRs (CLI, Claude Code hook, CI Action) | Rust · `cargo install` |
+| `keypool-guard` | Active LLM API key pool sidecar: probes keys, quarantines failures, re-admits on recovery | Python · `pip` |
+
+### Antigravity toolkit
+
+| Tool | What it does | Stack |
+|---|---|---|
+| `agy-guard` | Watches Antigravity transcripts for silently wedged or dangling runs (zero deps) | Python · `pipx` |
+| `agy-relay` | Packs session context and hands off on quota limits to official backup engines (agy BYOK, Jules, Gemini API) | Python · `uv tool` |
+| `agy-doctor` | 30-second read-only China-region access check (exit region, GeoIP mismatch, proxy/TUN leak, account lock) | Python · `git clone` |
 
 ## Open-source contributions
 
-**32 merged PRs + 8 in review across 10 major repos (39k–478k stars).** All found, root-caused, fixed and tested by me — no drive-by typo fixes.
+I try to stick to repos in domains I know or tools I actually use, and stay long enough to understand how a codebase really works. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS)—picking up issues across its data pipeline, backtest engine, and agent runtime, and working iteratively with the maintainers across 24 merged PRs. Most of my other contributions follow the same pattern: dev tools I run every day, or an iOS bug I can't walk past.
 
-| Repo | Stars | Merged PRs | In review |
-|---|---|---|---|
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | 39k | **24** — data loaders, backtest engine, agent runtime, grounding/eval fixes | 1 |
-| [OpenIDEA](https://github.com/l0ng-ai/openidea) | new | **4** — Maven OS-profile deactivation, session import fixes, stale PR-pill refresh (4 merged Dec 6–8) | — |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 83k | 1 — video path bugfix | — |
-| [rea](https://github.com/morluto/rea) | 478k | 1 — config persistence | 2 |
-| [pinky](https://github.com/DIYgod/pinky) (DIYgod) | new | **1** — iOS accessibility session leak (home-screen 90% CPU fix, merged Dec 6) | — |
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124k | — | 5 |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 149k | — | 1 |
-| [litellm](https://github.com/BerriAI/litellm) | 64k | — | 1 |
-| [bowel](https://github.com/21stware/bowel) (21stware) | new | — | 1 |
+### Where I've been lately
 
-**Latest (Oct–Nov 2026):** 10 issues tackled for [magpie](https://github.com/yetone/magpie) (41k★ desktop AI gateway) — 5 tested fix branches (tray i18n, hit-rate precision, a hanging test, reasoning-token accounting, a pre-start click race) plus 5 deep root-cause analyses posted to issue threads (gateway smart-routing stickiness, Windows orphan processes, per-platform path display, multi-device sync losing model picks), each referencing exact source lines on current main.
+| Repo | Status | Work |
+|---|---|---|
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | 24 merged · 2 months | Data loaders, backtest engine, agent runtime, grounding & eval fixes |
+| [orca](https://github.com/stablyai/orca) (stablyai) | 5 merged, ongoing | Agent hooks, UTF-16 formatter safety, opencode relay errors, Linear proxy routing, codex symlinks |
+| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | 11 merged, ongoing | Rust/Tauri IDE: Maven OS profiles, Vue/C#/Java fixes, GitHub PR tree, terminal, VCS, clipboard |
+| [pinky](https://github.com/DIYgod/pinky) (DIYgod) | 1 merged | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review (#30726) | Sweep orphaned `projects.json` tmp files on init (CI green, CLA signed) |
+| [bowel](https://github.com/21stware/bowel) (21stware) | In review (#461) | Linux system proxy backend detection docs |
 
-**Latest (Dec 2026):** 3-day sprint on [OpenIDEA](https://github.com/l0ng-ai/openidea) (Antigravity-style Rust+Tauri IDE) — 4 merged PRs including a Maven OS-profile deactivation fix and an iOS accessibility session-leak fix merged into [pinky](https://github.com/DIYgod/pinky) (DIYgod) within 6 hours of filing. Also shipped 4 new open-source tools: [agy-guard](https://github.com/Jackzigen/agy-guard) (Antigravity session watchdog), [redgreen](https://github.com/Jackzigen/redgreen) (red/green proof verifier for bugfix PRs, Go), [assertguard](https://github.com/Jackzigen/assertguard) (AST-level AI-test-cheating detector, Rust, 0/50 false positives on real-PR replay), [agy-doctor](https://github.com/Jackzigen/agy-doctor) (China-region access diagnosis skill), and [agy-relay](https://github.com/Jackzigen/agy-relay) (quota-failover relay to official backup engines).
+Not everything turns into a merged PR or stays active. Two fixes above are still waiting on review, earlier threads in `rea` and `OpenMontage` are on pause, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere I've landed smaller fixes in `safe-anything` (2), `bla` (1), and `linger` (1). In total, that's 47 merged PRs across 9 repos so far, including a busy stretch in Dec 2026.
 
-Previously: iOS engineer on apps that served tens of millions of users (fitness, fintech).
+## Work with me
 
-## 📮 Open to remote contract work
+I'm available for remote contract work. Reach me at **zigenhan@gmail.com** (Jason Han).
 
-iOS · Python backend · AI agent development — **Jason** · zigenhan@gmail.com
+- **iOS (SwiftUI / UIKit):** MVP to App Store release, StoreKit/IAP, performance and accessibility debugging
+- **Python backend (FastAPI):** async APIs, data pipelines, SQLite/Postgres, production deploys
+- **AI agents & verification:** multi-agent pipelines, tool use, deterministic evals and guardrails
 
 <a href="https://github.com/Jackzigen">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jackzigen&show_icons=true&theme=default&count_private=true&include_all_commits=true" />
