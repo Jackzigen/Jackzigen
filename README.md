@@ -1,10 +1,12 @@
 # Jason Han
 
-I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I build open-source verification tools for AI-assisted coding and have 33+ merged PRs in leading AI-agent repos, working across Python, Go, Rust, TypeScript, and Swift.
+[English](README.md) · [中文](README.zh-CN.md)
 
-That work rests on 12 years of production iOS engineering, including teams behind fitness and fintech apps serving tens of millions of users. Today I pair that consumer-shipping discipline (StoreKit/IAP, performance, App Store release) with backend and AI-agent engineering to own products end to end.
+I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I build open-source verification tools for AI-assisted coding and have 45+ merged PRs across open-source AI-agent and dev-tool repos, working across Python, Go, Rust, TypeScript, and Swift.
 
-📍 Shenzhen, China (`UTC+8`, flexible US/EU overlap) · **Available for remote contracts** (AI agents · Python/FastAPI · iOS) · [zigenhan@gmail.com](mailto:zigenhan@gmail.com)
+Before AI agents, I spent 12 years shipping production iOS apps — including teams behind fitness and fintech products with tens of millions of users. Now I combine that mobile shipping experience (StoreKit/IAP, performance, App Store release) with Python backends and agent pipelines to ship solo products end to end.
+
+📍 Shenzhen, China (UTC+8, flexible US/EU overlap) · **Available for remote contracts** (AI agents · Python/FastAPI · iOS) · [zigenhan@gmail.com](mailto:zigenhan@gmail.com)
 
 ## Shipped apps (solo, full-stack)
 
@@ -15,7 +17,7 @@ That work rests on 12 years of production iOS engineering, including teams behin
 
 ## Open-source tools (MIT)
 
-I use AI coding agents heavily, and I got tired of agent-written code looking clean while hiding bad assumptions. Runs stall silently, patches skip reproducing the bug, and tests weaken assertions to turn green. I built these tools for myself first: `agy-guard` catches stuck sessions, `redgreen` checks that a fix fails before and passes after, and `assertguard` flags test shortcuts.
+I use AI coding agents heavily, and I got tired of agent-written code looking clean while hiding bad assumptions. Runs stall silently, patches skip reproducing the bug, and tests weaken assertions to turn green. I built these tools for my own workflow first — each covers a failure mode I kept hitting.
 
 ### PR quality & LLM runtime
 
@@ -31,11 +33,11 @@ I use AI coding agents heavily, and I got tired of agent-written code looking cl
 |---|---|---|
 | `agy-guard` | Watches Antigravity transcripts for silently wedged or dangling runs (zero deps) | Python · `pipx` |
 | `agy-relay` | Packs session context and hands off on quota limits to official backup engines (agy BYOK, Jules, Gemini API) | Python · `uv tool` |
-| `agy-doctor` | 30-second read-only China-region access check (exit region, GeoIP mismatch, proxy/TUN leak, account lock) | Python · `git clone` |
+| `agy-doctor` | 30-second read-only Antigravity/Gemini region-access diagnostic (exit region, GeoIP mismatch, proxy/TUN leak, account lock) | Python · `git clone` |
 
 ## Open-source contributions
 
-I try to stick to repos in domains I know or tools I actually use, and stay long enough to understand how a codebase really works. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS)—picking up issues across its data pipeline, backtest engine, and agent runtime, and working iteratively with the maintainers across 24 merged PRs. Most of my other contributions follow the same pattern: dev tools I run every day, or an iOS bug I can't walk past.
+I focus on repos in domains I already work in or tools I use daily. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS) — picking up issues across its data pipeline, backtest engine, and agent runtime, and working iteratively with the maintainers across 24 merged PRs. Most of my other contributions follow the same pattern: dev tools I run every day, or an iOS bug I can't walk past.
 
 ### Where I've been lately
 
@@ -45,10 +47,9 @@ I try to stick to repos in domains I know or tools I actually use, and stay long
 | [orca](https://github.com/stablyai/orca) (stablyai) | 5 merged, ongoing | Agent hooks, UTF-16 formatter safety, opencode relay errors, Linear proxy routing, codex symlinks |
 | [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | 11 merged, ongoing | Rust/Tauri IDE: Maven OS profiles, Vue/C#/Java fixes, GitHub PR tree, terminal, VCS, clipboard |
 | [pinky](https://github.com/DIYgod/pinky) (DIYgod) | 1 merged | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review (#30726) | Sweep orphaned `projects.json` tmp files on init (CI green, CLA signed) |
-| [bowel](https://github.com/21stware/bowel) (21stware) | In review (#461) | Linux system proxy backend detection docs |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review (#30726) | Sweep orphaned `projects.json` tmp files on init |
 
-Not everything turns into a merged PR or stays active. Two fixes above are still waiting on review, earlier threads in `rea` and `OpenMontage` are on pause, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere I've landed smaller fixes in `safe-anything` (2), `bla` (1), and `linger` (1). In total, that's 47 merged PRs across 9 repos so far, including a busy stretch in Dec 2026.
+Two fixes above are still waiting on review, earlier threads in `rea` and `OpenMontage` are on pause, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: a docs PR in `bowel` still in review, smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1). In total, that's 45 merged PRs across 7 repos so far.
 
 ## Work with me
 
