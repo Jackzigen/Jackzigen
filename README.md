@@ -1,8 +1,10 @@
 # Jason Han (Jackzigen)
 
-I spent 12 years as an iOS engineer before moving into full-stack AI apps and open source. Earlier, I worked on iOS teams behind fitness and fintech apps serving tens of millions of users. Now I'm shipping solo AI apps to both the CN and US App Stores (SwiftUI, FastAPI, multi-agent pipelines), writing small verification tools for AI-assisted coding, and contributing bug fixes upstream across Python, Go, Rust, TypeScript, and Swift.
+I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I build open-source verification tools for AI-assisted coding and have 33+ merged PRs in leading AI-agent repos, working across Python, Go, Rust, TypeScript, and Swift.
 
-📍 Shenzhen, China (`UTC+8`, flexible US/EU overlap) · **Open to remote contract work** (iOS · Python/FastAPI · AI agents) · zigenhan@gmail.com
+That work rests on 12 years of production iOS engineering, including teams behind fitness and fintech apps serving tens of millions of users. Today I pair that consumer-shipping discipline (StoreKit/IAP, performance, App Store release) with backend and AI-agent engineering to own products end to end.
+
+📍 Shenzhen, China (`UTC+8`, flexible US/EU overlap) · **Available for remote contracts** (AI agents · Python/FastAPI · iOS) · [zigenhan@gmail.com](mailto:zigenhan@gmail.com)
 
 ## Shipped apps (solo, full-stack)
 
@@ -52,9 +54,9 @@ Not everything turns into a merged PR or stays active. Two fixes above are still
 
 I'm available for remote contract work. Reach me at **zigenhan@gmail.com** (Jason Han).
 
-- **iOS (SwiftUI / UIKit):** MVP to App Store release, StoreKit/IAP, performance and accessibility debugging
-- **Python backend (FastAPI):** async APIs, data pipelines, SQLite/Postgres, production deploys
 - **AI agents & verification:** multi-agent pipelines, tool use, deterministic evals and guardrails
+- **Python backend (FastAPI):** async APIs, data pipelines, SQLite/Postgres, production deploys
+- **iOS (SwiftUI / UIKit):** MVP to App Store release, StoreKit/IAP, performance and accessibility debugging
 
 <a href="https://github.com/Jackzigen">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jackzigen&show_icons=true&theme=default&count_private=true&include_all_commits=true" />
