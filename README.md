@@ -1,4 +1,4 @@
-# Jason "Jackzigen" Han
+# Jason Han
 
 I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I build open-source verification tools for AI-assisted coding and have 33+ merged PRs in leading AI-agent repos, working across Python, Go, Rust, TypeScript, and Swift.
 
