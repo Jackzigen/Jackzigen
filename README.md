@@ -12,7 +12,7 @@
   <samp><strong>English</strong> · <a href="README.zh-CN.md">中文</a></samp>
 </p>
 
-**AI-Agent Engineer** (Python/FastAPI · Swift) | **2 Live App Store Apps** | **45 Merged OSS PRs** (7 repos) | **12 Yrs iOS** | **Open to Remote Contracts**
+**AI-Agent Engineer** (Python/FastAPI · Swift) | **2 Live App Store Apps** | **57 Merged OSS PRs** (10 repos) | **12 Yrs iOS** | **Open to Remote Contracts**
 
 I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I write open-source verification tools for AI-assisted coding and contribute fixes across Python, Go, Rust, TypeScript, and Swift.
 
@@ -24,72 +24,109 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 
 ## Open-source contributions
 
-- **45 merged PRs across 7 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`11 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`5 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), and [linger](https://github.com/simplexai-labs/linger) (`1 merged`).
+- **57 merged PRs across 10 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`17 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`8 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [rea](https://github.com/morluto/rea) (`1 merged`), and [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`).
 
 I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
 
 | Repo | Status | What the PRs cover |
 |---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | **24 merged** · 2 months | Data loaders, backtest & paper-trade engine, agent runtime, grounding & eval fixes |
-| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | **11 merged** · ongoing | Rust/Tauri IDE: Maven builds & OS profiles, Vue/C#/Java fixes, GitHub PR tree, terminal, VCS, clipboard |
-| [orca](https://github.com/stablyai/orca) (stablyai) | **5 merged** · ongoing | Agent hooks, UTF-16 formatter safety, opencode relay errors, Linear proxy routing, codex symlinks |
+| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | **17 merged** · ongoing | Rust/Tauri IDE: Maven builds & profiles, Vue/C#/Java fixes, plugins, ACP discovery, VCS, clipboard, CI |
+| [orca](https://github.com/stablyai/orca) (stablyai) | **8 merged** · ongoing | CLI flag guards, NFC/NFD inbox search, agent hooks, UTF-16 safety, relay errors, Linear proxy, codex symlinks |
 | [pinky](https://github.com/DIYgod/pinky) (DIYgod) | **1 merged** ([#284](https://github.com/DIYgod/pinky/pull/284)) | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% (`Closes #283`) |
+| [bowel](https://github.com/21stware/bowel) (21stware) | **1 merged** ([#461](https://github.com/21stware/bowel/pull/461)) | Clarified Linux system-proxy docs to match `gsettings` backend detection (`Closes #458`) |
+| [rea](https://github.com/morluto/rea) (morluto) | **1 merged** ([#3023](https://github.com/morluto/rea/pull/3023)) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (OpenMontageInc) | **1 merged** ([#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)) | Fixed `videoSrc` `public/` prefix bug breaking Remotion talking-head caption renders (`Fixes #570`) |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review ([#30726](https://github.com/google-gemini/gemini-cli/pull/30726)) | Sweep orphaned `projects.json` tmp files on init |
 
-Not everything lands, and I'd rather be explicit about it: two fixes above are still waiting on review (including a docs PR in `bowel`), earlier threads in `rea` and `OpenMontage` are on pause, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1) — 45 merged PRs across 7 repos so far.
+Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1) — 57 merged PRs across 10 repos so far.
 
 <details>
-<summary>All 24 merged PRs in HKUDS/Vibe-Trading (showing 5 highlights — archive in progress)</summary>
+<summary>All 24 merged PRs in HKUDS/Vibe-Trading</summary>
 
 | PR | What I fixed |
 |:-:|---|
 | [#2192](https://github.com/HKUDS/Vibe-Trading/pull/2192) | Quoted bare integers pulled from read documents with source labels so grounding stops dropping unlabelled numbers |
+| [#2185](https://github.com/HKUDS/Vibe-Trading/pull/2185) | Released wrapped multi-line percentage headers so valid percent cells stop getting redacted as amounts |
+| [#2108](https://github.com/HKUDS/Vibe-Trading/pull/2108) | Matched percentage-point figures to bare declarations so CN margin and ROE moves stop getting redacted |
+| [#2086](https://github.com/HKUDS/Vibe-Trading/pull/2086) | Resolved bare US ETFs and funds as US listings so market-data lookups stop mismatching |
+| [#2083](https://github.com/HKUDS/Vibe-Trading/pull/2083) | Updated AKShare 1.20 forex import path so forex pairs stop falling into A-share loaders |
+| [#2082](https://github.com/HKUDS/Vibe-Trading/pull/2082) | Decoded Eastmoney JSONP news envelopes and surfaced degraded indexes instead of returning empty lists |
 | [#2066](https://github.com/HKUDS/Vibe-Trading/pull/2066) | Built phase 1 of a bar-agnostic order lifecycle state machine for paper trading |
+| [#2060](https://github.com/HKUDS/Vibe-Trading/pull/2060) | Wired the chat stop button to cancel active swarm runs and freeze the spinning card |
+| [#2059](https://github.com/HKUDS/Vibe-Trading/pull/2059) | Propagated session cancellation into SwarmTool and SwarmRuntime so stopped runs stop burning tokens |
+| [#2058](https://github.com/HKUDS/Vibe-Trading/pull/2058) | Ingested numbers from `read_document` prose into the ledger so PDF figures stop getting redacted |
+| [#2054](https://github.com/HKUDS/Vibe-Trading/pull/2054) | Added Robinhood MCP portfolio reads with account selection aligned to the live tool schema |
+| [#2043](https://github.com/HKUDS/Vibe-Trading/pull/2043) | Scoped Moonshot `reasoning_effort` to official `kimi-k3.1` hosts and rejected invalid values before API 400s |
+| [#1933](https://github.com/HKUDS/Vibe-Trading/pull/1933) | Published undefined zero-variance correlations as null instead of 0.0 so portfolios stop faking diversification |
 | [#1864](https://github.com/HKUDS/Vibe-Trading/pull/1864) | Routed `BASE-USDT-PERP` perpetual contracts to the crypto market in backtests instead of misclassifying the venue |
 | [#1811](https://github.com/HKUDS/Vibe-Trading/pull/1811) | Pooled journal PnL, drawdown, and dividends per settlement currency so multi-currency accounts stop mixing currencies |
+| [#1799](https://github.com/HKUDS/Vibe-Trading/pull/1799) | Added a free Baostock fallback for valuation fields so missing Tushare tokens avoid all-NaN panels |
+| [#1733](https://github.com/HKUDS/Vibe-Trading/pull/1733) | Merged four duplicate rows in the README quantlib contract table without losing contract details |
+| [#1725](https://github.com/HKUDS/Vibe-Trading/pull/1725) | Extracted shared OHLCV schema assertions into loader test suites so column drift fails early |
 | [#1708](https://github.com/HKUDS/Vibe-Trading/pull/1708) | Kept the system prompt byte-stable across runs so LLM prefix caching stops busting every turn |
-
-<!-- TODO: append remaining 19 merged PR rows in HKUDS/Vibe-Trading:
-#2185, #2108, #2086, #2083, #2082, #2060, #2059, #2058, #2054, #2043,
-#1933, #1799, #1733, #1725, #1678, #1675, #1641, #1636, #1285
-Template:
-| [#NNNN](https://github.com/HKUDS/Vibe-Trading/pull/NNNN) | One-line plain-language summary of what broke and what changed |
--->
+| [#1678](https://github.com/HKUDS/Vibe-Trading/pull/1678) | Extracted 11 loop tuning getters from `loop.py` into a dedicated `tuning` module unchanged |
+| [#1675](https://github.com/HKUDS/Vibe-Trading/pull/1675) | Added the built-in mStock read-only broker profile to the connector registry for account reads |
+| [#1641](https://github.com/HKUDS/Vibe-Trading/pull/1641) | Extracted terminal-status resolution and result assembly from `AgentLoop` into a pure `run_outcome` module |
+| [#1636](https://github.com/HKUDS/Vibe-Trading/pull/1636) | Extracted 220 lines of tool-result helpers from `loop.py` into `tool_results` with no behavior change |
+| [#1285](https://github.com/HKUDS/Vibe-Trading/pull/1285) | Closed type-confusion, bool, and whitelist bypasses so live mandate adjustments only narrow risk |
 
 </details>
 
 <details>
-<summary>All 11 merged PRs in l0ng-ai/openidea (showing 4 highlights — archive in progress)</summary>
+<summary>All 17 merged PRs in l0ng-ai/openidea</summary>
 
 | PR | What I fixed |
 |:-:|---|
-| [#9109](https://github.com/l0ng-ai/openidea/pull/9109) | Stopped passing `mvnd`-only `-T1` to plain Maven builds so standard `mvn` reloads stop crashing (`#9099`) |
-| [#8180](https://github.com/l0ng-ai/openidea/pull/8180) | Made `<os>`-activated Maven profiles show as active in the UI and actually toggle off when disabled |
+| [#9696](https://github.com/l0ng-ai/openidea/pull/9696) | Exempted the Linux `.desktop` Handlebars template from `oxfmt` so Frontend CI stops failing early |
+| [#9695](https://github.com/l0ng-ai/openidea/pull/9695) | Stopped static editor API imports from calling IPC at load time so mocked tests collect |
+| [#9657](https://github.com/l0ng-ai/openidea/pull/9657) | Closed ACP model-discovery sessions and marked them ephemeral so persisting agents stop leaking sessions |
+| [#9644](https://github.com/l0ng-ai/openidea/pull/9644) | Applied checked Maven tool-window profiles to reused run configs so builds target the selected profile |
+| [#9627](https://github.com/l0ng-ai/openidea/pull/9627) | Refreshed the cached marketplace index on pruned-asset 404s so plugin installs recover automatically |
+| [#9554](https://github.com/l0ng-ai/openidea/pull/9554) | Documented that Windows `set_files` is the sole consumer of the clipboard `DROPFILES` encoder |
+| [#9542](https://github.com/l0ng-ai/openidea/pull/9542) | Normalized Windows `CF_HDROP` clipboard paths to backslashes so strict Win32 apps like Xftp paste |
+| [#9527](https://github.com/l0ng-ai/openidea/pull/9527) | Ignored stale upstream tracking after remote deletion so pushing a renamed branch uses its name |
 | [#9162](https://github.com/l0ng-ai/openidea/pull/9162) | Picked up externally created C# source files in the analyzer without requiring a restart |
+| [#9109](https://github.com/l0ng-ai/openidea/pull/9109) | Stopped passing `mvnd`-only `-T1` to plain Maven builds so standard `mvn` reloads stop crashing (`#9099`) |
+| [#9036](https://github.com/l0ng-ai/openidea/pull/9036) | Resolved directory Vue imports to `index.vue` so Go to Definition matches Vite and webpack |
+| [#8985](https://github.com/l0ng-ai/openidea/pull/8985) | Used JVM element presentations in navigation breadcrumbs so Java crumbs show class and interface icons |
+| [#8919](https://github.com/l0ng-ai/openidea/pull/8919) | Moved Theme to item 1 in Quick Switch Scheme to match IntelliJ IDEA muscle memory |
+| [#8752](https://github.com/l0ng-ai/openidea/pull/8752) | Expired cached GitHub pill metadata so PR icons refresh when drafts become ready or merge |
+| [#8657](https://github.com/l0ng-ai/openidea/pull/8657) | Prevented global user bindings from hijacking passed-through terminal shortcuts like New Terminal Tab |
+| [#8180](https://github.com/l0ng-ai/openidea/pull/8180) | Made `<os>`-activated Maven profiles show as active in the UI and actually toggle off when disabled |
 | [#8101](https://github.com/l0ng-ai/openidea/pull/8101) | Added a root node to the GitHub pull request changes tree so multi-directory diffs group cleanly |
 
-<!-- TODO: append remaining 7 audited PR rows in l0ng-ai/openidea:
-#9036, #8985, #8919, #8752, #8657, ... (see live GitHub list for Dec 11-12 merges)
-Template:
-| [#NNNN](https://github.com/l0ng-ai/openidea/pull/NNNN) | One-line plain-language summary of what broke and what changed |
--->
+</details>
+
+<details>
+<summary>All 8 merged PRs in stablyai/orca</summary>
+
+| PR | What I fixed |
+|:-:|---|
+| [#64703](https://github.com/stablyai/orca/pull/64703) | Normalized Unicode forms in Activity inbox search so NFC queries match macOS NFD worktree names |
+| [#64300](https://github.com/stablyai/orca/pull/64300) | Rejected empty target flags on `orchestration send` so unset shell variables stop misrouting messages |
+| [#64250](https://github.com/stablyai/orca/pull/64250) | Rejected blank `--prompt` values on `agent launch` so empty variables stop starting idle agents |
+| [#63510](https://github.com/stablyai/orca/pull/63510) | Kept user file symlinks out of the codex startup unshare pass so linked configs aren't clobbered |
+| [#63028](https://github.com/stablyai/orca/pull/63028) | Routed Linear GraphQL and OAuth refresh through the proxy-aware HTTP client |
+| [#62964](https://github.com/stablyai/orca/pull/62964) | Surfaced opencode relay credit exhaustion as a provider failure instead of falsely prompting the user to sign in |
+| [#61897](https://github.com/stablyai/orca/pull/61897) | Made the 2000-unit formatter stderr cap UTF-16 surrogate-safe so emoji/CJK output stops crashing truncation |
+| [#61886](https://github.com/stablyai/orca/pull/61886) | Skipped redundant `chmod` on unchanged hook scripts so reinstalls stop bumping file-integrity timestamps |
 
 </details>
 
 <details>
-<summary>All 5 merged PRs in stablyai/orca (showing 4 highlights — 1 row left)</summary>
+<summary>Other repos (8 merged)</summary>
 
-| PR | What I fixed |
-|:-:|---|
-| [#62964](https://github.com/stablyai/orca/pull/62964) | Surfaced opencode relay credit exhaustion as a provider failure instead of falsely prompting the user to sign in |
-| [#63028](https://github.com/stablyai/orca/pull/63028) | Routed Linear GraphQL and OAuth refresh through the proxy-aware HTTP client |
-| [#63510](https://github.com/stablyai/orca/pull/63510) | Kept user file symlinks out of the codex startup unshare pass so linked configs aren't clobbered |
-| [#61897](https://github.com/stablyai/orca/pull/61897) | Made the 2000-unit formatter stderr cap UTF-16 surrogate-safe so emoji/CJK output stops crashing truncation |
-
-<!-- TODO: append remaining audited PR row (#61886 — agent hooks skip chmod on unchanged scripts)
-Template:
-| [#61886](https://github.com/stablyai/orca/pull/61886) | One-line plain-language summary of what broke and what changed |
--->
+| Repo | PR | What I fixed |
+|---|:-:|---|
+| [pinky](https://github.com/DIYgod/pinky) | [#284](https://github.com/DIYgod/pinky/pull/284) | Delivered accessibility-off before dropping the iOS tunnel so idle phones stop pinning CPU at 90% |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | Detected Flask `app.debug` and `app.config` DEBUG flags so unsafe debuggers stop slipping past scans |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | Returned JSON-RPC `-32602` for unknown MCP tools instead of wrapping protocol errors as tool output |
+| [bla](https://github.com/qybaihe/bla) | [#532](https://github.com/qybaihe/bla/pull/532) | Changed the plugin skill path to `./` so Claude Code installs pass manifest validation |
+| [linger](https://github.com/simplexai-labs/linger) | [#848](https://github.com/simplexai-labs/linger/pull/848) | Added a pre-launch auth check for the selected Pi model so missing keys fail immediately |
+| [bowel](https://github.com/21stware/bowel) | [#461](https://github.com/21stware/bowel/pull/461) | Clarified Linux system-proxy docs to reflect `gsettings` backend detection instead of desktop-name exclusions |
+| [rea](https://github.com/morluto/rea) | [#3023](https://github.com/morluto/rea/pull/3023) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs with env precedence |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#592](https://github.com/OpenMontageInc/OpenMontage/pull/592) | Dropped the `public/` prefix from `videoSrc` so Remotion talking-head caption renders stop throwing TypeError |
 
 </details>
 
@@ -106,14 +143,14 @@ Template:
 
 ## Open-source tools (MIT)
 
-I use AI coding agents heavily, and I got tired of agent-written code looking clean while hiding bad assumptions: runs stall silently, patches skip reproducing the bug, and tests weaken assertions just to turn green. I built these tools for my own workflow first — each covers a failure mode I kept hitting.
+I use AI coding agents heavily, and I got tired of agent-written code looking clean while hiding bad assumptions: runs stall silently, patches skip reproducing the bug, and tests weaken assertions just to turn green. I built these tools for my own daily workflow first — offline-first, deterministic where possible, with CI Actions and one-command installs.
 
 | Project | Stack / Install | What it does |
 |---|---|---|
-| [`redgreen`](https://github.com/Jackzigen/redgreen) | Go · `go install` | Proves a bugfix actually reproduces before the patch and passes after in throwaway git worktrees — offline, no LLM, CI Action ready |
-| [`assertguard`](https://github.com/Jackzigen/assertguard) | Rust · `cargo` | AST detector for AI test cheating: catches 6 evasion patterns (dropped/weakened assertions, swallowed errors, added skips, lowered thresholds) via CLI, Claude Code hook, or CI Action |
+| [`redgreen`](https://github.com/Jackzigen/redgreen) | Go · `go install` · CI Action | Proves a bugfix actually reproduces before the patch and passes after in throwaway git worktrees — offline, no LLM, 3-phase RED/GREEN/INTACT check |
+| [`assertguard`](https://github.com/Jackzigen/assertguard) | Rust · `cargo` · CI Action | AST detector for AI test cheating: catches 6 evasion patterns (dropped/weakened assertions, swallowed errors, skips, escape hatches, lowered thresholds) with a 144-verdict test matrix, CLI, Claude Code hook, and SARIF upload |
 | [`keypool-guard`](https://github.com/Jackzigen/keypool-guard) | Python · `pip` | Active health sidecar for LLM API key pools: probes keys on a schedule, quarantines bad ones, re-admits on recovery without sitting in the data path |
-| [`agy-guard`](https://github.com/Jackzigen/agy-guard) | Python · `pipx` | Watches Antigravity transcripts to catch silently wedged runs and dangling tool calls even when the process reports exit 0 (zero third-party deps) |
+| [`agy-guard`](https://github.com/Jackzigen/agy-guard) | Python · `pipx` · 0 deps | Watches Antigravity transcripts to catch silently wedged runs and dangling tool calls even when the process reports exit 0 (CI-tested, zero third-party deps) |
 | [`agy-relay`](https://github.com/Jackzigen/agy-relay) | Python · `uv tool` | Packs sanitized session + git state and hands off on quota/429 limits to official backup engines (agy BYOK, Jules, Gemini API) |
 | [`agy-doctor`](https://github.com/Jackzigen/agy-doctor) | Python · stdlib | 30-second read-only Antigravity/Gemini access diagnostic separating F1–F8 causes (exit region, GeoIP mismatch, proxy/TUN leak, account lock, rate limits) |
 
@@ -147,8 +184,8 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
 <p align="center">
   <a href="https://github.com/Jackzigen">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jackzigen&theme=github_dark" />
-      <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jackzigen&theme=default" alt="GitHub stats" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jackzigen&theme=github_dark" />
+      <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jackzigen&theme=default" alt="Top languages by commit" />
     </picture>
   </a>
   <a href="https://github.com/Jackzigen">
@@ -160,5 +197,5 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-11 12:00 UTC): **119** commits · **113** PRs · **14** reviews · **3** issues · 60 repos · 14★ on own repos · 6 followers
+> 📊 **Live stats** (2026-12-11 12:00 UTC): **119** commits · **113** PRs · **14** reviews · **3** issues · 60 repos · 6 followers
 <!-- agy-stats:end -->
