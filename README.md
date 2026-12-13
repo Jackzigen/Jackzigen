@@ -12,7 +12,7 @@
   <samp><strong>English</strong> · <a href="README.zh-CN.md">中文</a></samp>
 </p>
 
-**AI-Agent Engineer** (Python/FastAPI · Swift) | **2 Live App Store Apps** | **57 Merged OSS PRs** (10 repos) | **12 Yrs iOS** | **Open to Remote Contracts**
+**AI-Agent Engineer** (Python/FastAPI · Swift) | **2 Live App Store Apps** | **60 Merged OSS PRs** (10 repos) | **12 Yrs iOS** | **Open to Remote Contracts**
 
 I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I write open-source verification tools for AI-assisted coding and contribute fixes across Python, Go, Rust, TypeScript, and Swift.
 
@@ -24,7 +24,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 
 ## Open-source contributions
 
-- **57 merged PRs across 10 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`17 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`8 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [rea](https://github.com/morluto/rea) (`1 merged`), and [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`).
+- **60 merged PRs across 10 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`18 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`10 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [rea](https://github.com/morluto/rea) (`1 merged`), and [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`).
 
 I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
 
@@ -39,7 +39,7 @@ I focus on repos in domains I already work in or tools I use daily — not drive
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (OpenMontageInc) | **1 merged** ([#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)) | Fixed `videoSrc` `public/` prefix bug breaking Remotion talking-head caption renders (`Fixes #570`) |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review ([#30726](https://github.com/google-gemini/gemini-cli/pull/30726)) | Sweep orphaned `projects.json` tmp files on init |
 
-Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1) — 57 merged PRs across 10 repos so far.
+Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1) — 60 merged PRs across 10 repos so far.
 
 <details>
 <summary>All 24 merged PRs in HKUDS/Vibe-Trading</summary>
@@ -74,7 +74,7 @@ Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix 
 </details>
 
 <details>
-<summary>All 17 merged PRs in l0ng-ai/openidea</summary>
+<summary>All 18 merged PRs in l0ng-ai/openidea</summary>
 
 | PR | What I fixed |
 |:-:|---|
@@ -88,6 +88,7 @@ Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix 
 | [#9527](https://github.com/l0ng-ai/openidea/pull/9527) | Ignored stale upstream tracking after remote deletion so pushing a renamed branch uses its name |
 | [#9162](https://github.com/l0ng-ai/openidea/pull/9162) | Picked up externally created C# source files in the analyzer without requiring a restart |
 | [#9109](https://github.com/l0ng-ai/openidea/pull/9109) | Stopped passing `mvnd`-only `-T1` to plain Maven builds so standard `mvn` reloads stop crashing (`#9099`) |
+| [#9686](https://github.com/l0ng-ai/openidea/pull/9686) | Listed BOM-managed, transitive, and dynamic-version Gradle deps in External Libraries (`#9684`) |
 | [#9036](https://github.com/l0ng-ai/openidea/pull/9036) | Resolved directory Vue imports to `index.vue` so Go to Definition matches Vite and webpack |
 | [#8985](https://github.com/l0ng-ai/openidea/pull/8985) | Used JVM element presentations in navigation breadcrumbs so Java crumbs show class and interface icons |
 | [#8919](https://github.com/l0ng-ai/openidea/pull/8919) | Moved Theme to item 1 in Quick Switch Scheme to match IntelliJ IDEA muscle memory |
@@ -99,7 +100,7 @@ Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix 
 </details>
 
 <details>
-<summary>All 8 merged PRs in stablyai/orca</summary>
+<summary>All 10 merged PRs in stablyai/orca</summary>
 
 | PR | What I fixed |
 |:-:|---|
@@ -109,6 +110,8 @@ Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix 
 | [#63510](https://github.com/stablyai/orca/pull/63510) | Kept user file symlinks out of the codex startup unshare pass so linked configs aren't clobbered |
 | [#63028](https://github.com/stablyai/orca/pull/63028) | Routed Linear GraphQL and OAuth refresh through the proxy-aware HTTP client |
 | [#62964](https://github.com/stablyai/orca/pull/62964) | Surfaced opencode relay credit exhaustion as a provider failure instead of falsely prompting the user to sign in |
+| [#65774](https://github.com/stablyai/orca/pull/65774) | Matched macOS NFC/NFD byte spellings in the run-target picker so accented paths stop vanishing |
+| [#65715](https://github.com/stablyai/orca/pull/65715) | Sent `ESC d` for Ctrl+Delete in Claude Code panes so it deletes the next word, not one char |
 | [#61897](https://github.com/stablyai/orca/pull/61897) | Made the 2000-unit formatter stderr cap UTF-16 surrogate-safe so emoji/CJK output stops crashing truncation |
 | [#61886](https://github.com/stablyai/orca/pull/61886) | Skipped redundant `chmod` on unchanged hook scripts so reinstalls stop bumping file-integrity timestamps |
 
