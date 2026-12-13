@@ -16,7 +16,7 @@
   <samp><a href="README.md">English</a> · <strong>中文</strong></samp>
 </p>
 
-**AI Agent 工程师**（Python/FastAPI · Swift）| **2 款 App Store 上架产品** | **57 个开源 PR 已合入**（10 仓）| **12 年 iOS 工程经验** | **开放远程合同**
+**AI Agent 工程师**（Python/FastAPI · Swift）| **2 款 App Store 上架产品** | **60 个开源 PR 已合入**（10 仓）| **12 年 iOS 工程经验** | **开放远程合同**
 
 独立开发者 / 全栈 AI 工程师，目前主做生产级 AI Agent 系统与全栈应用——从 Python/FastAPI 后端、多 Agent 流水线，到已上架国区与美区 App Store 的原生 SwiftUI 产品「深研 DeepInsight」。技术栈覆盖 Python、Go、Rust、TypeScript、Swift，同时长期维护自用的 AI 编程校验工具。
 
@@ -28,22 +28,22 @@
 
 ## 开源贡献
 
-- **已在 10 个开源仓库合入 57 个 PR**：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[openidea](https://github.com/l0ng-ai/openidea)（17 个 · 持续参与）、[orca](https://github.com/stablyai/orca)（8 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（2 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[rea](https://github.com/morluto/rea)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
+- **已在 10 个开源仓库合入 60 个 PR**：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[openidea](https://github.com/l0ng-ai/openidea)（18 个 · 持续参与）、[orca](https://github.com/stablyai/orca)（10 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（2 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[rea](https://github.com/morluto/rea)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
 
 我只参与自己熟悉领域或每天在用的开源项目，不刷一次性凑数 PR。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余修复大多来自日常在跑的开发工具，或者绕不过去的 iOS 底层 Bug。
 
 | 仓库 | 进度 | 主要改动 |
 |---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
-| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 17 个** · 持续参与 | Rust/Tauri IDE：Maven 构建与配置、Vue/C#/Java 修复、插件市场、ACP 会话发现、VCS、剪贴板、CI |
-| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 8 个** · 持续参与 | CLI 空参数校验、NFC/NFD 收件箱搜索、Agent Hooks、UTF-16 截断安全、中继报错、Linear 代理、codex 软链 |
+| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 18 个** · 持续参与 | Rust/Tauri IDE：Maven 构建与配置、Vue/C#/Java 修复、插件市场、ACP 会话发现、VCS、剪贴板、CI |
+| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 10 个** · 持续参与 | CLI 空参数校验、NFC/NFD 收件箱搜索、Agent Hooks、UTF-16 截断安全、中继报错、Linear 代理、codex 软链 |
 | [pinky](https://github.com/DIYgod/pinky)（DIYgod） | **已合入 1 个**（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
 | [bowel](https://github.com/21stware/bowel)（21stware） | **已合入 1 个**（[#461](https://github.com/21stware/bowel/pull/461)） | 修正 Linux 系统代理文档，按 `gsettings` 后端可用性而非桌面名判断（`Closes #458`） |
 | [rea](https://github.com/morluto/rea)（morluto） | **已合入 1 个**（[#3023](https://github.com/morluto/rea/pull/3023)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置，CLI 与 MCP 跨次生效 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（OpenMontageInc） | **已合入 1 个**（[#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)） | 去掉 `videoSrc` 多余的 `public/` 前缀，修复 Remotion 字幕烧录报错（`Fixes #570`） |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（[#30726](https://github.com/google-gemini/gemini-cli/pull/30726)） | 初始化时清理残留的 `projects.json` 临时文件 |
 
-并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，累计在 10 个仓库合入 57 个 PR。
+并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，累计在 10 个仓库合入 60 个 PR。
 
 <details>
 <summary>HKUDS/Vibe-Trading 全部 24 个已合入 PR</summary>
@@ -78,7 +78,7 @@
 </details>
 
 <details>
-<summary>l0ng-ai/openidea 全部 17 个已合入 PR</summary>
+<summary>l0ng-ai/openidea 全部 18 个已合入 PR</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -92,6 +92,7 @@
 | [#9527](https://github.com/l0ng-ai/openidea/pull/9527) | 远端分支删除后忽略旧跟踪配置，改名分支不再推向旧名 |
 | [#9162](https://github.com/l0ng-ai/openidea/pull/9162) | 外部新建 C# 源文件时自动被分析器感知，不再要求手动重启分析服务 |
 | [#9109](https://github.com/l0ng-ai/openidea/pull/9109) | 仅对 `mvnd` 传递 `-T1` 参数，不再传给原生 Maven，修复普通 `mvn` 重载崩溃（`#9099`） |
+| [#9686](https://github.com/l0ng-ai/openidea/pull/9686) | External Libraries 补齐 BOM 托管、传递与动态版本依赖的 Gradle 依赖展示（`#9684`） |
 | [#9036](https://github.com/l0ng-ai/openidea/pull/9036) | Vue目录导入解析至index.vue，修复跳转定义 |
 | [#8985](https://github.com/l0ng-ai/openidea/pull/8985) | 导航栏面包屑复用JVM元素图标，与项目树和标签页一致 |
 | [#8919](https://github.com/l0ng-ai/openidea/pull/8919) | 快捷切换方案中Theme置顶，对齐IDEA按键习惯 |
@@ -103,7 +104,7 @@
 </details>
 
 <details>
-<summary>stablyai/orca 全部 8 个已合入 PR</summary>
+<summary>stablyai/orca 全部 10 个已合入 PR</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -113,6 +114,8 @@
 | [#63510](https://github.com/stablyai/orca/pull/63510) | codex 启动隔离阶段跳过用户自定义文件软链，避免覆盖本地链接配置 |
 | [#63028](https://github.com/stablyai/orca/pull/63028) | 将 Linear GraphQL 与 OAuth 刷新统一走代理感知 HTTP 客户端，修复代理环境下失效 |
 | [#62964](https://github.com/stablyai/orca/pull/62964) | opencode 中继余额不足时按 provider 失败终止，不再误弹重新登录提示 |
+| [#65774](https://github.com/stablyai/orca/pull/65774) | Run 目标选择器统一 macOS NFC/NFD 字节拼写，带重音路径不再消失 |
+| [#65715](https://github.com/stablyai/orca/pull/65715) | Claude Code 面板中 Ctrl+Delete 改发 `ESC d`，恢复「删除后一个词」而非单字符 |
 | [#61897](https://github.com/stablyai/orca/pull/61897) | 格式化器 stderr 截断至 2000 单元时做 UTF-16 代理对安全保护，防止含非 BMP 字符时崩溃 |
 | [#61886](https://github.com/stablyai/orca/pull/61886) | 未变hook脚本跳过chmod，避免重装改时间戳触发误报 |
 
