@@ -12,7 +12,7 @@
   <samp><strong>English</strong> · <a href="README.zh-CN.md">中文</a></samp>
 </p>
 
-**AI-Agent Engineer** (Python/FastAPI · Swift) | **2 Live App Store Apps** | **69 Merged OSS PRs** (13 repos) | **12 Yrs iOS** | **Open to Remote Contracts**
+**AI-Agent Engineer** (Python/FastAPI · Swift) | **2 Live App Store Apps** | **65 Merged OSS PRs** (12 repos) | **12 Yrs iOS** | **Open to Remote Contracts**
 
 I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I write open-source verification tools for AI-assisted coding and contribute fixes across Python, Go, Rust, TypeScript, and Swift.
 
