@@ -112,6 +112,7 @@ Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix 
 | [#62964](https://github.com/stablyai/orca/pull/62964) | Surfaced opencode relay credit exhaustion as a provider failure instead of falsely prompting the user to sign in |
 | [#65774](https://github.com/stablyai/orca/pull/65774) | Matched macOS NFC/NFD byte spellings in the run-target picker so accented paths stop vanishing |
 | [#65715](https://github.com/stablyai/orca/pull/65715) | Sent `ESC d` for Ctrl+Delete in Claude Code panes so it deletes the next word, not one char |
+| [#67295](https://github.com/stablyai/orca/pull/67295) | Read who asked each Tidy-up turn from the provider's records so memory updates see both sides |
 | [#61897](https://github.com/stablyai/orca/pull/61897) | Made the 2000-unit formatter stderr cap UTF-16 surrogate-safe so emoji/CJK output stops crashing truncation |
 | [#61886](https://github.com/stablyai/orca/pull/61886) | Skipped redundant `chmod` on unchanged hook scripts so reinstalls stop bumping file-integrity timestamps |
 
