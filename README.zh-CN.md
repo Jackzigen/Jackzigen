@@ -116,6 +116,7 @@
 | [#62964](https://github.com/stablyai/orca/pull/62964) | opencode 中继余额不足时按 provider 失败终止，不再误弹重新登录提示 |
 | [#65774](https://github.com/stablyai/orca/pull/65774) | Run 目标选择器统一 macOS NFC/NFD 字节拼写，带重音路径不再消失 |
 | [#65715](https://github.com/stablyai/orca/pull/65715) | Claude Code 面板中 Ctrl+Delete 改发 `ESC d`，恢复「删除后一个词」而非单字符 |
+| [#67295](https://github.com/stablyai/orca/pull/67295) | 从 provider 记录读取 Tidy-up 回合的提问者，记忆更新不再只看到单边 |
 | [#61897](https://github.com/stablyai/orca/pull/61897) | 格式化器 stderr 截断至 2000 单元时做 UTF-16 代理对安全保护，防止含非 BMP 字符时崩溃 |
 | [#61886](https://github.com/stablyai/orca/pull/61886) | 未变hook脚本跳过chmod，避免重装改时间戳触发误报 |
 
