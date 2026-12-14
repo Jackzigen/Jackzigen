@@ -16,7 +16,7 @@
   <samp><a href="README.md">English</a> · <strong>中文</strong></samp>
 </p>
 
-**AI Agent 工程师**（Python/FastAPI · Swift）| **2 款 App Store 上架产品** | **60 个开源 PR 已合入**（10 仓）| **12 年 iOS 工程经验** | **开放远程合同**
+**AI Agent 工程师**（Python/FastAPI · Swift）| **2 款 App Store 上架产品** | **69 个开源 PR 已合入**（13 仓）| **12 年 iOS 工程经验** | **开放远程合同**
 
 独立开发者 / 全栈 AI 工程师，目前主做生产级 AI Agent 系统与全栈应用——从 Python/FastAPI 后端、多 Agent 流水线，到已上架国区与美区 App Store 的原生 SwiftUI 产品「深研 DeepInsight」。技术栈覆盖 Python、Go、Rust、TypeScript、Swift，同时长期维护自用的 AI 编程校验工具。
 
@@ -28,7 +28,7 @@
 
 ## 开源贡献
 
-- **已在 10 个开源仓库合入 60 个 PR**：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[openidea](https://github.com/l0ng-ai/openidea)（18 个 · 持续参与）、[orca](https://github.com/stablyai/orca)（10 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（2 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[rea](https://github.com/morluto/rea)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
+- **已在 10 个开源仓库合入 69 个 PR**：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[openidea](https://github.com/l0ng-ai/openidea)（18 个 · 持续参与）、[orca](https://github.com/stablyai/orca)（11 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（2 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[rea](https://github.com/morluto/rea)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
 
 我只参与自己熟悉领域或每天在用的开源项目，不刷一次性凑数 PR。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余修复大多来自日常在跑的开发工具，或者绕不过去的 iOS 底层 Bug。
 
@@ -36,14 +36,14 @@
 |---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
 | [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 18 个** · 持续参与 | Rust/Tauri IDE：Maven 构建与配置、Vue/C#/Java 修复、插件市场、ACP 会话发现、VCS、剪贴板、CI |
-| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 10 个** · 持续参与 | CLI 空参数校验、NFC/NFD 收件箱搜索、Agent Hooks、UTF-16 截断安全、中继报错、Linear 代理、codex 软链 |
+| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 11 个** · 持续参与 | CLI 空参数校验、NFC/NFD 收件箱搜索、Agent Hooks、UTF-16 截断安全、中继报错、Linear 代理、codex 软链 |
 | [pinky](https://github.com/DIYgod/pinky)（DIYgod） | **已合入 1 个**（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
 | [bowel](https://github.com/21stware/bowel)（21stware） | **已合入 1 个**（[#461](https://github.com/21stware/bowel/pull/461)） | 修正 Linux 系统代理文档，按 `gsettings` 后端可用性而非桌面名判断（`Closes #458`） |
 | [rea](https://github.com/morluto/rea)（morluto） | **已合入 1 个**（[#3023](https://github.com/morluto/rea/pull/3023)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置，CLI 与 MCP 跨次生效 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（OpenMontageInc） | **已合入 1 个**（[#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)） | 去掉 `videoSrc` 多余的 `public/` 前缀，修复 Remotion 字幕烧录报错（`Fixes #570`） |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（[#30726](https://github.com/google-gemini/gemini-cli/pull/30726)） | 初始化时清理残留的 `projects.json` 临时文件 |
 
-并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，累计在 10 个仓库合入 60 个 PR。
+并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，累计在 10 个仓库合入 69 个 PR。
 
 <details>
 <summary>HKUDS/Vibe-Trading 全部 24 个已合入 PR</summary>
@@ -104,7 +104,7 @@
 </details>
 
 <details>
-<summary>stablyai/orca 全部 10 个已合入 PR</summary>
+<summary>stablyai/orca 全部 11 个已合入 PR</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -122,7 +122,7 @@
 </details>
 
 <details>
-<summary>其他仓库（8 个已合入）</summary>
+<summary>其他仓库（10 个已合入）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
@@ -133,9 +133,22 @@
 | [linger](https://github.com/simplexai-labs/linger) | [#848](https://github.com/simplexai-labs/linger/pull/848) | 启动前校验所选Pi模型凭证，缺密钥时立即报错不再中途崩 |
 | [bowel](https://github.com/21stware/bowel) | [#461](https://github.com/21stware/bowel/pull/461) | 修正Linux代理文档，改按gsettings后端判断 |
 | [rea](https://github.com/morluto/rea) | [#3023](https://github.com/morluto/rea/pull/3023) | 新增配置持久化Provider设置，CLI与MCP生效 |
+| [rea](https://github.com/morluto/rea) | [#15422](https://github.com/morluto/rea/pull/15422) | managed 边界校验接受 `inspect_native_exports` 证据，PE/ELF 覆盖不再误降级为不支持 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#592](https://github.com/OpenMontageInc/OpenMontage/pull/592) | 去掉videoSrc前缀，修复Remotion渲染报错 |
 
 </details>
+
+<details>
+<summary>更多仓库（3 个已合入）：rust-anything（2）· langcore（1）</summary>
+
+| 仓库 | PR | 修了什么 |
+|---|:-:|---|
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2267](https://github.com/erkamyaman/rust-anything/pull/2267) | doctor 输出点名过期的 `ANDROID_NDK_HOME` 路径，不再只报一句「不可用的 NDK」 |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2266](https://github.com/erkamyaman/rust-anything/pull/2266) | Codex TOML 多行解析错误压成单行，终端表格行恢复可读 |
+| [langcore](https://github.com/Misakago/langcore-live2d-studio) | [#247](https://github.com/Misakago/langcore-live2d-studio/pull/247) | agent driver 桥接对卡死与畸形输入容错，修掉可靠性 issue 清单 |
+
+</details>
+
 
 ---
 
