@@ -24,7 +24,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 
 ## Open-source contributions
 
-- **69 merged PRs across 13 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`18 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`11 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [rea](https://github.com/morluto/rea) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`2 merged`), and [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`).
+- **76 merged PRs across 13 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`18 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`11 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [rea](https://github.com/morluto/rea) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`2 merged`), and [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`).
 
 I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
 
@@ -39,7 +39,7 @@ I focus on repos in domains I already work in or tools I use daily — not drive
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (OpenMontageInc) | **1 merged** ([#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)) | Fixed `videoSrc` `public/` prefix bug breaking Remotion talking-head caption renders (`Fixes #570`) |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review ([#30726](https://github.com/google-gemini/gemini-cli/pull/30726)) | Sweep orphaned `projects.json` tmp files on init |
 
-Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1) — 69 merged PRs across 13 repos so far.
+Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: smaller merged fixes in `safe-anything` (2), `bla` (1), and `linger` (1) — 76 merged PRs across 13 repos so far.
 
 <details>
 <summary>All 24 merged PRs in HKUDS/Vibe-Trading</summary>
@@ -214,5 +214,5 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-14 12:03 UTC): **181** commits · **173** PRs · **14** reviews · **4** issues · 69 repos · 6 followers
+> 📊 **Live stats** (2026-12-15 12:00 UTC): **193** commits · **196** PRs · **15** reviews · **5** issues · 69 repos · 6 followers
 <!-- agy-stats:end -->
