@@ -16,7 +16,7 @@
   <samp><a href="README.md">English</a> · <strong>中文</strong></samp>
 </p>
 
-**AI Agent 工程师**（Python/FastAPI · Swift）| **2 款 App Store 上架产品** | **65 个开源 PR 已合入**（12 仓）| **12 年 iOS 工程经验** | **开放远程合同**
+**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **76+ 个 PR 已合入**（13 仓）| **开放远程合同**
 
 独立开发者 / 全栈 AI 工程师，目前主做生产级 AI Agent 系统与全栈应用——从 Python/FastAPI 后端、多 Agent 流水线，到已上架国区与美区 App Store 的原生 SwiftUI 产品「深研 DeepInsight」。技术栈覆盖 Python、Go、Rust、TypeScript、Swift，同时长期维护自用的 AI 编程校验工具。
 
