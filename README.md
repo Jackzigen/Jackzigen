@@ -24,7 +24,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 
 ## Open-source contributions
 
-- **85 merged PRs across 15 repos:** [openidea](https://github.com/l0ng-ai/openidea) (`26 merged · ongoing`), [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [orca](https://github.com/stablyai/orca) (`17 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`4 merged`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`3 merged`), [rea](https://github.com/morluto/rea) (`2 merged`), [freefall](https://github.com/walidboulanouar/freefall) (`in review · ongoing`), [iDroid](https://github.com/tiann/iDroid) (`1 merged`), [tear](https://github.com/anomalyco/tear) (`1 merged`), [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`).
+- **86 merged PRs across 16 repos:** [openidea](https://github.com/l0ng-ai/openidea) (`26 merged · ongoing`), [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [orca](https://github.com/stablyai/orca) (`17 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`4 merged`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`3 merged`), [rea](https://github.com/morluto/rea) (`2 merged`), [freefall](https://github.com/walidboulanouar/freefall) (`in review · ongoing`), [iDroid](https://github.com/tiann/iDroid) (`1 merged`), [tear](https://github.com/anomalyco/tear) (`1 merged`), [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`).
 
 I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
 
@@ -214,5 +214,5 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-15 12:00 UTC): **193** commits · **196** PRs · **15** reviews · **5** issues · 69 repos · 6 followers
+> 📊 **Live stats** (2026-12-17 12:00 UTC): **216** commits · **234** PRs · **18** reviews · **5** issues · 74 repos · 7 followers
 <!-- agy-stats:end -->
