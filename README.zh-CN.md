@@ -16,7 +16,7 @@
   <samp><a href="README.md">English</a> · <strong>中文</strong></samp>
 </p>
 
-**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **76+ 个 PR 已合入**（13 仓）| **开放远程合同**
+**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **85+ 个 PR 已合入**（15 仓）| **开放远程合同**
 
 独立开发者 / 全栈 AI 工程师，目前主做生产级 AI Agent 系统与全栈应用——从 Python/FastAPI 后端、多 Agent 流水线，到已上架国区与美区 App Store 的原生 SwiftUI 产品「深研 DeepInsight」。技术栈覆盖 Python、Go、Rust、TypeScript、Swift，同时长期维护自用的 AI 编程校验工具。
 
@@ -28,7 +28,7 @@
 
 ## 开源贡献
 
-- **已在 10 个开源仓库合入 69 个 PR**：[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[openidea](https://github.com/l0ng-ai/openidea)（18 个 · 持续参与）、[orca](https://github.com/stablyai/orca)（11 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（2 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[rea](https://github.com/morluto/rea)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
+- **已在 15 个开源仓库合入 85 个 PR**：[openidea](https://github.com/l0ng-ai/openidea)（26 个 · 持续参与）、[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[orca](https://github.com/stablyai/orca)（17 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（4 个）、[rust-anything](https://github.com/erkamyaman/rust-anything)（3 个）、[rea](https://github.com/morluto/rea)（2 个）、[freefall](https://github.com/walidboulanouar/freefall)（审阅中 · 持续参与）、[iDroid](https://github.com/tiann/iDroid)（1 个）、[tear](https://github.com/anomalyco/tear)（1 个）、[langcore](https://github.com/Misakago/langcore-live2d-studio)（1 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
 
 我只参与自己熟悉领域或每天在用的开源项目，不刷一次性凑数 PR。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余修复大多来自日常在跑的开发工具，或者绕不过去的 iOS 底层 Bug。
 
