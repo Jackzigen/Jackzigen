@@ -12,7 +12,7 @@
   <samp><strong>English</strong> · <a href="README.zh-CN.md">中文</a></samp>
 </p>
 
-**AI-Agent Engineer** (Python/FastAPI · Swift) | **12 Yrs iOS** (helped ship 10M+ user apps) | **13-Agent Prod Pipeline** | **2 Solo App Store Apps** | **76+ Merged OSS PRs** (13 repos) | **Open to Remote Contracts**
+**AI-Agent Engineer** (Python/FastAPI · Swift) | **12 Yrs iOS** (helped ship 10M+ user apps) | **13-Agent Prod Pipeline** | **2 Solo App Store Apps** | **85+ Merged OSS PRs** (15 repos) | **Open to Remote Contracts**
 
 I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I write open-source verification tools for AI-assisted coding and contribute fixes across Python, Go, Rust, TypeScript, and Swift.
 
@@ -24,7 +24,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 
 ## Open-source contributions
 
-- **76 merged PRs across 13 repos:** [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [openidea](https://github.com/l0ng-ai/openidea) (`18 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`11 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`2 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [rea](https://github.com/morluto/rea) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`2 merged`), and [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`).
+- **85 merged PRs across 15 repos:** [openidea](https://github.com/l0ng-ai/openidea) (`26 merged · ongoing`), [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [orca](https://github.com/stablyai/orca) (`17 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`4 merged`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`3 merged`), [rea](https://github.com/morluto/rea) (`2 merged`), [freefall](https://github.com/walidboulanouar/freefall) (`in review · ongoing`), [iDroid](https://github.com/tiann/iDroid) (`1 merged`), [tear](https://github.com/anomalyco/tear) (`1 merged`), [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`).
 
 I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
 
