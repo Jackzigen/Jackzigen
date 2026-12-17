@@ -35,15 +35,15 @@
 | 仓库 | 进度 | 主要改动 |
 |---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
-| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 18 个** · 持续参与 | Rust/Tauri IDE：Maven 构建与配置、Vue/C#/Java 修复、插件市场、ACP 会话发现、VCS、剪贴板、CI |
-| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 11 个** · 持续参与 | CLI 空参数校验、NFC/NFD 收件箱搜索、Agent Hooks、UTF-16 截断安全、中继报错、Linear 代理、codex 软链 |
+| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 26 个** · 持续参与 | Rust/Tauri IDE：Maven 构建与配置、Vue/C#/Java 修复、插件市场、ACP 会话发现、VCS、剪贴板、CI |
+| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 17 个** · 持续参与 | CLI 空参数校验族（恢复命令/wait-submit/direction）、NFC/NFD 收件箱搜索、worktree 跨主机谱系、Gitea 分页、GitLab 编码、Agent Hooks、UTF-16 截断安全 |
 | [pinky](https://github.com/DIYgod/pinky)（DIYgod） | **已合入 1 个**（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
 | [bowel](https://github.com/21stware/bowel)（21stware） | **已合入 1 个**（[#461](https://github.com/21stware/bowel/pull/461)） | 修正 Linux 系统代理文档，按 `gsettings` 后端可用性而非桌面名判断（`Closes #458`） |
 | [rea](https://github.com/morluto/rea)（morluto） | **已合入 1 个**（[#3023](https://github.com/morluto/rea/pull/3023)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置，CLI 与 MCP 跨次生效 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（OpenMontageInc） | **已合入 1 个**（[#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)） | 去掉 `videoSrc` 多余的 `public/` 前缀，修复 Remotion 字幕烧录报错（`Fixes #570`） |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（[#30726](https://github.com/google-gemini/gemini-cli/pull/30726)） | 初始化时清理残留的 `projects.json` 临时文件 |
 
-并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，累计在 10 个仓库合入 69 个 PR。
+并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，另有 `safe-anything`（4）、`rust-anything`（3）、`freefall`（审阅中）、`tear`、`iDroid`、`bla`、`linger` 零星合入，累计在 15 个仓库合入 85 个 PR。
 
 <details>
 <summary>HKUDS/Vibe-Trading 全部 24 个已合入 PR</summary>
