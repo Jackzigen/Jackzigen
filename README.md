@@ -31,8 +31,8 @@ I focus on repos in domains I already work in or tools I use daily — not drive
 | Repo | Status | What the PRs cover |
 |---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | **24 merged** · 2 months | Data loaders, backtest & paper-trade engine, agent runtime, grounding & eval fixes |
-| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | **18 merged** · ongoing | Rust/Tauri IDE: Maven builds & profiles, Vue/C#/Java fixes, plugins, ACP discovery, VCS, clipboard, CI |
-| [orca](https://github.com/stablyai/orca) (stablyai) | **11 merged** · ongoing | CLI flag guards, NFC/NFD inbox search, agent hooks, UTF-16 safety, relay errors, Linear proxy, codex symlinks |
+| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | **26 merged** · ongoing | Rust/Tauri IDE: Maven builds & profiles, Vue/C#/Java fixes, plugins, ACP discovery, VCS, clipboard, CI |
+| [orca](https://github.com/stablyai/orca) (stablyai) | **17 merged** · ongoing | CLI flag-guard family (recovery/wait-submit/direction), NFC/NFD inbox search, worktree cross-host lineage, Gitea pagination, GitLab encoding, agent hooks, UTF-16 safety |
 | [pinky](https://github.com/DIYgod/pinky) (DIYgod) | **1 merged** ([#284](https://github.com/DIYgod/pinky/pull/284)) | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% (`Closes #283`) |
 | [bowel](https://github.com/21stware/bowel) (21stware) | **1 merged** ([#461](https://github.com/21stware/bowel/pull/461)) | Clarified Linux system-proxy docs to match `gsettings` backend detection (`Closes #458`) |
 | [rea](https://github.com/morluto/rea) (morluto) | **1 merged** ([#3023](https://github.com/morluto/rea/pull/3023)) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs |
