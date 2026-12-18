@@ -190,6 +190,21 @@ git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 sc
 
 ---
 
+## Gumroad products
+
+Production-ready kits and playbooks on [Gumroad](https://zigentron.gumroad.com):
+
+- [SwiftUI Backend Launch Kit](https://zigentron.gumroad.com/l/mnqswt) — $39
+- [Evidence Web Archive Kit](https://zigentron.gumroad.com/l/bfeyk) — $29
+- [Self-Hosted Uptime Monitor Kit](https://zigentron.gumroad.com/l/ubmvh) — $19
+- [LLM Gateway Deploy Kit](https://zigentron.gumroad.com/l/dfoww) — $29
+- [Invoice OCR Extraction Kit](https://zigentron.gumroad.com/l/wcagw) — $29
+- [Docling Production Deploy Kit](https://zigentron.gumroad.com/l/xlhrkt) — $29
+- [API Load Test Playbook Kit](https://zigentron.gumroad.com/l/vkxgz) — $39
+- [Product Photo Background Kit](https://zigentron.gumroad.com/l/dhwmss) — $39
+- [Docs-to-Markdown Batch Kit](https://zigentron.gumroad.com/l/xzggz) — $29
+- [AI Coding Reliability Kit — Stop Fake-Green CI](https://zigentron.gumroad.com/l/wnqzl) — $39
+
 ## Work with me
 
 I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailto:zigenhan@gmail.com)** (Jason Han).
