@@ -194,11 +194,11 @@ git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 sc
 
 Production-ready kits and playbooks on [Gumroad](https://zigentron.gumroad.com):
 
-- [SwiftUI Backend Launch Kit](https://zigentron.gumroad.com/l/mnqswt) — $39
-- [Evidence Web Archive Kit](https://zigentron.gumroad.com/l/bfeyk) — $29
-- [Self-Hosted Uptime Monitor Kit](https://zigentron.gumroad.com/l/ubmvh) — $19
-- [LLM Gateway Deploy Kit](https://zigentron.gumroad.com/l/dfoww) — $29
-- [Invoice OCR Extraction Kit](https://zigentron.gumroad.com/l/wcagw) — $29
+- [SwiftUI Backend Launch Kit](https://zigentron.gumroad.com/l/kaldzp) — $39
+- [Evidence Web Archive Kit](https://zigentron.gumroad.com/l/bfxtrx) — $29
+- [Self-Hosted Uptime Monitor Kit](https://zigentron.gumroad.com/l/bifqge) — $19
+- [LLM Gateway Deploy Kit](https://zigentron.gumroad.com/l/cnaclz) — $29
+- [Invoice OCR Extraction Kit](https://zigentron.gumroad.com/l/gqwckx) — $29
 - [Docling Production Deploy Kit](https://zigentron.gumroad.com/l/xlhrkt) — $29
 - [API Load Test Playbook Kit](https://zigentron.gumroad.com/l/vkxgz) — $39
 - [Product Photo Background Kit](https://zigentron.gumroad.com/l/dhwmss) — $39
