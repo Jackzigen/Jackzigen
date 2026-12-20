@@ -16,7 +16,7 @@
   <samp><a href="README.md">English</a> · <strong>中文</strong></samp>
 </p>
 
-**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **85+ 个 PR 已合入**（15 仓）| **开放远程合同**
+**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **106 个 PR 已合入**（17 仓）| **开放远程合同**
 
 独立开发者 / 全栈 AI 工程师，目前主做生产级 AI Agent 系统与全栈应用——从 Python/FastAPI 后端、多 Agent 流水线，到已上架国区与美区 App Store 的原生 SwiftUI 产品「深研 DeepInsight」。技术栈覆盖 Python、Go、Rust、TypeScript、Swift，同时长期维护自用的 AI 编程校验工具。
 
@@ -28,22 +28,26 @@
 
 ## 开源贡献
 
-- **已在 15 个开源仓库合入 85 个 PR**：[openidea](https://github.com/l0ng-ai/openidea)（26 个 · 持续参与）、[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[orca](https://github.com/stablyai/orca)（17 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（4 个）、[rust-anything](https://github.com/erkamyaman/rust-anything)（3 个）、[rea](https://github.com/morluto/rea)（2 个）、[freefall](https://github.com/walidboulanouar/freefall)（审阅中 · 持续参与）、[iDroid](https://github.com/tiann/iDroid)（1 个）、[tear](https://github.com/anomalyco/tear)（1 个）、[langcore](https://github.com/Misakago/langcore-live2d-studio)（1 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）。
+- **已在 17 个开源仓库合入 106 个 PR**：[openidea](https://github.com/l0ng-ai/openidea)（36 个 · 持续参与）、[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[orca](https://github.com/stablyai/orca)（21 个 · 持续参与）、[rust-anything](https://github.com/erkamyaman/rust-anything)（6 个）、[safe-anything](https://github.com/erkamyaman/safe-anything)（4 个）、[iDroid](https://github.com/tiann/iDroid)（2 个）、[cc-switch](https://github.com/farion1231/cc-switch)（2 个）、[rea](https://github.com/morluto/rea)（2 个）、[FreeHand](https://github.com/microsoft/FreeHand)（1 个）、[sleepytoken](https://github.com/erkamyaman/sleepytoken)（1 个）、[tear](https://github.com/anomalyco/tear)（1 个）、[langcore](https://github.com/Misakago/langcore-live2d-studio)（1 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）；[freefall](https://github.com/walidboulanouar/freefall)（审阅中 · 持续参与）。
 
 我只参与自己熟悉领域或每天在用的开源项目，不刷一次性凑数 PR。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余修复大多来自日常在跑的开发工具，或者绕不过去的 iOS 底层 Bug。
 
 | 仓库 | 进度 | 主要改动 |
 |---|---|---|
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
-| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 26 个** · 持续参与 | Rust/Tauri IDE：Maven 构建与配置、Vue/C#/Java 修复、插件市场、ACP 会话发现、VCS、剪贴板、CI |
-| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 17 个** · 持续参与 | CLI 空参数校验族（恢复命令/wait-submit/direction）、NFC/NFD 收件箱搜索、worktree 跨主机谱系、Gitea 分页、GitLab 编码、Agent Hooks、UTF-16 截断安全 |
+| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 36 个** · 持续参与 | Rust/Tauri IDE：Maven 与 Gradle 构建、Java/Kotlin/Vue/Svelte/C#/.NET 修复、插件市场、ACP 会话发现、VCS、编辑器与控制台、剪贴板、CI |
+| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 21 个** · 持续参与 | CLI 空参数校验族（恢复命令/wait-submit/direction）、NFC/NFD 收件箱搜索、worktree 跨主机谱系、Gitea 分页、GitLab 编码、Agent Hooks、UTF-16 截断安全、Claude/Codex 机器人与编辑器修复 |
+| [cc-switch](https://github.com/farion1231/cc-switch)（farion1231） | **已合入 2 个**（[#10699](https://github.com/farion1231/cc-switch/pull/10699)、[#10650](https://github.com/farion1231/cc-switch/pull/10650)） | 避免将 Codex 时间提醒写入 system prompt；兼容 `omp` 全新安装时的空 flow providers 头 |
+| [iDroid](https://github.com/tiann/iDroid)（tiann） | **已合入 2 个**（[#3874](https://github.com/tiann/iDroid/pull/3874)、[#1138](https://github.com/tiann/iDroid/pull/1138)） | 保持数位板走手写笔（stylus）输入路径；内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
+| [rea](https://github.com/morluto/rea)（morluto） | **已合入 2 个**（[#3023](https://github.com/morluto/rea/pull/3023)、[#15422](https://github.com/morluto/rea/pull/15422)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置；managed 边界校验接受 `inspect_native_exports` 证据 |
+| [FreeHand](https://github.com/microsoft/FreeHand)（Microsoft） | **已合入 1 个**（[#825](https://github.com/microsoft/FreeHand/pull/825)） | 遇到 `invalid_prompt` 流式失败时不再重试 |
+| [sleepytoken](https://github.com/erkamyaman/sleepytoken)（erkamyaman） | **已合入 1 个**（[#534](https://github.com/erkamyaman/sleepytoken/pull/534)） | 输出目录缺失时明确提示尚未运行过夜间任务 |
 | [pinky](https://github.com/DIYgod/pinky)（DIYgod） | **已合入 1 个**（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
 | [bowel](https://github.com/21stware/bowel)（21stware） | **已合入 1 个**（[#461](https://github.com/21stware/bowel/pull/461)） | 修正 Linux 系统代理文档，按 `gsettings` 后端可用性而非桌面名判断（`Closes #458`） |
-| [rea](https://github.com/morluto/rea)（morluto） | **已合入 1 个**（[#3023](https://github.com/morluto/rea/pull/3023)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置，CLI 与 MCP 跨次生效 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（OpenMontageInc） | **已合入 1 个**（[#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)） | 去掉 `videoSrc` 多余的 `public/` 前缀，修复 Remotion 字幕烧录报错（`Fixes #570`） |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（[#30726](https://github.com/google-gemini/gemini-cli/pull/30726)） | 初始化时清理残留的 `projects.json` 临时文件 |
 
-并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`magpie` 则停留在根因分析而非补丁。另外在 `safe-anything`（2）、`bla`（1）、`linger`（1）有零星修复合入，另有 `safe-anything`（4）、`rust-anything`（3）、`freefall`（审阅中）、`tear`、`iDroid`、`bla`、`linger` 零星合入，累计在 15 个仓库合入 85 个 PR。
+并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`freefall` 也在审阅中，`magpie` 则停留在根因分析而非补丁。其余合入分布在 `rust-anything`（6）、`safe-anything`（4）、`tear`（1）、`langcore`（1）、`bla`（1）、`linger`（1），累计已在 17 个仓库合入 106 个 PR。
 
 <details>
 <summary>HKUDS/Vibe-Trading 全部 24 个已合入 PR</summary>
@@ -78,10 +82,28 @@
 </details>
 
 <details>
-<summary>l0ng-ai/openidea 全部 18 个已合入 PR</summary>
+<summary>l0ng-ai/openidea 全部 36 个已合入 PR</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#11515](https://github.com/l0ng-ai/openidea/pull/11515) | 程序已自带样式的运行输出行不再被日志级别配色覆盖 |
+| [#11398](https://github.com/l0ng-ai/openidea/pull/11398) | 自定义标签着色器保留 Svelte 组件标签的完整名称 |
+| [#11386](https://github.com/l0ng-ai/openidea/pull/11386) | `jdtls` 未服务当前项目时让 Kotlin 桥接保持静默 |
+| [#11368](https://github.com/l0ng-ai/openidea/pull/11368) | 为 Git Log 变更文件列表包裹带总数的根节点 |
+| [#11361](https://github.com/l0ng-ai/openidea/pull/11361) | 支持在预览标签页中连续步进查看多文件 Show Diff 链 |
+| [#11255](https://github.com/l0ng-ai/openidea/pull/11255) | provided 依赖探测失败时保留已解析的运行时 classpath |
+| [#11222](https://github.com/l0ng-ai/openidea/pull/11222) | 对旧版 .NET Framework 项目返回明确可操作的错误提示 |
+| [#11196](https://github.com/l0ng-ai/openidea/pull/11196) | 暂停态的运行控制台执行 Clear All 后保持暂停 |
+| [#11165](https://github.com/l0ng-ai/openidea/pull/11165) | 兼容 JDBC 表清单中 `TABLE_TYPE` 为 null 的情况 |
+| [#11003](https://github.com/l0ng-ai/openidea/pull/11003) | 顶部插入新提交时保持 Git Log 滚动位置停留在顶部 |
+| [#10712](https://github.com/l0ng-ai/openidea/pull/10712) | 支持解析本地化语言格式的 Tomcat 部署生命周期日志行 |
+| [#10609](https://github.com/l0ng-ai/openidea/pull/10609) | 允许 ESLint 对其配置目录下的 HTML 文件执行检查与自动修复 |
+| [#10569](https://github.com/l0ng-ai/openidea/pull/10569) | 并列关联的多个 Gradle 构建改由同一 `java-analyzer` 实例统一服务 |
+| [#10529](https://github.com/l0ng-ai/openidea/pull/10529) | 当前聚焦输入关闭时将焦点自动移交至下一个标签页 |
+| [#10271](https://github.com/l0ng-ai/openidea/pull/10271) | 滚动时将视口渲染覆盖范围扩展至最大滚轮步长之外 |
+| [#10153](https://github.com/l0ng-ai/openidea/pull/10153) | 模型发现探测恢复会话被拒时回退到 `session/new` |
+| [#10061](https://github.com/l0ng-ai/openidea/pull/10061) | 预留的发现会话失效消失时回退到 `session/new` |
+| [#10029](https://github.com/l0ng-ai/openidea/pull/10029) | 跨 Windows 路径分隔符对已打开与最近项目列表去重 |
 | [#9696](https://github.com/l0ng-ai/openidea/pull/9696) | Linux桌面模板移出oxfmt校验，免前端CI误挂 |
 | [#9695](https://github.com/l0ng-ai/openidea/pull/9695) | 解除编辑器API加载期IPC调用，修复mock单测 |
 | [#9657](https://github.com/l0ng-ai/openidea/pull/9657) | 关闭模型发现ACP会话并标临时态，防止孤儿会话无限累积 |
@@ -104,10 +126,20 @@
 </details>
 
 <details>
-<summary>stablyai/orca 全部 11 个已合入 PR</summary>
+<summary>stablyai/orca 全部 21 个已合入 PR</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#74380](https://github.com/stablyai/orca/pull/74380) | 调用 `claude auth login` 时不再附带 `--plugin-dir` 参数 |
+| [#73420](https://github.com/stablyai/orca/pull/73420) | 房间机器人回合的 prompt 改用所属话题标题命名 |
+| [#73289](https://github.com/stablyai/orca/pull/73289) | 向 Codex 机器人自建的 stdio 服务透传调用方会话 ID |
+| [#71852](https://github.com/stablyai/orca/pull/71852) | 固定账号启动时剔除继承下来的 OAuth token |
+| [#70422](https://github.com/stablyai/orca/pull/70422) | Cursor 以扩展方式安装时保留按行号打开文件能力 |
+| [#69936](https://github.com/stablyai/orca/pull/69936) | 无论应用语言如何，在 Agents 设置中正确翻译已知推理强度选项 |
+| [#69473](https://github.com/stablyai/orca/pull/69473) | 在触发编辑器 50 MB 文本阈值前先识别本地二进制文件 |
+| [#69211](https://github.com/stablyai/orca/pull/69211) | 标题不含 ASCII 字符时改按身份标识为工作项命名 |
+| [#69187](https://github.com/stablyai/orca/pull/69187) | 在 Go to Symbol 中列出 Ruby 运算符与 setter 方法 |
+| [#68678](https://github.com/stablyai/orca/pull/68678) | 将多行纯标记输出识别为静默结果 |
 | [#64703](https://github.com/stablyai/orca/pull/64703) | 收件箱搜索统一NFC/NFD，修复Mac目录搜不到 |
 | [#64300](https://github.com/stablyai/orca/pull/64300) | 拒绝send命令空目标参数，防空变量静默发错会话 |
 | [#64250](https://github.com/stablyai/orca/pull/64250) | 拒绝launch空白prompt，防拉起空转Agent |
@@ -123,10 +155,16 @@
 </details>
 
 <details>
-<summary>其他仓库（10 个已合入）</summary>
+<summary>其他仓库（15 个已合入）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#10699](https://github.com/farion1231/cc-switch/pull/10699) | 兼容 `omp` 全新安装时的空 flow providers 请求头 |
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#10650](https://github.com/farion1231/cc-switch/pull/10650) | 代理转发时避免将 Codex 时间提醒混入 system prompt |
+| [iDroid](https://github.com/tiann/iDroid) | [#3874](https://github.com/tiann/iDroid/pull/3874) | 保持数位板设备走手写笔（stylus）输入路径 |
+| [iDroid](https://github.com/tiann/iDroid) | [#1138](https://github.com/tiann/iDroid/pull/1138) | 内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | 遇到 `invalid_prompt` 流式失败时不再重试 |
+| [sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#534](https://github.com/erkamyaman/sleepytoken/pull/534) | 输出目录不存在时明确提示尚未运行过夜间任务 |
 | [pinky](https://github.com/DIYgod/pinky) | [#284](https://github.com/DIYgod/pinky/pull/284) | 断链前先关无障碍，修复iPhone息屏CPU飙90% |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | 补全Flask两种DEBUG开关检测，不再漏报漏洞 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | 未知MCP工具返JSON-RPC错误，不伪装工具输出 |
@@ -140,10 +178,14 @@
 </details>
 
 <details>
-<summary>更多仓库（3 个已合入）：rust-anything（2）· langcore（1）</summary>
+<summary>更多仓库（7 个已合入）：rust-anything（6）· langcore（1）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2593](https://github.com/erkamyaman/rust-anything/pull/2593) | 拒绝生成列号倒退的 source map 映射 |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2592](https://github.com/erkamyaman/rust-anything/pull/2592) | 防止最大尺寸的引擎组件溢出缓冲区 |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2591](https://github.com/erkamyaman/rust-anything/pull/2591) | 拒绝畸形 chunked 响应体，不再录成脏数据 |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2404](https://github.com/erkamyaman/rust-anything/pull/2404) | 代码生成阶段保持仅打印 effects 绑定的 `after` 映射不可变 |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2267](https://github.com/erkamyaman/rust-anything/pull/2267) | doctor 输出点名过期的 `ANDROID_NDK_HOME` 路径，不再只报一句「不可用的 NDK」 |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2266](https://github.com/erkamyaman/rust-anything/pull/2266) | Codex TOML 多行解析错误压成单行，终端表格行恢复可读 |
 | [langcore](https://github.com/Misakago/langcore-live2d-studio) | [#247](https://github.com/Misakago/langcore-live2d-studio/pull/247) | agent driver 桥接对卡死与畸形输入容错，修掉可靠性 issue 清单 |
@@ -218,5 +260,5 @@ git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 sc
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-19 12:00 UTC): **247** commits · **287** PRs · **21** reviews · **5** issues · 75 repos · 8 followers
+> 📊 **Live stats** (2026-12-20 12:00 UTC): **247** commits · **312** PRs · **21** reviews · **5** issues · 75 repos · 8 followers
 <!-- agy-stats:end -->
