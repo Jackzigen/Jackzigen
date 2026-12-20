@@ -24,7 +24,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 
 ## Open-source contributions
 
-- **106 merged PRs across 17 repos:** [openidea](https://github.com/l0ng-ai/openidea) (`36 merged · ongoing`), [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [orca](https://github.com/stablyai/orca) (`21 merged · ongoing`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`6 merged`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`4 merged`), [iDroid](https://github.com/tiann/iDroid) (`2 merged`), [cc-switch](https://github.com/farion1231/cc-switch) (`2 merged`), [rea](https://github.com/morluto/rea) (`2 merged`), [FreeHand](https://github.com/microsoft/FreeHand) (`1 merged`), [sleepytoken](https://github.com/erkamyaman/sleepytoken) (`1 merged`), [tear](https://github.com/anomalyco/tear) (`1 merged`), [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`); [freefall](https://github.com/walidboulanouar/freefall) (`in review · ongoing`).
+- **108 merged PRs across 17 repos:** [openidea](https://github.com/l0ng-ai/openidea) (`36 merged · ongoing`), [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [orca](https://github.com/stablyai/orca) (`21 merged · ongoing`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`6 merged`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`4 merged`), [iDroid](https://github.com/tiann/iDroid) (`2 merged`), [cc-switch](https://github.com/farion1231/cc-switch) (`2 merged`), [rea](https://github.com/morluto/rea) (`2 merged`), [FreeHand](https://github.com/microsoft/FreeHand) (`1 merged`), [sleepytoken](https://github.com/erkamyaman/sleepytoken) (`1 merged`), [tear](https://github.com/anomalyco/tear) (`1 merged`), [langcore](https://github.com/Misakago/langcore-live2d-studio) (`1 merged`), [pinky](https://github.com/DIYgod/pinky) (`1 merged`), [bla](https://github.com/qybaihe/bla) (`1 merged`), [linger](https://github.com/simplexai-labs/linger) (`1 merged`), [bowel](https://github.com/21stware/bowel) (`1 merged`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`); [freefall](https://github.com/walidboulanouar/freefall) (`in review · ongoing`).
 
 I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
 
@@ -43,7 +43,7 @@ I focus on repos in domains I already work in or tools I use daily — not drive
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (OpenMontageInc) | **1 merged** ([#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)) | Fixed `videoSrc` `public/` prefix bug breaking Remotion talking-head caption renders (`Fixes #570`) |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review ([#30726](https://github.com/google-gemini/gemini-cli/pull/30726)) | Sweep orphaned `projects.json` tmp files on init |
 
-Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, `freefall` is still in review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: additional merged fixes across `rust-anything` (6), `safe-anything` (4), `tear` (1), `langcore` (1), `bla` (1), and `linger` (1) — 106 merged PRs across 17 repos in total.
+Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, `freefall` is still in review, and my work in `magpie` stopped at root-cause writeups rather than patches. Elsewhere: additional merged fixes across `rust-anything` (6), `safe-anything` (4), `tear` (1), `langcore` (1), `bla` (1), and `linger` (1) — 108 merged PRs across 17 repos in total.
 
 <details>
 <summary>All 24 merged PRs in HKUDS/Vibe-Trading</summary>
@@ -271,5 +271,5 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-20 12:00 UTC): **247** commits · **312** PRs · **21** reviews · **5** issues · 75 repos · 8 followers
+> 📊 **Live stats** (2026-12-20 12:00 UTC): **255** commits · **311** PRs · **22** reviews · **5** issues · 76 repos · 8 followers
 <!-- agy-stats:end -->
