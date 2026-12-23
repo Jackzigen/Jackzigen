@@ -32,12 +32,12 @@ I focus on repos in domains I already work in or tools I use daily — not drive
 
 | Repo | Status | What the PRs cover |
 |---|---|---|
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | **24 merged** · 2 months | Data loaders, backtest & paper-trade engine, agent runtime, grounding & eval fixes |
 | [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | **46 merged** · ongoing | Rust/Tauri IDE: Maven & Gradle builds, Java/Kotlin/Vue/Svelte/C#/.NET fixes, plugins, ACP discovery, VCS, editor/console, clipboard, CI |
 | [orca](https://github.com/stablyai/orca) (stablyai) | **35 merged** · ongoing | CLI flag-guard family (recovery/wait-submit/direction), NFC/NFD inbox search, worktree cross-host lineage, Gitea pagination, GitLab encoding, agent hooks, UTF-16 safety, Claude/Codex bot & editor fixes |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | **24 merged** · 2 months | Data loaders, backtest & paper-trade engine, agent runtime, grounding & eval fixes |
 | [cc-switch](https://github.com/farion1231/cc-switch) (farion1231) | **3 merged** ([#10699](https://github.com/farion1231/cc-switch/pull/10699), [#10650](https://github.com/farion1231/cc-switch/pull/10650), [#10866](https://github.com/farion1231/cc-switch/pull/10866)) | Kept Codex time reminders out of the system prompt; accepted `omp` fresh-install empty flow providers header; read live sessions from the per-agent SQLite store |
-| [iDroid](https://github.com/tiann/iDroid) (tiann) | **2 merged** ([#3874](https://github.com/tiann/iDroid/pull/3874), [#1138](https://github.com/tiann/iDroid/pull/1138)) | Kept pen tablets on the stylus input path; answered `thread_get_state` flavor 17 (`ARM_NEON_STATE64`) in kernel |
 | [rea](https://github.com/morluto/rea) (morluto) | **3 merged** ([#3023](https://github.com/morluto/rea/pull/3023), [#15422](https://github.com/morluto/rea/pull/15422), [#21409](https://github.com/morluto/rea/pull/21409)) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs; accepted `inspect_native_exports` evidence in managed boundary checks; degraded csv/tsv to json in the `--update` refusal answer |
+| [iDroid](https://github.com/tiann/iDroid) (tiann) | **2 merged** ([#3874](https://github.com/tiann/iDroid/pull/3874), [#1138](https://github.com/tiann/iDroid/pull/1138)) | Kept pen tablets on the stylus input path; answered `thread_get_state` flavor 17 (`ARM_NEON_STATE64`) in kernel |
 | [FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | **1 merged** ([#825](https://github.com/microsoft/FreeHand/pull/825)) | Stopped retrying `invalid_prompt` stream failures |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) (erkamyaman) | **1 merged** ([#534](https://github.com/erkamyaman/sleepytoken/pull/534)) | Reported that no night has run yet when the output folder is missing |
 | [pinky](https://github.com/DIYgod/pinky) (DIYgod) | **1 merged** ([#284](https://github.com/DIYgod/pinky/pull/284)) | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% (`Closes #283`) |
@@ -277,5 +277,5 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-23 03:42 UTC): **947** commits (full caliber, incl. PR branches) · **374** PRs · **36** reviews · **5** issues · 78 repos · 9 followers
+> 📊 **Live stats** (2026-12-23 03:50 UTC): **950** commits (full caliber, incl. PR branches) · **375** PRs · **36** reviews · **5** issues · 78 repos · 9 followers
 <!-- agy-stats:end -->
