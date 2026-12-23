@@ -24,7 +24,7 @@
 
 ## 开源贡献
 
-- **已在 17 个开源仓库合入 108 个 PR**：[openidea](https://github.com/l0ng-ai/openidea)（36 个 · 持续参与）、[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[orca](https://github.com/stablyai/orca)（23 个 · 持续参与）、[rust-anything](https://github.com/erkamyaman/rust-anything)（6 个）、[safe-anything](https://github.com/erkamyaman/safe-anything)（4 个）、[iDroid](https://github.com/tiann/iDroid)（2 个）、[cc-switch](https://github.com/farion1231/cc-switch)（2 个）、[rea](https://github.com/morluto/rea)（2 个）、[FreeHand](https://github.com/microsoft/FreeHand)（1 个）、[sleepytoken](https://github.com/erkamyaman/sleepytoken)（1 个）、[tear](https://github.com/anomalyco/tear)（1 个）、[langcore](https://github.com/Misakago/langcore-live2d-studio)（1 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）；[freefall](https://github.com/walidboulanouar/freefall)（审阅中 · 持续参与）。
+- **已在 20 个开源仓库合入 138 个 PR**：[openidea](https://github.com/l0ng-ai/openidea)（36 个 · 持续参与）、[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[orca](https://github.com/stablyai/orca)（23 个 · 持续参与）、[rust-anything](https://github.com/erkamyaman/rust-anything)（6 个）、[safe-anything](https://github.com/erkamyaman/safe-anything)（4 个）、[iDroid](https://github.com/tiann/iDroid)（2 个）、[cc-switch](https://github.com/farion1231/cc-switch)（2 个）、[rea](https://github.com/morluto/rea)（2 个）、[FreeHand](https://github.com/microsoft/FreeHand)（1 个）、[sleepytoken](https://github.com/erkamyaman/sleepytoken)（1 个）、[tear](https://github.com/anomalyco/tear)（1 个）、[langcore](https://github.com/Misakago/langcore-live2d-studio)（1 个）、[pinky](https://github.com/DIYgod/pinky)（1 个）、[bla](https://github.com/qybaihe/bla)（1 个）、[linger](https://github.com/simplexai-labs/linger)（1 个）、[bowel](https://github.com/21stware/bowel)（1 个）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）；[freefall](https://github.com/walidboulanouar/freefall)（审阅中 · 持续参与）。
 
 我只参与自己熟悉领域或每天在用的开源项目，不刷一次性凑数 PR。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余修复大多来自日常在跑的开发工具，或者绕不过去的 iOS 底层 Bug。
 
@@ -261,5 +261,5 @@ git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 sc
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-22 12:00 UTC): **284** commits · **358** PRs · **33** reviews · **5** issues · 78 repos · 8 followers
+> 📊 **Live stats** (2026-12-23 03:05 UTC): **944** commits (full caliber, incl. PR branches) · **374** PRs · **36** reviews · **5** issues · 78 repos · 9 followers
 <!-- agy-stats:end -->
