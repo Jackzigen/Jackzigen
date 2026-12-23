@@ -32,12 +32,12 @@
 
 | 仓库 | 进度 | 主要改动 |
 |---|---|---|
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
 | [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 46 个** · 持续参与 | Rust/Tauri IDE：Maven 与 Gradle 构建、Java/Kotlin/Vue/Svelte/C#/.NET 修复、插件市场、ACP 会话发现、VCS、编辑器与控制台、剪贴板、CI |
 | [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 35 个** · 持续参与 | CLI 空参数校验族（恢复命令/wait-submit/direction）、NFC/NFD 收件箱搜索、worktree 跨主机谱系、Gitea 分页、GitLab 编码、Agent Hooks、UTF-16 截断安全、Claude/Codex 机器人与编辑器修复 |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
 | [cc-switch](https://github.com/farion1231/cc-switch)（farion1231） | **已合入 3 个**（[#10699](https://github.com/farion1231/cc-switch/pull/10699)、[#10650](https://github.com/farion1231/cc-switch/pull/10650)、[#10866](https://github.com/farion1231/cc-switch/pull/10866)） | 避免将 Codex 时间提醒写入 system prompt；兼容 `omp` 全新安装时的空 flow providers 头；从 per-agent SQLite 读取 openclaw 活跃会话 |
-| [iDroid](https://github.com/tiann/iDroid)（tiann） | **已合入 2 个**（[#3874](https://github.com/tiann/iDroid/pull/3874)、[#1138](https://github.com/tiann/iDroid/pull/1138)） | 保持数位板走手写笔（stylus）输入路径；内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
 | [rea](https://github.com/morluto/rea)（morluto） | **已合入 3 个**（[#3023](https://github.com/morluto/rea/pull/3023)、[#15422](https://github.com/morluto/rea/pull/15422)、[#21409](https://github.com/morluto/rea/pull/21409)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置；managed 边界校验接受 `inspect_native_exports` 证据；`--update` 拒绝应答中对 csv/tsv 降级为 json 建议 |
+| [iDroid](https://github.com/tiann/iDroid)（tiann） | **已合入 2 个**（[#3874](https://github.com/tiann/iDroid/pull/3874)、[#1138](https://github.com/tiann/iDroid/pull/1138)） | 保持数位板走手写笔（stylus）输入路径；内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
 | [FreeHand](https://github.com/microsoft/FreeHand)（Microsoft） | **已合入 1 个**（[#825](https://github.com/microsoft/FreeHand/pull/825)） | 遇到 `invalid_prompt` 流式失败时不再重试 |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken)（erkamyaman） | **已合入 1 个**（[#534](https://github.com/erkamyaman/sleepytoken/pull/534)） | 输出目录缺失时明确提示尚未运行过夜间任务 |
 | [pinky](https://github.com/DIYgod/pinky)（DIYgod） | **已合入 1 个**（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
@@ -262,5 +262,5 @@ git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 sc
 </p>
 
 <!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-23 03:42 UTC): **947** commits (full caliber, incl. PR branches) · **374** PRs · **36** reviews · **5** issues · 78 repos · 9 followers
+> 📊 **Live stats** (2026-12-23 03:50 UTC): **950** commits (full caliber, incl. PR branches) · **375** PRs · **36** reviews · **5** issues · 78 repos · 9 followers
 <!-- agy-stats:end -->
