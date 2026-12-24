@@ -12,7 +12,7 @@
   <samp><strong>English</strong> · <a href="README.zh-CN.md">中文</a></samp>
 </p>
 
-**AI-Agent Engineer** (Python/FastAPI · Swift) | **12 Yrs iOS** (helped ship 10M+ user apps) | **13-Agent Prod Pipeline** | **2 Solo App Store Apps** | **138 Merged OSS PRs** (20 repos) | **Open to Remote Contracts**
+**AI-Agent Engineer** (Python/FastAPI · Swift) | **12 Yrs iOS** (helped ship 10M+ user apps) | **13-Agent Prod Pipeline** | **2 Solo App Store Apps** | **OSS Contributor** | **Open to Remote Contracts**
 
 I build production AI-agent systems and full-stack AI apps — from Python/FastAPI backends and multi-agent pipelines to native SwiftUI apps live on both the CN and US App Stores. Alongside solo products, I write open-source verification tools for AI-assisted coding and contribute fixes across Python, Go, Rust, TypeScript, and Swift.
 
@@ -25,33 +25,33 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **138 merged PRs across 20 repos:** [openidea](https://github.com/l0ng-ai/openidea) (`46 merged · ongoing`), [orca](https://github.com/stablyai/orca) (`35 merged · ongoing`), [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (`24 merged · 2 months`), [rust-anything](https://github.com/erkamyaman/rust-anything) (`7 merged · ongoing`), [safe-anything](https://github.com/erkamyaman/safe-anything) (`4 merged · ongoing`), [cc-switch](https://github.com/farion1231/cc-switch) (`3 merged · ongoing`), [rea](https://github.com/morluto/rea) (`3 merged · ongoing`), [langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) (`2 merged · ongoing`), [tear](https://github.com/anomalyco/tear) (`2 merged · ongoing`), [iDroid](https://github.com/tiann/iDroid) (`2 merged · ongoing`), [bowel](https://github.com/21stware/bowel) (`1 merged · ongoing`), [pinky](https://github.com/DIYgod/pinky) (`1 merged · ongoing`), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (`1 merged`), [humanoit](https://github.com/azakhary/humanoit) (`1 merged · ongoing`), [sleepytoken](https://github.com/erkamyaman/sleepytoken) (`1 merged · ongoing`), [phonebox](https://github.com/ersinkoc/phonebox) (`1 merged · ongoing`), [java-analyzer](https://github.com/l0ng-ai/java-analyzer) (`1 merged · ongoing`), [FreeHand](https://github.com/microsoft/FreeHand) (`1 merged · ongoing`), [bla](https://github.com/qybaihe/bla) (`1 merged · ongoing`), [linger](https://github.com/simplexai-labs/linger) (`1 merged · ongoing`); [freefall](https://github.com/walidboulanouar/freefall) (`in review · ongoing`).
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, and targeted fixes across **cc-switch**, **rea**, **iDroid**, **rust-anything**, **safe-anything**, and several other repositories (full PR index below; **freefall** currently in review).
 <!-- merged-bullet:end -->
 
-I focus on repos in domains I already work in or tools I use daily — not drive-by volume. Since I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), picking up issues across its data pipeline, backtest engine, and agent runtime and iterating with the maintainers across 24 merged PRs. Most other fixes follow the same rule: dev tools I run every day, or an iOS bug I can't walk past.
+I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
 
 | Repo | Status | What the PRs cover |
 |---|---|---|
-| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | **46 merged** · ongoing | Rust/Tauri IDE: Maven & Gradle builds, Java/Kotlin/Vue/Svelte/C#/.NET fixes, plugins, ACP discovery, VCS, editor/console, clipboard, CI |
-| [orca](https://github.com/stablyai/orca) (stablyai) | **35 merged** · ongoing | CLI flag-guard family (recovery/wait-submit/direction), NFC/NFD inbox search, worktree cross-host lineage, Gitea pagination, GitLab encoding, agent hooks, UTF-16 safety, Claude/Codex bot & editor fixes |
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | **24 merged** · 2 months | Data loaders, backtest & paper-trade engine, agent runtime, grounding & eval fixes |
-| [cc-switch](https://github.com/farion1231/cc-switch) (farion1231) | **3 merged** ([#10699](https://github.com/farion1231/cc-switch/pull/10699), [#10650](https://github.com/farion1231/cc-switch/pull/10650), [#10866](https://github.com/farion1231/cc-switch/pull/10866)) | Kept Codex time reminders out of the system prompt; accepted `omp` fresh-install empty flow providers header; read live sessions from the per-agent SQLite store |
-| [rea](https://github.com/morluto/rea) (morluto) | **3 merged** ([#3023](https://github.com/morluto/rea/pull/3023), [#15422](https://github.com/morluto/rea/pull/15422), [#21409](https://github.com/morluto/rea/pull/21409)) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs; accepted `inspect_native_exports` evidence in managed boundary checks; degraded csv/tsv to json in the `--update` refusal answer |
-| [iDroid](https://github.com/tiann/iDroid) (tiann) | **2 merged** ([#3874](https://github.com/tiann/iDroid/pull/3874), [#1138](https://github.com/tiann/iDroid/pull/1138)) | Kept pen tablets on the stylus input path; answered `thread_get_state` flavor 17 (`ARM_NEON_STATE64`) in kernel |
-| [FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | **1 merged** ([#825](https://github.com/microsoft/FreeHand/pull/825)) | Stopped retrying `invalid_prompt` stream failures |
-| [sleepytoken](https://github.com/erkamyaman/sleepytoken) (erkamyaman) | **1 merged** ([#534](https://github.com/erkamyaman/sleepytoken/pull/534)) | Reported that no night has run yet when the output folder is missing |
-| [pinky](https://github.com/DIYgod/pinky) (DIYgod) | **1 merged** ([#284](https://github.com/DIYgod/pinky/pull/284)) | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% (`Closes #283`) |
-| [bowel](https://github.com/21stware/bowel) (21stware) | **1 merged** ([#461](https://github.com/21stware/bowel/pull/461)) | Clarified Linux system-proxy docs to match `gsettings` backend detection (`Closes #458`) |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (OpenMontageInc) | **1 merged** ([#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)) | Fixed `videoSrc` `public/` prefix bug breaking Remotion talking-head caption renders (`Fixes #570`) |
+| [openidea](https://github.com/l0ng-ai/openidea) (l0ng-ai) | Active · PR log below | Rust/Tauri IDE: Maven & Gradle builds, Java/Kotlin/Vue/Svelte/C#/.NET fixes, plugins, ACP discovery, VCS, editor/console, clipboard, CI |
+| [orca](https://github.com/stablyai/orca) (stablyai) | Active · PR log below | CLI flag-guard family (recovery/wait-submit/direction), NFC/NFD inbox search, worktree cross-host lineage, Gitea pagination, GitLab encoding, agent hooks, UTF-16 safety, Claude/Codex bot & editor fixes |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (HKUDS) | Merged (2 months) · PR log below | Data loaders, backtest & paper-trade engine, agent runtime, grounding & eval fixes |
+| [cc-switch](https://github.com/farion1231/cc-switch) (farion1231) | Merged ([#10699](https://github.com/farion1231/cc-switch/pull/10699), [#10650](https://github.com/farion1231/cc-switch/pull/10650), [#10866](https://github.com/farion1231/cc-switch/pull/10866)) | Kept Codex time reminders out of the system prompt; accepted `omp` fresh-install empty flow providers header; read live sessions from the per-agent SQLite store |
+| [rea](https://github.com/morluto/rea) (morluto) | Merged ([#3023](https://github.com/morluto/rea/pull/3023), [#15422](https://github.com/morluto/rea/pull/15422), [#21409](https://github.com/morluto/rea/pull/21409)) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs; accepted `inspect_native_exports` evidence in managed boundary checks; degraded csv/tsv to json in the `--update` refusal answer |
+| [iDroid](https://github.com/tiann/iDroid) (tiann) | Merged ([#3874](https://github.com/tiann/iDroid/pull/3874), [#1138](https://github.com/tiann/iDroid/pull/1138)) | Kept pen tablets on the stylus input path; answered `thread_get_state` flavor 17 (`ARM_NEON_STATE64`) in kernel |
+| [FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | Merged ([#825](https://github.com/microsoft/FreeHand/pull/825)) | Stopped retrying `invalid_prompt` stream failures |
+| [sleepytoken](https://github.com/erkamyaman/sleepytoken) (erkamyaman) | Merged ([#534](https://github.com/erkamyaman/sleepytoken/pull/534)) | Reported that no night has run yet when the output folder is missing |
+| [pinky](https://github.com/DIYgod/pinky) (DIYgod) | Merged ([#284](https://github.com/DIYgod/pinky/pull/284)) | Fixed an iOS accessibility session leak pegging home-screen CPU at 90% (`Closes #283`) |
+| [bowel](https://github.com/21stware/bowel) (21stware) | Merged ([#461](https://github.com/21stware/bowel/pull/461)) | Clarified Linux system-proxy docs to match `gsettings` backend detection (`Closes #458`) |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (OpenMontageInc) | Merged ([#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)) | Fixed `videoSrc` `public/` prefix bug breaking Remotion talking-head caption renders (`Fixes #570`) |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli) (Google) | In review ([#30726](https://github.com/google-gemini/gemini-cli/pull/30726)) | Sweep orphaned `projects.json` tmp files on init |
 
-Not everything lands, and I'd rather be explicit about it: the `gemini-cli` fix above is still waiting on review, `freefall` is still in review, and my work in `magpie` stopped at root-cause writeups rather than patches. <!-- merged-elsewhere:begin -->
-Elsewhere: additional merged fixes across `rust-anything` (7), `safe-anything` (4), `langcore-live2d-studio` (2), `tear` (2), `humanoit` (1), `phonebox` (1), `java-analyzer` (1), `bla` (1), `linger` (1) — 138 merged PRs across 20 repos in total.
+Not every contribution merges: the `gemini-cli` fix above and a patch for `freefall` are still waiting on review, and my work in `magpie` stopped at root-cause writeups rather than patches. <!-- merged-elsewhere:begin -->
+Additional merged fixes across other repositories—including `rust-anything`, `safe-anything`, `langcore`, `tear`, and several one-off patches—are listed in the final collapsible section below.
 <!-- merged-elsewhere:end -->
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>All 46 merged PRs in l0ng-ai/openidea</summary>
+<summary>Merged PR log — l0ng-ai/openidea</summary>
 
 | PR | What I fixed |
 |:-:|---|
@@ -105,7 +105,7 @@ Elsewhere: additional merged fixes across `rust-anything` (7), `safe-anything` (
 </details>
 
 <details>
-<summary>All 35 merged PRs in stablyai/orca</summary>
+<summary>Merged PR log — stablyai/orca</summary>
 
 | PR | What I fixed |
 |:-:|---|
@@ -148,7 +148,7 @@ Elsewhere: additional merged fixes across `rust-anything` (7), `safe-anything` (
 </details>
 
 <details>
-<summary>All 24 merged PRs in HKUDS/Vibe-Trading</summary>
+<summary>Merged PR log — HKUDS/Vibe-Trading</summary>
 
 | PR | What I fixed |
 |:-:|---|
@@ -180,7 +180,7 @@ Elsewhere: additional merged fixes across `rust-anything` (7), `safe-anything` (
 </details>
 
 <details>
-<summary>Other repos (33 merged)</summary>
+<summary>Merged PR log — other repositories</summary>
 
 | Repo | PR | What I fixed |
 |---|:-:|---|
@@ -275,7 +275,3 @@ I'm available for remote contract work. Reach me at **[zigenhan@gmail.com](mailt
     </picture>
   </a>
 </p>
-
-<!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-23 12:02 UTC): **955** commits (full caliber, incl. PR branches) · **377** PRs · **38** reviews · **5** issues · 78 repos · 9 followers
-<!-- agy-stats:end -->
