@@ -55,8 +55,8 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 | PR | What I fixed |
 |:-:|---|
-| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | fix(editor): navigate to the declaration a rendered {@link} names |
-| [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | fix(run): refresh the console line on equal-length carriage-return overwrites |
+| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | Made rendered {@link} targets clickable so doc comments jump straight to the named declaration |
+| [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | Repaints carriage-return progress lines even when the overwrite is the same length, fixing stuck console output |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | Stopped classified dependency declarations from pulling whole reactor class directories |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | Stepped line-end annotations past text a fold keeps visible |
 | [#12088](https://github.com/l0ng-ai/openidea/pull/12088) | Debugged an edited single-file C/C++ build command exactly as written |
@@ -111,12 +111,13 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 | PR | What I fixed |
 |:-:|---|
-| [#79795](https://github.com/stablyai/orca/pull/79795) | fix(bots): keep bot group chats at the latest messages when they open |
-| [#79761](https://github.com/stablyai/orca/pull/79761) | fix(dashboard): let the pop-out window switch back to in-window |
-| [#79647](https://github.com/stablyai/orca/pull/79647) | fix(checkpoints): stop attributing checkpoint commits to an unrelated GitHub account |
-| [#79528](https://github.com/stablyai/orca/pull/79528) | fix(worktrees): finish removal when a Git read's stdout drain is declared incomplete |
-| [#79437](https://github.com/stablyai/orca/pull/79437) | fix(gitea): register the Settings server URL resolver in orcad startup |
-| [#79425](https://github.com/stablyai/orca/pull/79425) | fix(macos-keychain): keep a finished Keychain read after an event-loop stall |
+| [#80165](https://github.com/stablyai/orca/pull/80165) | fix(antigravity): keep saved accounts listed when chats bill a Gemini API key |
+| [#79795](https://github.com/stablyai/orca/pull/79795) | Made bot group chats open at the newest message and stick to the end instead of stopping partway up history |
+| [#79761](https://github.com/stablyai/orca/pull/79761) | Restored the Open-as picker in the pop-out menu so the Agent Dashboard can switch back to in-window |
+| [#79647](https://github.com/stablyai/orca/pull/79647) | Stopped checkpoint commits from carrying a stranger's email so GitHub no longer credits the wrong account |
+| [#79528](https://github.com/stablyai/orca/pull/79528) | Re-asks Git when a worktree listing comes back truncated so Windows deletions finish instead of leaving ghost entries |
+| [#79437](https://github.com/stablyai/orca/pull/79437) | Registered the Gitea URL resolver at orcad startup so WSL/SSH hosts finally use the saved server address |
+| [#79425](https://github.com/stablyai/orca/pull/79425) | Keeps an already-arrived Keychain answer when the event loop stalls past the 3-second timeout instead of failing sign-in |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | Used natural Japanese for "anyway" and window prompts |
 | [#77620](https://github.com/stablyai/orca/pull/77620) | Let worker-release clear a kept-open worker whose process already exited |
 | [#77450](https://github.com/stablyai/orca/pull/77450) | Read the Antigravity workspace usage-limit notice as a usage limit |
@@ -140,7 +141,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [#69473](https://github.com/stablyai/orca/pull/69473) | Classified local binary files before hitting the editor's 50 MB text gate |
 | [#69211](https://github.com/stablyai/orca/pull/69211) | Named work items by identity when the title contains no ASCII characters |
 | [#69187](https://github.com/stablyai/orca/pull/69187) | Listed Ruby operator and setter methods in Go to Symbol |
-| [#68761](https://github.com/stablyai/orca/pull/68761) | fix(notebook): honor editable/deletable cell metadata in the ipynb editor |
+| [#68761](https://github.com/stablyai/orca/pull/68761) | Honored editable/deletable cell metadata in the ipynb editor, blocking edits on locked cells while keeping them readable |
 | [#68678](https://github.com/stablyai/orca/pull/68678) | Treated a stack of marker-only lines as a quiet bot result |
 | [#67295](https://github.com/stablyai/orca/pull/67295) | Read who asked each Tidy-up turn from the provider's records so memory updates see both sides |
 | [#65774](https://github.com/stablyai/orca/pull/65774) | Matched macOS NFC/NFD byte spellings in the run-target picker so accented paths stop vanishing |
@@ -204,7 +205,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | Reported `FastAPI(debug=True)` and `Starlette(debug=True)` constructor switches as `code.debug-enabled` |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | Detected Flask `app.debug` and `app.config` DEBUG flags so unsafe debuggers stop slipping past scans |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | Returned JSON-RPC `-32602` for unknown MCP tools instead of wrapping protocol errors as tool output |
-| [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | fix(proxy): keep plaintext reasoning content when encrypted_content is present |
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | Stopped the openai_responses proxy route from dropping plaintext reasoning content when encrypted_content is present |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10866](https://github.com/farion1231/cc-switch/pull/10866) | Read live openclaw sessions from the per-agent SQLite store |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10699](https://github.com/farion1231/cc-switch/pull/10699) | Accepted `omp`'s fresh-install empty flow providers header |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10650](https://github.com/farion1231/cc-switch/pull/10650) | Kept Codex time reminders out of the system prompt in proxy requests |
