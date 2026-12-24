@@ -12,7 +12,7 @@
   <samp><a href="README.md">English</a> · <strong>中文</strong></samp>
 </p>
 
-**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **138 个 PR 已合入**（20 仓）| **开放远程合同**
+**AI Agent 工程师**（Python/FastAPI · Swift）| **12 年 iOS**（参与交付 1000 万+用户产品）| **13-Agent 生产管线** | **2 款独立上架 App Store 产品** | **开源贡献者** | **开放远程合同**
 
 独立开发者 / 全栈 AI 工程师，目前主做生产级 AI Agent 系统与全栈应用——从 Python/FastAPI 后端、多 Agent 流水线，到已上架国区与美区 App Store 的原生 SwiftUI 产品「深研 DeepInsight」。技术栈覆盖 Python、Go、Rust、TypeScript、Swift，同时长期维护自用的 AI 编程校验工具。
 
@@ -25,33 +25,33 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **已在 20 个开源仓库合入 138 个 PR**：[openidea](https://github.com/l0ng-ai/openidea)（46 个 · 持续参与）、[orca](https://github.com/stablyai/orca)（35 个 · 持续参与）、[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（24 个 · 2 个月）、[rust-anything](https://github.com/erkamyaman/rust-anything)（7 个 · 持续参与）、[safe-anything](https://github.com/erkamyaman/safe-anything)（4 个 · 持续参与）、[cc-switch](https://github.com/farion1231/cc-switch)（3 个 · 持续参与）、[rea](https://github.com/morluto/rea)（3 个 · 持续参与）、[langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)（2 个 · 持续参与）、[tear](https://github.com/anomalyco/tear)（2 个 · 持续参与）、[iDroid](https://github.com/tiann/iDroid)（2 个 · 持续参与）、[bowel](https://github.com/21stware/bowel)（1 个 · 持续参与）、[pinky](https://github.com/DIYgod/pinky)（1 个 · 持续参与）、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（1 个）、[humanoit](https://github.com/azakhary/humanoit)（1 个 · 持续参与）、[sleepytoken](https://github.com/erkamyaman/sleepytoken)（1 个 · 持续参与）、[phonebox](https://github.com/ersinkoc/phonebox)（1 个 · 持续参与）、[java-analyzer](https://github.com/l0ng-ai/java-analyzer)（1 个 · 持续参与）、[FreeHand](https://github.com/microsoft/FreeHand)（1 个 · 持续参与）、[bla](https://github.com/qybaihe/bla)（1 个 · 持续参与）、[linger](https://github.com/simplexai-labs/linger)（1 个 · 持续参与）；[freefall](https://github.com/walidboulanouar/freefall)（审阅中 · 持续参与）。
+- **开源贡献：** 持续参与 **openidea** 与 **orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **cc-switch**、**rea**、**iDroid**、**rust-anything**、**safe-anything** 及其他多个仓库提交过定向修复（完整 PR 索引见下文；**freefall** 目前评审中）。
 <!-- merged-bullet:end -->
 
-我只参与自己熟悉领域或每天在用的开源项目，不刷一次性凑数 PR。因为本身在做投研 Agent，在 `Vibe-Trading`（HKUDS）持续参与了两个月，从数据管道、回测引擎到 Agent 运行时，和 maintainer 迭代合入了 24 个 PR；其余修复大多来自日常在跑的开发工具，或者绕不过去的 iOS 底层 Bug。
+我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
 
 | 仓库 | 进度 | 主要改动 |
 |---|---|---|
-| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | **已合入 46 个** · 持续参与 | Rust/Tauri IDE：Maven 与 Gradle 构建、Java/Kotlin/Vue/Svelte/C#/.NET 修复、插件市场、ACP 会话发现、VCS、编辑器与控制台、剪贴板、CI |
-| [orca](https://github.com/stablyai/orca)（stablyai） | **已合入 35 个** · 持续参与 | CLI 空参数校验族（恢复命令/wait-submit/direction）、NFC/NFD 收件箱搜索、worktree 跨主机谱系、Gitea 分页、GitLab 编码、Agent Hooks、UTF-16 截断安全、Claude/Codex 机器人与编辑器修复 |
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | **已合入 24 个** · 2 个月 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
-| [cc-switch](https://github.com/farion1231/cc-switch)（farion1231） | **已合入 3 个**（[#10699](https://github.com/farion1231/cc-switch/pull/10699)、[#10650](https://github.com/farion1231/cc-switch/pull/10650)、[#10866](https://github.com/farion1231/cc-switch/pull/10866)） | 避免将 Codex 时间提醒写入 system prompt；兼容 `omp` 全新安装时的空 flow providers 头；从 per-agent SQLite 读取 openclaw 活跃会话 |
-| [rea](https://github.com/morluto/rea)（morluto） | **已合入 3 个**（[#3023](https://github.com/morluto/rea/pull/3023)、[#15422](https://github.com/morluto/rea/pull/15422)、[#21409](https://github.com/morluto/rea/pull/21409)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置；managed 边界校验接受 `inspect_native_exports` 证据；`--update` 拒绝应答中对 csv/tsv 降级为 json 建议 |
-| [iDroid](https://github.com/tiann/iDroid)（tiann） | **已合入 2 个**（[#3874](https://github.com/tiann/iDroid/pull/3874)、[#1138](https://github.com/tiann/iDroid/pull/1138)） | 保持数位板走手写笔（stylus）输入路径；内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
-| [FreeHand](https://github.com/microsoft/FreeHand)（Microsoft） | **已合入 1 个**（[#825](https://github.com/microsoft/FreeHand/pull/825)） | 遇到 `invalid_prompt` 流式失败时不再重试 |
-| [sleepytoken](https://github.com/erkamyaman/sleepytoken)（erkamyaman） | **已合入 1 个**（[#534](https://github.com/erkamyaman/sleepytoken/pull/534)） | 输出目录缺失时明确提示尚未运行过夜间任务 |
-| [pinky](https://github.com/DIYgod/pinky)（DIYgod） | **已合入 1 个**（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
-| [bowel](https://github.com/21stware/bowel)（21stware） | **已合入 1 个**（[#461](https://github.com/21stware/bowel/pull/461)） | 修正 Linux 系统代理文档，按 `gsettings` 后端可用性而非桌面名判断（`Closes #458`） |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（OpenMontageInc） | **已合入 1 个**（[#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)） | 去掉 `videoSrc` 多余的 `public/` 前缀，修复 Remotion 字幕烧录报错（`Fixes #570`） |
+| [openidea](https://github.com/l0ng-ai/openidea)（l0ng-ai） | 持续参与 · 见下方索引 | Rust/Tauri IDE：Maven 与 Gradle 构建、Java/Kotlin/Vue/Svelte/C#/.NET 修复、插件市场、ACP 会话发现、VCS、编辑器与控制台、剪贴板、CI |
+| [orca](https://github.com/stablyai/orca)（stablyai） | 持续参与 · 见下方索引 | CLI 空参数校验族（恢复命令/wait-submit/direction）、NFC/NFD 收件箱搜索、worktree 跨主机谱系、Gitea 分页、GitLab 编码、Agent Hooks、UTF-16 截断安全、Claude/Codex 机器人与编辑器修复 |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)（HKUDS） | 已合并（2 个月）· 见下方索引 | 数据加载器、回测与模拟交易引擎、Agent 运行时、引用溯源与评估修复 |
+| [cc-switch](https://github.com/farion1231/cc-switch)（farion1231） | 已合并（[#10699](https://github.com/farion1231/cc-switch/pull/10699)、[#10650](https://github.com/farion1231/cc-switch/pull/10650)、[#10866](https://github.com/farion1231/cc-switch/pull/10866)） | 避免将 Codex 时间提醒写入 system prompt；兼容 `omp` 全新安装时的空 flow providers 头；从 per-agent SQLite 读取 openclaw 活跃会话 |
+| [rea](https://github.com/morluto/rea)（morluto） | 已合并（[#3023](https://github.com/morluto/rea/pull/3023)、[#15422](https://github.com/morluto/rea/pull/15422)、[#21409](https://github.com/morluto/rea/pull/21409)） | 新增 `~/.config/rea/rea.json` 持久化 Provider 配置；managed 边界校验接受 `inspect_native_exports` 证据；`--update` 拒绝应答中对 csv/tsv 降级为 json 建议 |
+| [iDroid](https://github.com/tiann/iDroid)（tiann） | 已合并（[#3874](https://github.com/tiann/iDroid/pull/3874)、[#1138](https://github.com/tiann/iDroid/pull/1138)） | 保持数位板走手写笔（stylus）输入路径；内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
+| [FreeHand](https://github.com/microsoft/FreeHand)（Microsoft） | 已合并（[#825](https://github.com/microsoft/FreeHand/pull/825)） | 遇到 `invalid_prompt` 流式失败时不再重试 |
+| [sleepytoken](https://github.com/erkamyaman/sleepytoken)（erkamyaman） | 已合并（[#534](https://github.com/erkamyaman/sleepytoken/pull/534)） | 输出目录缺失时明确提示尚未运行过夜间任务 |
+| [pinky](https://github.com/DIYgod/pinky)（DIYgod） | 已合并（[#284](https://github.com/DIYgod/pinky/pull/284)） | 修复 iOS 无障碍会话泄漏导致主屏 CPU 飙到 90% 的问题（`Closes #283`） |
+| [bowel](https://github.com/21stware/bowel)（21stware） | 已合并（[#461](https://github.com/21stware/bowel/pull/461)） | 修正 Linux 系统代理文档，按 `gsettings` 后端可用性而非桌面名判断（`Closes #458`） |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)（OpenMontageInc） | 已合并（[#592](https://github.com/OpenMontageInc/OpenMontage/pull/592)） | 去掉 `videoSrc` 多余的 `public/` 前缀，修复 Remotion 字幕烧录报错（`Fixes #570`） |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（[#30726](https://github.com/google-gemini/gemini-cli/pull/30726)） | 初始化时清理残留的 `projects.json` 临时文件 |
 
-并非所有提交都会合入，这里如实说明：上面的 `gemini-cli` 修复仍在等待 Review，`freefall` 也在审阅中，`magpie` 则停留在根因分析而非补丁。<!-- merged-elsewhere:begin -->
-其余合入分布在 `rust-anything`（7）、`safe-anything`（4）、`langcore-live2d-studio`（2）、`tear`（2）、`humanoit`（1）、`phonebox`（1）、`java-analyzer`（1）、`bla`（1）、`linger`（1），累计已在 20 个仓库合入 138 个 PR。
+并非每一次贡献都会被合并：上表中的 `gemini-cli` 修复与 `freefall` 的补丁仍在等待评审，而在 `magpie` 中的工作则止步于根因分析记录，并未提交代码补丁。<!-- merged-elsewhere:begin -->
+其余仓库的已合并修复——包括 `rust-anything`、`safe-anything`、`langcore`、`tear` 以及几处单次修复——均收录在文末的最后一个折叠列表中。
 <!-- merged-elsewhere:end -->
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>l0ng-ai/openidea 全部 46 个已合入 PR</summary>
+<summary>已合并 PR 索引 — l0ng-ai/openidea</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -105,7 +105,7 @@
 </details>
 
 <details>
-<summary>stablyai/orca 全部 35 个已合入 PR</summary>
+<summary>已合并 PR 索引 — stablyai/orca</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -148,7 +148,7 @@
 </details>
 
 <details>
-<summary>HKUDS/Vibe-Trading 全部 24 个已合入 PR</summary>
+<summary>已合并 PR 索引 — HKUDS/Vibe-Trading</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -180,7 +180,7 @@
 </details>
 
 <details>
-<summary>其他仓库（33 个已合入）</summary>
+<summary>已合并 PR 索引 — 其他仓库</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
@@ -260,7 +260,3 @@ git clone https://github.com/Jackzigen/agy-doctor && cd agy-doctor && python3 sc
     </picture>
   </a>
 </p>
-
-<!-- agy-stats:begin -->
-> 📊 **Live stats** (2026-12-23 12:02 UTC): **955** commits (full caliber, incl. PR branches) · **377** PRs · **38** reviews · **5** issues · 78 repos · 9 followers
-<!-- agy-stats:end -->
