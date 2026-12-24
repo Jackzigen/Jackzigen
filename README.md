@@ -111,7 +111,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 | PR | What I fixed |
 |:-:|---|
-| [#80165](https://github.com/stablyai/orca/pull/80165) | fix(antigravity): keep saved accounts listed when chats bill a Gemini API key |
+| [#80165](https://github.com/stablyai/orca/pull/80165) | Kept the saved Google account visible in the Antigravity menu even when chats bill a Gemini API key |
 | [#79795](https://github.com/stablyai/orca/pull/79795) | Made bot group chats open at the newest message and stick to the end instead of stopping partway up history |
 | [#79761](https://github.com/stablyai/orca/pull/79761) | Restored the Open-as picker in the pop-out menu so the Agent Dashboard can switch back to in-window |
 | [#79647](https://github.com/stablyai/orca/pull/79647) | Stopped checkpoint commits from carrying a stranger's email so GitHub no longer credits the wrong account |
