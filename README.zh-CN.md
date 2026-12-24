@@ -111,7 +111,7 @@
 
 | PR | 修了什么 |
 |:-:|---|
-| [#80165](https://github.com/stablyai/orca/pull/80165) | fix(antigravity): keep saved accounts listed when chats bill a Gemini API key |
+| [#80165](https://github.com/stablyai/orca/pull/80165) | 修复 Antigravity 菜单在按 Gemini API key 计费时隐藏已存 Google 账户的问题 |
 | [#79795](https://github.com/stablyai/orca/pull/79795) | 修复机器人群聊打开时停在历史中间的问题，现在直达最新消息并跟随到底 |
 | [#79761](https://github.com/stablyai/orca/pull/79761) | 在弹出窗口设置菜单恢复 Open-as 选项，Agent 仪表盘可切回窗口内显示 |
 | [#79647](https://github.com/stablyai/orca/pull/79647) | 修复 checkpoint 提交误用他人邮箱、导致 GitHub 归错作者的问题 |
