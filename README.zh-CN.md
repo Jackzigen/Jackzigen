@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea** 与 **orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **cc-switch**、**rea**、**iDroid**、**rust-anything**、**safe-anything** 及其他多个仓库提交过定向修复（完整 PR 索引见下文；**freefall** 目前评审中）。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**safe-anything**、**cc-switch**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库（完整 PR 索引见下文；**freefall** 目前评审中）。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -46,7 +46,7 @@
 | [gemini-cli](https://github.com/google-gemini/gemini-cli)（Google） | Review 中（[#30726](https://github.com/google-gemini/gemini-cli/pull/30726)） | 初始化时清理残留的 `projects.json` 临时文件 |
 
 并非每一次贡献都会被合并：上表中的 `gemini-cli` 修复与 `freefall` 的补丁仍在等待评审，而在 `magpie` 中的工作则止步于根因分析记录，并未提交代码补丁。<!-- merged-elsewhere:begin -->
-其余仓库的已合并修复——包括 `rust-anything`、`safe-anything`、`langcore`、`tear` 以及几处单次修复——均收录在文末的最后一个折叠列表中。
+其余仓库的已合并修复——包括 `rust-anything`、`safe-anything`、`langcore-live2d-studio`、`tear`以及几处单次修复——均收录在文末的最后一个折叠列表中。
 <!-- merged-elsewhere:end -->
 
 <!-- merged-blocks:begin -->
@@ -55,6 +55,8 @@
 
 | PR | 修了什么 |
 |:-:|---|
+| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | fix(editor): navigate to the declaration a rendered {@link} names |
+| [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | fix(run): refresh the console line on equal-length carriage-return overwrites |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | 分类依赖声明不再拉动整个 reactor 类目录 |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | 行尾注解定位跳过折叠保留的文本 |
 | [#12088](https://github.com/l0ng-ai/openidea/pull/12088) | 单文件 C/C++ 构建命令按原样调试 |
@@ -109,6 +111,12 @@
 
 | PR | 修了什么 |
 |:-:|---|
+| [#79795](https://github.com/stablyai/orca/pull/79795) | fix(bots): keep bot group chats at the latest messages when they open |
+| [#79761](https://github.com/stablyai/orca/pull/79761) | fix(dashboard): let the pop-out window switch back to in-window |
+| [#79647](https://github.com/stablyai/orca/pull/79647) | fix(checkpoints): stop attributing checkpoint commits to an unrelated GitHub account |
+| [#79528](https://github.com/stablyai/orca/pull/79528) | fix(worktrees): finish removal when a Git read's stdout drain is declared incomplete |
+| [#79437](https://github.com/stablyai/orca/pull/79437) | fix(gitea): register the Settings server URL resolver in orcad startup |
+| [#79425](https://github.com/stablyai/orca/pull/79425) | fix(macos-keychain): keep a finished Keychain read after an event-loop stall |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | 「anyway」与窗口提示语改为自然的日语表达 |
 | [#77620](https://github.com/stablyai/orca/pull/77620) | worker-release 可清理进程已退出的 kept-open worker |
 | [#77450](https://github.com/stablyai/orca/pull/77450) | Antigravity 工作区用量提示按用量上限解读 |
@@ -132,6 +140,7 @@
 | [#69473](https://github.com/stablyai/orca/pull/69473) | 在触发编辑器 50 MB 文本阈值前先识别本地二进制文件 |
 | [#69211](https://github.com/stablyai/orca/pull/69211) | 标题不含 ASCII 字符时改按身份标识为工作项命名 |
 | [#69187](https://github.com/stablyai/orca/pull/69187) | 在 Go to Symbol 中列出 Ruby 运算符与 setter 方法 |
+| [#68761](https://github.com/stablyai/orca/pull/68761) | fix(notebook): honor editable/deletable cell metadata in the ipynb editor |
 | [#68678](https://github.com/stablyai/orca/pull/68678) | 将多行纯标记输出识别为静默结果 |
 | [#67295](https://github.com/stablyai/orca/pull/67295) | 从 provider 记录读取 Tidy-up 回合的提问者，记忆更新不再只看到单边 |
 | [#65774](https://github.com/stablyai/orca/pull/65774) | Run 目标选择器统一 macOS NFC/NFD 字节拼写，带重音路径不再消失 |
@@ -195,6 +204,7 @@
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | `FastAPI(debug=True)` 与 `Starlette(debug=True)` 构造参数纳入 `code.debug-enabled` 检出 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | 补全Flask两种DEBUG开关检测，不再漏报漏洞 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | 未知MCP工具返JSON-RPC错误，不伪装工具输出 |
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | fix(proxy): keep plaintext reasoning content when encrypted_content is present |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10866](https://github.com/farion1231/cc-switch/pull/10866) | 从 per-agent SQLite 存储读取 openclaw 活跃会话 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10699](https://github.com/farion1231/cc-switch/pull/10699) | 兼容 `omp` 全新安装时的空 flow providers 请求头 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10650](https://github.com/farion1231/cc-switch/pull/10650) | 代理转发时避免将 Codex 时间提醒混入 system prompt |
