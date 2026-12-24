@@ -55,8 +55,8 @@
 
 | PR | 修了什么 |
 |:-:|---|
-| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | fix(editor): navigate to the declaration a rendered {@link} names |
-| [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | fix(run): refresh the console line on equal-length carriage-return overwrites |
+| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | 让渲染后的 {@link} 可点击跳转到对应声明 |
+| [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | 修复等长  覆写不重绘导致控制台进度行卡住不刷新 |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | 分类依赖声明不再拉动整个 reactor 类目录 |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | 行尾注解定位跳过折叠保留的文本 |
 | [#12088](https://github.com/l0ng-ai/openidea/pull/12088) | 单文件 C/C++ 构建命令按原样调试 |
@@ -111,12 +111,13 @@
 
 | PR | 修了什么 |
 |:-:|---|
-| [#79795](https://github.com/stablyai/orca/pull/79795) | fix(bots): keep bot group chats at the latest messages when they open |
-| [#79761](https://github.com/stablyai/orca/pull/79761) | fix(dashboard): let the pop-out window switch back to in-window |
-| [#79647](https://github.com/stablyai/orca/pull/79647) | fix(checkpoints): stop attributing checkpoint commits to an unrelated GitHub account |
-| [#79528](https://github.com/stablyai/orca/pull/79528) | fix(worktrees): finish removal when a Git read's stdout drain is declared incomplete |
-| [#79437](https://github.com/stablyai/orca/pull/79437) | fix(gitea): register the Settings server URL resolver in orcad startup |
-| [#79425](https://github.com/stablyai/orca/pull/79425) | fix(macos-keychain): keep a finished Keychain read after an event-loop stall |
+| [#80165](https://github.com/stablyai/orca/pull/80165) | fix(antigravity): keep saved accounts listed when chats bill a Gemini API key |
+| [#79795](https://github.com/stablyai/orca/pull/79795) | 修复机器人群聊打开时停在历史中间的问题，现在直达最新消息并跟随到底 |
+| [#79761](https://github.com/stablyai/orca/pull/79761) | 在弹出窗口设置菜单恢复 Open-as 选项，Agent 仪表盘可切回窗口内显示 |
+| [#79647](https://github.com/stablyai/orca/pull/79647) | 修复 checkpoint 提交误用他人邮箱、导致 GitHub 归错作者的问题 |
+| [#79528](https://github.com/stablyai/orca/pull/79528) | 修复 Windows 下删除工作区半途而废留下幽灵目录的问题，输出截断时重新查询 Git |
+| [#79437](https://github.com/stablyai/orca/pull/79437) | 在 orcad 启动时注册 Gitea 地址解析器，WSL/SSH 主机现在会使用已保存的服务器地址 |
+| [#79425](https://github.com/stablyai/orca/pull/79425) | 修复主线程卡顿超 3 秒时丢弃已返回的钥匙串结果、导致登录误报失败 |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | 「anyway」与窗口提示语改为自然的日语表达 |
 | [#77620](https://github.com/stablyai/orca/pull/77620) | worker-release 可清理进程已退出的 kept-open worker |
 | [#77450](https://github.com/stablyai/orca/pull/77450) | Antigravity 工作区用量提示按用量上限解读 |
@@ -140,7 +141,7 @@
 | [#69473](https://github.com/stablyai/orca/pull/69473) | 在触发编辑器 50 MB 文本阈值前先识别本地二进制文件 |
 | [#69211](https://github.com/stablyai/orca/pull/69211) | 标题不含 ASCII 字符时改按身份标识为工作项命名 |
 | [#69187](https://github.com/stablyai/orca/pull/69187) | 在 Go to Symbol 中列出 Ruby 运算符与 setter 方法 |
-| [#68761](https://github.com/stablyai/orca/pull/68761) | fix(notebook): honor editable/deletable cell metadata in the ipynb editor |
+| [#68761](https://github.com/stablyai/orca/pull/68761) | 让 ipynb 编辑器遵守单元格禁编辑/禁删除元数据，锁定项仍可查看 |
 | [#68678](https://github.com/stablyai/orca/pull/68678) | 将多行纯标记输出识别为静默结果 |
 | [#67295](https://github.com/stablyai/orca/pull/67295) | 从 provider 记录读取 Tidy-up 回合的提问者，记忆更新不再只看到单边 |
 | [#65774](https://github.com/stablyai/orca/pull/65774) | Run 目标选择器统一 macOS NFC/NFD 字节拼写，带重音路径不再消失 |
@@ -204,7 +205,7 @@
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | `FastAPI(debug=True)` 与 `Starlette(debug=True)` 构造参数纳入 `code.debug-enabled` 检出 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | 补全Flask两种DEBUG开关检测，不再漏报漏洞 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | 未知MCP工具返JSON-RPC错误，不伪装工具输出 |
-| [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | fix(proxy): keep plaintext reasoning content when encrypted_content is present |
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | 修复代理在带 encrypted_content 时丢弃明文推理内容的问题 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10866](https://github.com/farion1231/cc-switch/pull/10866) | 从 per-agent SQLite 存储读取 openclaw 活跃会话 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10699](https://github.com/farion1231/cc-switch/pull/10699) | 兼容 `omp` 全新安装时的空 flow providers 请求头 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10650](https://github.com/farion1231/cc-switch/pull/10650) | 代理转发时避免将 Codex 时间提醒混入 system prompt |
