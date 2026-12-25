@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories — 143 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories — 157 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,70 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — l0ng-ai/openidea (47)</summary>
+<summary>Merged PR log — stablyai/orca (51)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
+| [#81502](https://github.com/stablyai/orca/pull/81502) | fix(antigravity): drop a remembered bare model once it lists as one grouped selector |
+| [#80869](https://github.com/stablyai/orca/pull/80869) | fix(terminal): start a pane once its sleeping recipe VM is awake |
+| [#80165](https://github.com/stablyai/orca/pull/80165) | Kept the saved Google account visible in the Antigravity menu even when chats bill a Gemini API key |
+| [#79795](https://github.com/stablyai/orca/pull/79795) | Made bot group chats open at the newest message and stick to the end instead of stopping partway up history |
+| [#79761](https://github.com/stablyai/orca/pull/79761) | Restored the Open-as picker in the pop-out menu so the Agent Dashboard can switch back to in-window |
+| [#79647](https://github.com/stablyai/orca/pull/79647) | Stopped checkpoint commits from carrying a stranger's email so GitHub no longer credits the wrong account |
+| [#79546](https://github.com/stablyai/orca/pull/79546) | fix(repos): move saved chats to a project re-added after a rename |
+| [#79528](https://github.com/stablyai/orca/pull/79528) | Re-asks Git when a worktree listing comes back truncated so Windows deletions finish instead of leaving ghost entries |
+| [#79437](https://github.com/stablyai/orca/pull/79437) | Registered the Gitea URL resolver at orcad startup so WSL/SSH hosts finally use the saved server address |
+| [#79425](https://github.com/stablyai/orca/pull/79425) | Keeps an already-arrived Keychain answer when the event loop stalls past the 3-second timeout instead of failing sign-in |
+| [#77754](https://github.com/stablyai/orca/pull/77754) | Used natural Japanese for "anyway" and window prompts |
+| [#77620](https://github.com/stablyai/orca/pull/77620) | Let worker-release clear a kept-open worker whose process already exited |
+| [#77450](https://github.com/stablyai/orca/pull/77450) | Read the Antigravity workspace usage-limit notice as a usage limit |
+| [#77445](https://github.com/stablyai/orca/pull/77445) | Closed superseded usage-limited runs of mixed-trigger automations |
+| [#76914](https://github.com/stablyai/orca/pull/76914) | Started or cleared a macOS terminal service that launchd never ran |
+| [#76855](https://github.com/stablyai/orca/pull/76855) | Stopped a closing streamed browser tab from quitting the app |
+| [#76507](https://github.com/stablyai/orca/pull/76507) | Said why Copilot usage is cached when `gh` cannot refresh it |
+| [#76352](https://github.com/stablyai/orca/pull/76352) | Showed self-closing HTML tags like `<div />` as text instead of dropping them |
+| [#76338](https://github.com/stablyai/orca/pull/76338) | Listed files written by OMP's write tool in diffs and the Changed files panel |
+| [#76129](https://github.com/stablyai/orca/pull/76129) | Listed manual-only linked skills after auto skills in the fallback index |
+| [#75587](https://github.com/stablyai/orca/pull/75587) | Waited for agents before the `--effort` launch preflight |
+| [#75260](https://github.com/stablyai/orca/pull/75260) | Hid Linked accounts while this host has bots off |
+| [#74866](https://github.com/stablyai/orca/pull/74866) | Marked unreadable viewed images as "Preview unavailable" so deleted files stop looking like a still-loading row |
+| [#74518](https://github.com/stablyai/orca/pull/74518) | Listed open peer questions in side-chat handover notices so Home Chat sees the pending work |
+| [#74380](https://github.com/stablyai/orca/pull/74380) | Left `--plugin-dir` out of `claude auth login` invocations |
+| [#73420](https://github.com/stablyai/orca/pull/73420) | Named each room turn's prompt after its thread title |
+| [#73289](https://github.com/stablyai/orca/pull/73289) | Passed the calling session ID to a Codex bot's own stdio servers |
+| [#71852](https://github.com/stablyai/orca/pull/71852) | Dropped the inherited OAuth token from pinned account launches |
+| [#70422](https://github.com/stablyai/orca/pull/70422) | Preserved open-at-line behavior in Cursor when installed as an extension |
+| [#70102](https://github.com/stablyai/orca/pull/70102) | fix(gitea): keep scanning PR pages past a server-capped page size |
+| [#69936](https://github.com/stablyai/orca/pull/69936) | Translated known effort levels in Agents settings regardless of app language |
+| [#69542](https://github.com/stablyai/orca/pull/69542) | fix(cli): reject --setup when automations create targets a --bot |
+| [#69473](https://github.com/stablyai/orca/pull/69473) | Classified local binary files before hitting the editor's 50 MB text gate |
+| [#69211](https://github.com/stablyai/orca/pull/69211) | Named work items by identity when the title contains no ASCII characters |
+| [#69187](https://github.com/stablyai/orca/pull/69187) | Listed Ruby operator and setter methods in Go to Symbol |
+| [#68761](https://github.com/stablyai/orca/pull/68761) | Honored editable/deletable cell metadata in the ipynb editor, blocking edits on locked cells while keeping them readable |
+| [#68678](https://github.com/stablyai/orca/pull/68678) | Treated a stack of marker-only lines as a quiet bot result |
+| [#68297](https://github.com/stablyai/orca/pull/68297) | fix(jira): match attachment names across Unicode spellings (NFC/NFD) |
+| [#67961](https://github.com/stablyai/orca/pull/67961) | fix(orchestration): reject a blank --retry-of instead of silently starting a new task |
+| [#67295](https://github.com/stablyai/orca/pull/67295) | Read who asked each Tidy-up turn from the provider's records so memory updates see both sides |
+| [#65774](https://github.com/stablyai/orca/pull/65774) | Matched macOS NFC/NFD byte spellings in the run-target picker so accented paths stop vanishing |
+| [#65715](https://github.com/stablyai/orca/pull/65715) | Sent `ESC d` for Ctrl+Delete in Claude Code panes so it deletes the next word, not one char |
+| [#64703](https://github.com/stablyai/orca/pull/64703) | Normalized Unicode forms in Activity inbox search so NFC queries match macOS NFD worktree names |
+| [#64300](https://github.com/stablyai/orca/pull/64300) | Rejected empty target flags on `orchestration send` so unset shell variables stop misrouting messages |
+| [#64250](https://github.com/stablyai/orca/pull/64250) | Rejected blank `--prompt` values on `agent launch` so empty variables stop starting idle agents |
+| [#63510](https://github.com/stablyai/orca/pull/63510) | Kept user file symlinks out of the codex startup unshare pass so linked configs aren't clobbered |
+| [#63028](https://github.com/stablyai/orca/pull/63028) | Routed Linear GraphQL and OAuth refresh through the proxy-aware HTTP client |
+| [#62964](https://github.com/stablyai/orca/pull/62964) | Surfaced opencode relay credit exhaustion as a provider failure instead of falsely prompting the user to sign in |
+| [#61897](https://github.com/stablyai/orca/pull/61897) | Made the 2000-unit formatter stderr cap UTF-16 surrogate-safe so emoji/CJK output stops crashing truncation |
+| [#61886](https://github.com/stablyai/orca/pull/61886) | Skipped redundant `chmod` on unchanged hook scripts so reinstalls stop bumping file-integrity timestamps |
+
+</details>
+
+<details>
+<summary>Merged PR log — l0ng-ai/openidea (48)</summary>
+
+| PR | What I fixed |
+|:-:|---|
+| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | Made rendered {@link} targets clickable so doc comments jump straight to the named declaration |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | Repaints carriage-return progress lines even when the overwrite is the same length, fixing stuck console output |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | Stopped classified dependency declarations from pulling whole reactor class directories |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | Stepped line-end annotations past text a fold keeps visible |
@@ -102,52 +162,6 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [#8657](https://github.com/l0ng-ai/openidea/pull/8657) | Prevented global user bindings from hijacking passed-through terminal shortcuts like New Terminal Tab |
 | [#8180](https://github.com/l0ng-ai/openidea/pull/8180) | Made `<os>`-activated Maven profiles show as active in the UI and actually toggle off when disabled |
 | [#8101](https://github.com/l0ng-ai/openidea/pull/8101) | Added a root node to the GitHub pull request changes tree so multi-directory diffs group cleanly |
-
-</details>
-
-<details>
-<summary>Merged PR log — stablyai/orca (38)</summary>
-
-| PR | What I fixed |
-|:-:|---|
-| [#79437](https://github.com/stablyai/orca/pull/79437) | Registered the Gitea URL resolver at orcad startup so WSL/SSH hosts finally use the saved server address |
-| [#79425](https://github.com/stablyai/orca/pull/79425) | Keeps an already-arrived Keychain answer when the event loop stalls past the 3-second timeout instead of failing sign-in |
-| [#77754](https://github.com/stablyai/orca/pull/77754) | Used natural Japanese for "anyway" and window prompts |
-| [#77620](https://github.com/stablyai/orca/pull/77620) | Let worker-release clear a kept-open worker whose process already exited |
-| [#77450](https://github.com/stablyai/orca/pull/77450) | Read the Antigravity workspace usage-limit notice as a usage limit |
-| [#77445](https://github.com/stablyai/orca/pull/77445) | Closed superseded usage-limited runs of mixed-trigger automations |
-| [#76914](https://github.com/stablyai/orca/pull/76914) | Started or cleared a macOS terminal service that launchd never ran |
-| [#76855](https://github.com/stablyai/orca/pull/76855) | Stopped a closing streamed browser tab from quitting the app |
-| [#76507](https://github.com/stablyai/orca/pull/76507) | Said why Copilot usage is cached when `gh` cannot refresh it |
-| [#76352](https://github.com/stablyai/orca/pull/76352) | Showed self-closing HTML tags like `<div />` as text instead of dropping them |
-| [#76338](https://github.com/stablyai/orca/pull/76338) | Listed files written by OMP's write tool in diffs and the Changed files panel |
-| [#76129](https://github.com/stablyai/orca/pull/76129) | Listed manual-only linked skills after auto skills in the fallback index |
-| [#75587](https://github.com/stablyai/orca/pull/75587) | Waited for agents before the `--effort` launch preflight |
-| [#75260](https://github.com/stablyai/orca/pull/75260) | Hid Linked accounts while this host has bots off |
-| [#74866](https://github.com/stablyai/orca/pull/74866) | Marked unreadable viewed images as "Preview unavailable" so deleted files stop looking like a still-loading row |
-| [#74518](https://github.com/stablyai/orca/pull/74518) | Listed open peer questions in side-chat handover notices so Home Chat sees the pending work |
-| [#74380](https://github.com/stablyai/orca/pull/74380) | Left `--plugin-dir` out of `claude auth login` invocations |
-| [#73420](https://github.com/stablyai/orca/pull/73420) | Named each room turn's prompt after its thread title |
-| [#73289](https://github.com/stablyai/orca/pull/73289) | Passed the calling session ID to a Codex bot's own stdio servers |
-| [#71852](https://github.com/stablyai/orca/pull/71852) | Dropped the inherited OAuth token from pinned account launches |
-| [#70422](https://github.com/stablyai/orca/pull/70422) | Preserved open-at-line behavior in Cursor when installed as an extension |
-| [#69936](https://github.com/stablyai/orca/pull/69936) | Translated known effort levels in Agents settings regardless of app language |
-| [#69473](https://github.com/stablyai/orca/pull/69473) | Classified local binary files before hitting the editor's 50 MB text gate |
-| [#69211](https://github.com/stablyai/orca/pull/69211) | Named work items by identity when the title contains no ASCII characters |
-| [#69187](https://github.com/stablyai/orca/pull/69187) | Listed Ruby operator and setter methods in Go to Symbol |
-| [#68761](https://github.com/stablyai/orca/pull/68761) | Honored editable/deletable cell metadata in the ipynb editor, blocking edits on locked cells while keeping them readable |
-| [#68678](https://github.com/stablyai/orca/pull/68678) | Treated a stack of marker-only lines as a quiet bot result |
-| [#67295](https://github.com/stablyai/orca/pull/67295) | Read who asked each Tidy-up turn from the provider's records so memory updates see both sides |
-| [#65774](https://github.com/stablyai/orca/pull/65774) | Matched macOS NFC/NFD byte spellings in the run-target picker so accented paths stop vanishing |
-| [#65715](https://github.com/stablyai/orca/pull/65715) | Sent `ESC d` for Ctrl+Delete in Claude Code panes so it deletes the next word, not one char |
-| [#64703](https://github.com/stablyai/orca/pull/64703) | Normalized Unicode forms in Activity inbox search so NFC queries match macOS NFD worktree names |
-| [#64300](https://github.com/stablyai/orca/pull/64300) | Rejected empty target flags on `orchestration send` so unset shell variables stop misrouting messages |
-| [#64250](https://github.com/stablyai/orca/pull/64250) | Rejected blank `--prompt` values on `agent launch` so empty variables stop starting idle agents |
-| [#63510](https://github.com/stablyai/orca/pull/63510) | Kept user file symlinks out of the codex startup unshare pass so linked configs aren't clobbered |
-| [#63028](https://github.com/stablyai/orca/pull/63028) | Routed Linear GraphQL and OAuth refresh through the proxy-aware HTTP client |
-| [#62964](https://github.com/stablyai/orca/pull/62964) | Surfaced opencode relay credit exhaustion as a provider failure instead of falsely prompting the user to sign in |
-| [#61897](https://github.com/stablyai/orca/pull/61897) | Made the 2000-unit formatter stderr cap UTF-16 surrogate-safe so emoji/CJK output stops crashing truncation |
-| [#61886](https://github.com/stablyai/orca/pull/61886) | Skipped redundant `chmod` on unchanged hook scripts so reinstalls stop bumping file-integrity timestamps |
 
 </details>
 
