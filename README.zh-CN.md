@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**safe-anything**、**cc-switch**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 143 个 PR，明细都在下方索引。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**safe-anything**、**cc-switch**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 157 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,10 +51,70 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — l0ng-ai/openidea（47）</summary>
+<summary>已合并 PR 索引 — stablyai/orca（51）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
+| [#81502](https://github.com/stablyai/orca/pull/81502) | fix(antigravity): drop a remembered bare model once it lists as one grouped selector |
+| [#80869](https://github.com/stablyai/orca/pull/80869) | fix(terminal): start a pane once its sleeping recipe VM is awake |
+| [#80165](https://github.com/stablyai/orca/pull/80165) | 修复 Antigravity 菜单在按 Gemini API key 计费时隐藏已存 Google 账户的问题 |
+| [#79795](https://github.com/stablyai/orca/pull/79795) | 修复机器人群聊打开时停在历史中间的问题，现在直达最新消息并跟随到底 |
+| [#79761](https://github.com/stablyai/orca/pull/79761) | 在弹出窗口设置菜单恢复 Open-as 选项，Agent 仪表盘可切回窗口内显示 |
+| [#79647](https://github.com/stablyai/orca/pull/79647) | 修复 checkpoint 提交误用他人邮箱、导致 GitHub 归错作者的问题 |
+| [#79546](https://github.com/stablyai/orca/pull/79546) | fix(repos): move saved chats to a project re-added after a rename |
+| [#79528](https://github.com/stablyai/orca/pull/79528) | 修复 Windows 下删除工作区半途而废留下幽灵目录的问题，输出截断时重新查询 Git |
+| [#79437](https://github.com/stablyai/orca/pull/79437) | 在 orcad 启动时注册 Gitea 地址解析器，WSL/SSH 主机现在会使用已保存的服务器地址 |
+| [#79425](https://github.com/stablyai/orca/pull/79425) | 修复主线程卡顿超 3 秒时丢弃已返回的钥匙串结果、导致登录误报失败 |
+| [#77754](https://github.com/stablyai/orca/pull/77754) | 「anyway」与窗口提示语改为自然的日语表达 |
+| [#77620](https://github.com/stablyai/orca/pull/77620) | worker-release 可清理进程已退出的 kept-open worker |
+| [#77450](https://github.com/stablyai/orca/pull/77450) | Antigravity 工作区用量提示按用量上限解读 |
+| [#77445](https://github.com/stablyai/orca/pull/77445) | 混合触发自动化中被取代的限量运行自动关闭 |
+| [#76914](https://github.com/stablyai/orca/pull/76914) | launchd 未运行的 macOS 终端服务启动或清理 |
+| [#76855](https://github.com/stablyai/orca/pull/76855) | 关闭流式浏览器标签页不再连带退出应用 |
+| [#76507](https://github.com/stablyai/orca/pull/76507) | gh 无法刷新时说明 Copilot 用量为何是缓存值 |
+| [#76352](https://github.com/stablyai/orca/pull/76352) | `<div />` 等自闭合 HTML 标签按文本显示，不再被吞掉 |
+| [#76338](https://github.com/stablyai/orca/pull/76338) | OMP write 工具写入的文件列入 diff 与 Changed files 面板 |
+| [#76129](https://github.com/stablyai/orca/pull/76129) | 手动专用链接 skill 在回退索引中排在自动 skill 之后 |
+| [#75587](https://github.com/stablyai/orca/pull/75587) | `--effort` 启动预检前先等待 agent 就绪 |
+| [#75260](https://github.com/stablyai/orca/pull/75260) | 本机关闭 bots 时隐藏 Linked accounts |
+| [#74866](https://github.com/stablyai/orca/pull/74866) | 已删除的图片查看行明确显示「Preview unavailable」，不再和加载中状态混淆 |
+| [#74518](https://github.com/stablyai/orca/pull/74518) | 侧聊交接通知列出未回应的机器人提问，Home Chat 不再遗漏待办 |
+| [#74380](https://github.com/stablyai/orca/pull/74380) | 调用 `claude auth login` 时不再附带 `--plugin-dir` 参数 |
+| [#73420](https://github.com/stablyai/orca/pull/73420) | 房间机器人回合的 prompt 改用所属话题标题命名 |
+| [#73289](https://github.com/stablyai/orca/pull/73289) | 向 Codex 机器人自建的 stdio 服务透传调用方会话 ID |
+| [#71852](https://github.com/stablyai/orca/pull/71852) | 固定账号启动时剔除继承下来的 OAuth token |
+| [#70422](https://github.com/stablyai/orca/pull/70422) | Cursor 以扩展方式安装时保留按行号打开文件能力 |
+| [#70102](https://github.com/stablyai/orca/pull/70102) | fix(gitea): keep scanning PR pages past a server-capped page size |
+| [#69936](https://github.com/stablyai/orca/pull/69936) | 无论应用语言如何，在 Agents 设置中正确翻译已知推理强度选项 |
+| [#69542](https://github.com/stablyai/orca/pull/69542) | fix(cli): reject --setup when automations create targets a --bot |
+| [#69473](https://github.com/stablyai/orca/pull/69473) | 在触发编辑器 50 MB 文本阈值前先识别本地二进制文件 |
+| [#69211](https://github.com/stablyai/orca/pull/69211) | 标题不含 ASCII 字符时改按身份标识为工作项命名 |
+| [#69187](https://github.com/stablyai/orca/pull/69187) | 在 Go to Symbol 中列出 Ruby 运算符与 setter 方法 |
+| [#68761](https://github.com/stablyai/orca/pull/68761) | 让 ipynb 编辑器遵守单元格禁编辑/禁删除元数据，锁定项仍可查看 |
+| [#68678](https://github.com/stablyai/orca/pull/68678) | 将多行纯标记输出识别为静默结果 |
+| [#68297](https://github.com/stablyai/orca/pull/68297) | fix(jira): match attachment names across Unicode spellings (NFC/NFD) |
+| [#67961](https://github.com/stablyai/orca/pull/67961) | fix(orchestration): reject a blank --retry-of instead of silently starting a new task |
+| [#67295](https://github.com/stablyai/orca/pull/67295) | 从 provider 记录读取 Tidy-up 回合的提问者，记忆更新不再只看到单边 |
+| [#65774](https://github.com/stablyai/orca/pull/65774) | Run 目标选择器统一 macOS NFC/NFD 字节拼写，带重音路径不再消失 |
+| [#65715](https://github.com/stablyai/orca/pull/65715) | Claude Code 面板中 Ctrl+Delete 改发 `ESC d`，恢复「删除后一个词」而非单字符 |
+| [#64703](https://github.com/stablyai/orca/pull/64703) | 收件箱搜索统一NFC/NFD，修复Mac目录搜不到 |
+| [#64300](https://github.com/stablyai/orca/pull/64300) | 拒绝send命令空目标参数，防空变量静默发错会话 |
+| [#64250](https://github.com/stablyai/orca/pull/64250) | 拒绝launch空白prompt，防拉起空转Agent |
+| [#63510](https://github.com/stablyai/orca/pull/63510) | codex 启动隔离阶段跳过用户自定义文件软链，避免覆盖本地链接配置 |
+| [#63028](https://github.com/stablyai/orca/pull/63028) | 将 Linear GraphQL 与 OAuth 刷新统一走代理感知 HTTP 客户端，修复代理环境下失效 |
+| [#62964](https://github.com/stablyai/orca/pull/62964) | opencode 中继余额不足时按 provider 失败终止，不再误弹重新登录提示 |
+| [#61897](https://github.com/stablyai/orca/pull/61897) | 格式化器 stderr 截断至 2000 单元时做 UTF-16 代理对安全保护，防止含非 BMP 字符时崩溃 |
+| [#61886](https://github.com/stablyai/orca/pull/61886) | 未变hook脚本跳过chmod，避免重装改时间戳触发误报 |
+
+</details>
+
+<details>
+<summary>已合并 PR 索引 — l0ng-ai/openidea（48）</summary>
+
+| PR | 修了什么 |
+|:-:|---|
+| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | 让渲染后的 {@link} 可点击跳转到对应声明 |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | 修复等长  覆写不重绘导致控制台进度行卡住不刷新 |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | 分类依赖声明不再拉动整个 reactor 类目录 |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | 行尾注解定位跳过折叠保留的文本 |
@@ -102,52 +162,6 @@
 | [#8657](https://github.com/l0ng-ai/openidea/pull/8657) | 防止全局快捷键劫持终端透传热键，保住新建终端标签 |
 | [#8180](https://github.com/l0ng-ai/openidea/pull/8180) | 让 `<os>` 条件激活的 Maven profile 在界面正确显示激活态，且支持手动取消勾选 |
 | [#8101](https://github.com/l0ng-ai/openidea/pull/8101) | 为 GitHub PR 变更文件树补上根节点，统一多目录 diff 层级展示 |
-
-</details>
-
-<details>
-<summary>已合并 PR 索引 — stablyai/orca（38）</summary>
-
-| PR | 修了什么 |
-|:-:|---|
-| [#79437](https://github.com/stablyai/orca/pull/79437) | 在 orcad 启动时注册 Gitea 地址解析器，WSL/SSH 主机现在会使用已保存的服务器地址 |
-| [#79425](https://github.com/stablyai/orca/pull/79425) | 修复主线程卡顿超 3 秒时丢弃已返回的钥匙串结果、导致登录误报失败 |
-| [#77754](https://github.com/stablyai/orca/pull/77754) | 「anyway」与窗口提示语改为自然的日语表达 |
-| [#77620](https://github.com/stablyai/orca/pull/77620) | worker-release 可清理进程已退出的 kept-open worker |
-| [#77450](https://github.com/stablyai/orca/pull/77450) | Antigravity 工作区用量提示按用量上限解读 |
-| [#77445](https://github.com/stablyai/orca/pull/77445) | 混合触发自动化中被取代的限量运行自动关闭 |
-| [#76914](https://github.com/stablyai/orca/pull/76914) | launchd 未运行的 macOS 终端服务启动或清理 |
-| [#76855](https://github.com/stablyai/orca/pull/76855) | 关闭流式浏览器标签页不再连带退出应用 |
-| [#76507](https://github.com/stablyai/orca/pull/76507) | gh 无法刷新时说明 Copilot 用量为何是缓存值 |
-| [#76352](https://github.com/stablyai/orca/pull/76352) | `<div />` 等自闭合 HTML 标签按文本显示，不再被吞掉 |
-| [#76338](https://github.com/stablyai/orca/pull/76338) | OMP write 工具写入的文件列入 diff 与 Changed files 面板 |
-| [#76129](https://github.com/stablyai/orca/pull/76129) | 手动专用链接 skill 在回退索引中排在自动 skill 之后 |
-| [#75587](https://github.com/stablyai/orca/pull/75587) | `--effort` 启动预检前先等待 agent 就绪 |
-| [#75260](https://github.com/stablyai/orca/pull/75260) | 本机关闭 bots 时隐藏 Linked accounts |
-| [#74866](https://github.com/stablyai/orca/pull/74866) | 已删除的图片查看行明确显示「Preview unavailable」，不再和加载中状态混淆 |
-| [#74518](https://github.com/stablyai/orca/pull/74518) | 侧聊交接通知列出未回应的机器人提问，Home Chat 不再遗漏待办 |
-| [#74380](https://github.com/stablyai/orca/pull/74380) | 调用 `claude auth login` 时不再附带 `--plugin-dir` 参数 |
-| [#73420](https://github.com/stablyai/orca/pull/73420) | 房间机器人回合的 prompt 改用所属话题标题命名 |
-| [#73289](https://github.com/stablyai/orca/pull/73289) | 向 Codex 机器人自建的 stdio 服务透传调用方会话 ID |
-| [#71852](https://github.com/stablyai/orca/pull/71852) | 固定账号启动时剔除继承下来的 OAuth token |
-| [#70422](https://github.com/stablyai/orca/pull/70422) | Cursor 以扩展方式安装时保留按行号打开文件能力 |
-| [#69936](https://github.com/stablyai/orca/pull/69936) | 无论应用语言如何，在 Agents 设置中正确翻译已知推理强度选项 |
-| [#69473](https://github.com/stablyai/orca/pull/69473) | 在触发编辑器 50 MB 文本阈值前先识别本地二进制文件 |
-| [#69211](https://github.com/stablyai/orca/pull/69211) | 标题不含 ASCII 字符时改按身份标识为工作项命名 |
-| [#69187](https://github.com/stablyai/orca/pull/69187) | 在 Go to Symbol 中列出 Ruby 运算符与 setter 方法 |
-| [#68761](https://github.com/stablyai/orca/pull/68761) | 让 ipynb 编辑器遵守单元格禁编辑/禁删除元数据，锁定项仍可查看 |
-| [#68678](https://github.com/stablyai/orca/pull/68678) | 将多行纯标记输出识别为静默结果 |
-| [#67295](https://github.com/stablyai/orca/pull/67295) | 从 provider 记录读取 Tidy-up 回合的提问者，记忆更新不再只看到单边 |
-| [#65774](https://github.com/stablyai/orca/pull/65774) | Run 目标选择器统一 macOS NFC/NFD 字节拼写，带重音路径不再消失 |
-| [#65715](https://github.com/stablyai/orca/pull/65715) | Claude Code 面板中 Ctrl+Delete 改发 `ESC d`，恢复「删除后一个词」而非单字符 |
-| [#64703](https://github.com/stablyai/orca/pull/64703) | 收件箱搜索统一NFC/NFD，修复Mac目录搜不到 |
-| [#64300](https://github.com/stablyai/orca/pull/64300) | 拒绝send命令空目标参数，防空变量静默发错会话 |
-| [#64250](https://github.com/stablyai/orca/pull/64250) | 拒绝launch空白prompt，防拉起空转Agent |
-| [#63510](https://github.com/stablyai/orca/pull/63510) | codex 启动隔离阶段跳过用户自定义文件软链，避免覆盖本地链接配置 |
-| [#63028](https://github.com/stablyai/orca/pull/63028) | 将 Linear GraphQL 与 OAuth 刷新统一走代理感知 HTTP 客户端，修复代理环境下失效 |
-| [#62964](https://github.com/stablyai/orca/pull/62964) | opencode 中继余额不足时按 provider 失败终止，不再误弹重新登录提示 |
-| [#61897](https://github.com/stablyai/orca/pull/61897) | 格式化器 stderr 截断至 2000 单元时做 UTF-16 代理对安全保护，防止含非 BMP 字符时崩溃 |
-| [#61886](https://github.com/stablyai/orca/pull/61886) | 未变hook脚本跳过chmod，避免重装改时间戳触发误报 |
 
 </details>
 
