@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories — 157 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories — 159 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,12 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (51)</summary>
+<summary>Merged PR log — stablyai/orca (53)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#82336](https://github.com/stablyai/orca/pull/82336) | fix(native-chat): hide Codex automation cards keyed by id as well as automation_id |
+| [#81898](https://github.com/stablyai/orca/pull/81898) | fix(acp): settle idle OpenCode background shells when their process exits |
 | [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
 | [#81502](https://github.com/stablyai/orca/pull/81502) | fix(antigravity): drop a remembered bare model once it lists as one grouped selector |
 | [#80869](https://github.com/stablyai/orca/pull/80869) | fix(terminal): start a pane once its sleeping recipe VM is awake |
