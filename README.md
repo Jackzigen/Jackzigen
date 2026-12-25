@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories (full PR index below; **freefall** currently in review).
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories — 143 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,11 +51,10 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — l0ng-ai/openidea</summary>
+<summary>Merged PR log — l0ng-ai/openidea (47)</summary>
 
 | PR | What I fixed |
 |:-:|---|
-| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | Made rendered {@link} targets clickable so doc comments jump straight to the named declaration |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | Repaints carriage-return progress lines even when the overwrite is the same length, fixing stuck console output |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | Stopped classified dependency declarations from pulling whole reactor class directories |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | Stepped line-end annotations past text a fold keeps visible |
@@ -107,15 +106,10 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — stablyai/orca</summary>
+<summary>Merged PR log — stablyai/orca (38)</summary>
 
 | PR | What I fixed |
 |:-:|---|
-| [#80165](https://github.com/stablyai/orca/pull/80165) | Kept the saved Google account visible in the Antigravity menu even when chats bill a Gemini API key |
-| [#79795](https://github.com/stablyai/orca/pull/79795) | Made bot group chats open at the newest message and stick to the end instead of stopping partway up history |
-| [#79761](https://github.com/stablyai/orca/pull/79761) | Restored the Open-as picker in the pop-out menu so the Agent Dashboard can switch back to in-window |
-| [#79647](https://github.com/stablyai/orca/pull/79647) | Stopped checkpoint commits from carrying a stranger's email so GitHub no longer credits the wrong account |
-| [#79528](https://github.com/stablyai/orca/pull/79528) | Re-asks Git when a worktree listing comes back truncated so Windows deletions finish instead of leaving ghost entries |
 | [#79437](https://github.com/stablyai/orca/pull/79437) | Registered the Gitea URL resolver at orcad startup so WSL/SSH hosts finally use the saved server address |
 | [#79425](https://github.com/stablyai/orca/pull/79425) | Keeps an already-arrived Keychain answer when the event loop stalls past the 3-second timeout instead of failing sign-in |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | Used natural Japanese for "anyway" and window prompts |
@@ -158,7 +152,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — HKUDS/Vibe-Trading</summary>
+<summary>Merged PR log — HKUDS/Vibe-Trading (24)</summary>
 
 | PR | What I fixed |
 |:-:|---|
@@ -190,7 +184,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — other repositories</summary>
+<summary>Merged PR log — other repositories (34)</summary>
 
 | Repo | PR | What I fixed |
 |---|:-:|---|

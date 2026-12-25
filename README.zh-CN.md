@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**safe-anything**、**cc-switch**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库（完整 PR 索引见下文；**freefall** 目前评审中）。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**safe-anything**、**cc-switch**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 143 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,11 +51,10 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — l0ng-ai/openidea</summary>
+<summary>已合并 PR 索引 — l0ng-ai/openidea（47）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
-| [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | 让渲染后的 {@link} 可点击跳转到对应声明 |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | 修复等长  覆写不重绘导致控制台进度行卡住不刷新 |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | 分类依赖声明不再拉动整个 reactor 类目录 |
 | [#12107](https://github.com/l0ng-ai/openidea/pull/12107) | 行尾注解定位跳过折叠保留的文本 |
@@ -107,15 +106,10 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — stablyai/orca</summary>
+<summary>已合并 PR 索引 — stablyai/orca（38）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
-| [#80165](https://github.com/stablyai/orca/pull/80165) | 修复 Antigravity 菜单在按 Gemini API key 计费时隐藏已存 Google 账户的问题 |
-| [#79795](https://github.com/stablyai/orca/pull/79795) | 修复机器人群聊打开时停在历史中间的问题，现在直达最新消息并跟随到底 |
-| [#79761](https://github.com/stablyai/orca/pull/79761) | 在弹出窗口设置菜单恢复 Open-as 选项，Agent 仪表盘可切回窗口内显示 |
-| [#79647](https://github.com/stablyai/orca/pull/79647) | 修复 checkpoint 提交误用他人邮箱、导致 GitHub 归错作者的问题 |
-| [#79528](https://github.com/stablyai/orca/pull/79528) | 修复 Windows 下删除工作区半途而废留下幽灵目录的问题，输出截断时重新查询 Git |
 | [#79437](https://github.com/stablyai/orca/pull/79437) | 在 orcad 启动时注册 Gitea 地址解析器，WSL/SSH 主机现在会使用已保存的服务器地址 |
 | [#79425](https://github.com/stablyai/orca/pull/79425) | 修复主线程卡顿超 3 秒时丢弃已返回的钥匙串结果、导致登录误报失败 |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | 「anyway」与窗口提示语改为自然的日语表达 |
@@ -158,7 +152,7 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — HKUDS/Vibe-Trading</summary>
+<summary>已合并 PR 索引 — HKUDS/Vibe-Trading（24）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
@@ -190,7 +184,7 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — 其他仓库</summary>
+<summary>已合并 PR 索引 — 其他仓库（34）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
