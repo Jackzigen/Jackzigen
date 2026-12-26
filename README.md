@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **safe-anything**, **cc-switch**, **rea**, and **langcore-live2d-studio**, and several other repositories — 159 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 170 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,17 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (53)</summary>
+<summary>Merged PR log — stablyai/orca (62)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#84064](https://github.com/stablyai/orca/pull/84064) | fix(agent-status): keep a Claude turn working while its Stop hooks still run |
+| [#83502](https://github.com/stablyai/orca/pull/83502) | fix(mobile): list only agents the bot's computer can run in bot Settings |
+| [#83396](https://github.com/stablyai/orca/pull/83396) | fix(orchestration): hold mail when a narrow pane wraps the Claude question footer |
+| [#82917](https://github.com/stablyai/orca/pull/82917) | fix(mobile): follow each computer's manual project order in Sessions > Workspaces |
+| [#82892](https://github.com/stablyai/orca/pull/82892) | fix(windows): start the console process list helper in the packaged runtime |
+| [#82642](https://github.com/stablyai/orca/pull/82642) | fix(computer): report missing python3 as an unsupported capability on Linux |
+| [#82496](https://github.com/stablyai/orca/pull/82496) | fix(usage): skip the forced rescan for stale-chat automation runs |
 | [#82336](https://github.com/stablyai/orca/pull/82336) | fix(native-chat): hide Codex automation cards keyed by id as well as automation_id |
 | [#81898](https://github.com/stablyai/orca/pull/81898) | fix(acp): settle idle OpenCode background shells when their process exits |
 | [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
@@ -68,6 +75,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [#79528](https://github.com/stablyai/orca/pull/79528) | Re-asks Git when a worktree listing comes back truncated so Windows deletions finish instead of leaving ghost entries |
 | [#79437](https://github.com/stablyai/orca/pull/79437) | Registered the Gitea URL resolver at orcad startup so WSL/SSH hosts finally use the saved server address |
 | [#79425](https://github.com/stablyai/orca/pull/79425) | Keeps an already-arrived Keychain answer when the event loop stalls past the 3-second timeout instead of failing sign-in |
+| [#79382](https://github.com/stablyai/orca/pull/79382) | fix(terminal): send a worker brief after a permission signal has settled |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | Used natural Japanese for "anyway" and window prompts |
 | [#77620](https://github.com/stablyai/orca/pull/77620) | Let worker-release clear a kept-open worker whose process already exited |
 | [#77450](https://github.com/stablyai/orca/pull/77450) | Read the Antigravity workspace usage-limit notice as a usage limit |
@@ -83,6 +91,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [#74866](https://github.com/stablyai/orca/pull/74866) | Marked unreadable viewed images as "Preview unavailable" so deleted files stop looking like a still-loading row |
 | [#74518](https://github.com/stablyai/orca/pull/74518) | Listed open peer questions in side-chat handover notices so Home Chat sees the pending work |
 | [#74380](https://github.com/stablyai/orca/pull/74380) | Left `--plugin-dir` out of `claude auth login` invocations |
+| [#74166](https://github.com/stablyai/orca/pull/74166) | fix(project-setup): stop imported folders from showing as forks of themselves |
 | [#73420](https://github.com/stablyai/orca/pull/73420) | Named each room turn's prompt after its thread title |
 | [#73289](https://github.com/stablyai/orca/pull/73289) | Passed the calling session ID to a Codex bot's own stdio servers |
 | [#71852](https://github.com/stablyai/orca/pull/71852) | Dropped the inherited OAuth token from pinned account launches |
@@ -112,10 +121,11 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — l0ng-ai/openidea (48)</summary>
+<summary>Merged PR log — l0ng-ai/openidea (49)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#13820](https://github.com/l0ng-ai/openidea/pull/13820) | fix(spell): check only the contents of string literals, not prefix or quotes |
 | [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | Made rendered {@link} targets clickable so doc comments jump straight to the named declaration |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | Repaints carriage-return progress lines even when the overwrite is the same length, fixing stuck console output |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | Stopped classified dependency declarations from pulling whole reactor class directories |
@@ -200,7 +210,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — other repositories (34)</summary>
+<summary>Merged PR log — other repositories (35)</summary>
 
 | Repo | PR | What I fixed |
 |---|:-:|---|
@@ -211,14 +221,15 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2404](https://github.com/erkamyaman/rust-anything/pull/2404) | Kept a print-only effects binding's `after` map immutable during codegen |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2267](https://github.com/erkamyaman/rust-anything/pull/2267) | Named the stale `ANDROID_NDK_HOME` path in doctor output instead of a bare "not a usable NDK" line |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2266](https://github.com/erkamyaman/rust-anything/pull/2266) | Flattened multi-line Codex TOML parse errors onto one line so terminal rows stay readable |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#619](https://github.com/erkamyaman/safe-anything/pull/619) | Refused an unknown `--fail-on` value on `--list-rules` so a CI typo stops passing silently |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | Reported `FastAPI(debug=True)` and `Starlette(debug=True)` constructor switches as `code.debug-enabled` |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | Detected Flask `app.debug` and `app.config` DEBUG flags so unsafe debuggers stop slipping past scans |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | Returned JSON-RPC `-32602` for unknown MCP tools instead of wrapping protocol errors as tool output |
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#11006](https://github.com/farion1231/cc-switch/pull/11006) | fix(codex): sync last configuration_update effort into top-level reasoning before stripping |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | Stopped the openai_responses proxy route from dropping plaintext reasoning content when encrypted_content is present |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10866](https://github.com/farion1231/cc-switch/pull/10866) | Read live openclaw sessions from the per-agent SQLite store |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10699](https://github.com/farion1231/cc-switch/pull/10699) | Accepted `omp`'s fresh-install empty flow providers header |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10650](https://github.com/farion1231/cc-switch/pull/10650) | Kept Codex time reminders out of the system prompt in proxy requests |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#619](https://github.com/erkamyaman/safe-anything/pull/619) | Refused an unknown `--fail-on` value on `--list-rules` so a CI typo stops passing silently |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | Reported `FastAPI(debug=True)` and `Starlette(debug=True)` constructor switches as `code.debug-enabled` |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | Detected Flask `app.debug` and `app.config` DEBUG flags so unsafe debuggers stop slipping past scans |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | Returned JSON-RPC `-32602` for unknown MCP tools instead of wrapping protocol errors as tool output |
 | [rea](https://github.com/morluto/rea) | [#21409](https://github.com/morluto/rea/pull/21409) | Degraded csv/tsv to json in the `--update` refusal answer |
 | [rea](https://github.com/morluto/rea) | [#15422](https://github.com/morluto/rea/pull/15422) | Accepted `inspect_native_exports` Evidence in managed boundary checks so PE/ELF coverage stops degrading to unsupported |
 | [rea](https://github.com/morluto/rea) | [#3023](https://github.com/morluto/rea/pull/3023) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs with env precedence |
