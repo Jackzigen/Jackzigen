@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**safe-anything**、**cc-switch**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 159 个 PR，明细都在下方索引。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 170 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,10 +51,17 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — stablyai/orca（53）</summary>
+<summary>已合并 PR 索引 — stablyai/orca（62）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#84064](https://github.com/stablyai/orca/pull/84064) | fix(agent-status): keep a Claude turn working while its Stop hooks still run |
+| [#83502](https://github.com/stablyai/orca/pull/83502) | fix(mobile): list only agents the bot's computer can run in bot Settings |
+| [#83396](https://github.com/stablyai/orca/pull/83396) | fix(orchestration): hold mail when a narrow pane wraps the Claude question footer |
+| [#82917](https://github.com/stablyai/orca/pull/82917) | fix(mobile): follow each computer's manual project order in Sessions > Workspaces |
+| [#82892](https://github.com/stablyai/orca/pull/82892) | fix(windows): start the console process list helper in the packaged runtime |
+| [#82642](https://github.com/stablyai/orca/pull/82642) | fix(computer): report missing python3 as an unsupported capability on Linux |
+| [#82496](https://github.com/stablyai/orca/pull/82496) | fix(usage): skip the forced rescan for stale-chat automation runs |
 | [#82336](https://github.com/stablyai/orca/pull/82336) | fix(native-chat): hide Codex automation cards keyed by id as well as automation_id |
 | [#81898](https://github.com/stablyai/orca/pull/81898) | fix(acp): settle idle OpenCode background shells when their process exits |
 | [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
@@ -68,6 +75,7 @@
 | [#79528](https://github.com/stablyai/orca/pull/79528) | 修复 Windows 下删除工作区半途而废留下幽灵目录的问题，输出截断时重新查询 Git |
 | [#79437](https://github.com/stablyai/orca/pull/79437) | 在 orcad 启动时注册 Gitea 地址解析器，WSL/SSH 主机现在会使用已保存的服务器地址 |
 | [#79425](https://github.com/stablyai/orca/pull/79425) | 修复主线程卡顿超 3 秒时丢弃已返回的钥匙串结果、导致登录误报失败 |
+| [#79382](https://github.com/stablyai/orca/pull/79382) | fix(terminal): send a worker brief after a permission signal has settled |
 | [#77754](https://github.com/stablyai/orca/pull/77754) | 「anyway」与窗口提示语改为自然的日语表达 |
 | [#77620](https://github.com/stablyai/orca/pull/77620) | worker-release 可清理进程已退出的 kept-open worker |
 | [#77450](https://github.com/stablyai/orca/pull/77450) | Antigravity 工作区用量提示按用量上限解读 |
@@ -83,6 +91,7 @@
 | [#74866](https://github.com/stablyai/orca/pull/74866) | 已删除的图片查看行明确显示「Preview unavailable」，不再和加载中状态混淆 |
 | [#74518](https://github.com/stablyai/orca/pull/74518) | 侧聊交接通知列出未回应的机器人提问，Home Chat 不再遗漏待办 |
 | [#74380](https://github.com/stablyai/orca/pull/74380) | 调用 `claude auth login` 时不再附带 `--plugin-dir` 参数 |
+| [#74166](https://github.com/stablyai/orca/pull/74166) | fix(project-setup): stop imported folders from showing as forks of themselves |
 | [#73420](https://github.com/stablyai/orca/pull/73420) | 房间机器人回合的 prompt 改用所属话题标题命名 |
 | [#73289](https://github.com/stablyai/orca/pull/73289) | 向 Codex 机器人自建的 stdio 服务透传调用方会话 ID |
 | [#71852](https://github.com/stablyai/orca/pull/71852) | 固定账号启动时剔除继承下来的 OAuth token |
@@ -112,10 +121,11 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — l0ng-ai/openidea（48）</summary>
+<summary>已合并 PR 索引 — l0ng-ai/openidea（49）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#13820](https://github.com/l0ng-ai/openidea/pull/13820) | fix(spell): check only the contents of string literals, not prefix or quotes |
 | [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | 让渲染后的 {@link} 可点击跳转到对应声明 |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | 修复等长  覆写不重绘导致控制台进度行卡住不刷新 |
 | [#12223](https://github.com/l0ng-ai/openidea/pull/12223) | 分类依赖声明不再拉动整个 reactor 类目录 |
@@ -200,7 +210,7 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — 其他仓库（34）</summary>
+<summary>已合并 PR 索引 — 其他仓库（35）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
@@ -211,14 +221,15 @@
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2404](https://github.com/erkamyaman/rust-anything/pull/2404) | 代码生成阶段保持仅打印 effects 绑定的 `after` 映射不可变 |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2267](https://github.com/erkamyaman/rust-anything/pull/2267) | doctor 输出点名过期的 `ANDROID_NDK_HOME` 路径，不再只报一句「不可用的 NDK」 |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [#2266](https://github.com/erkamyaman/rust-anything/pull/2266) | Codex TOML 多行解析错误压成单行，终端表格行恢复可读 |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#619](https://github.com/erkamyaman/safe-anything/pull/619) | `--list-rules` 搭配未知 `--fail-on` 值直接报错，CI 手误不再静默通过 |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | `FastAPI(debug=True)` 与 `Starlette(debug=True)` 构造参数纳入 `code.debug-enabled` 检出 |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | 补全Flask两种DEBUG开关检测，不再漏报漏洞 |
-| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | 未知MCP工具返JSON-RPC错误，不伪装工具输出 |
+| [cc-switch](https://github.com/farion1231/cc-switch) | [#11006](https://github.com/farion1231/cc-switch/pull/11006) | fix(codex): sync last configuration_update effort into top-level reasoning before stripping |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10933](https://github.com/farion1231/cc-switch/pull/10933) | 修复代理在带 encrypted_content 时丢弃明文推理内容的问题 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10866](https://github.com/farion1231/cc-switch/pull/10866) | 从 per-agent SQLite 存储读取 openclaw 活跃会话 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10699](https://github.com/farion1231/cc-switch/pull/10699) | 兼容 `omp` 全新安装时的空 flow providers 请求头 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | [#10650](https://github.com/farion1231/cc-switch/pull/10650) | 代理转发时避免将 Codex 时间提醒混入 system prompt |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#619](https://github.com/erkamyaman/safe-anything/pull/619) | `--list-rules` 搭配未知 `--fail-on` 值直接报错，CI 手误不再静默通过 |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | `FastAPI(debug=True)` 与 `Starlette(debug=True)` 构造参数纳入 `code.debug-enabled` 检出 |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | 补全Flask两种DEBUG开关检测，不再漏报漏洞 |
+| [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | 未知MCP工具返JSON-RPC错误，不伪装工具输出 |
 | [rea](https://github.com/morluto/rea) | [#21409](https://github.com/morluto/rea/pull/21409) | `--update` 拒绝应答中对 csv/tsv 降级为 json 建议 |
 | [rea](https://github.com/morluto/rea) | [#15422](https://github.com/morluto/rea/pull/15422) | managed 边界校验接受 `inspect_native_exports` 证据，PE/ELF 覆盖不再误降级为不支持 |
 | [rea](https://github.com/morluto/rea) | [#3023](https://github.com/morluto/rea/pull/3023) | 新增配置持久化Provider设置，CLI与MCP生效 |
