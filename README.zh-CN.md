@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 170 个 PR，明细都在下方索引。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 174 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,10 +51,14 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — stablyai/orca（62）</summary>
+<summary>已合并 PR 索引 — stablyai/orca（66）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#86565](https://github.com/stablyai/orca/pull/86565) | fix(chat): fill the bolt on Fast chips when Fast is on |
+| [#86144](https://github.com/stablyai/orca/pull/86144) | fix(file-search): match Greek names whose sigma ends a word in the files sidebar |
+| [#85928](https://github.com/stablyai/orca/pull/85928) | fix(csv): sort adjacent negative int64 values correctly in the table view |
+| [#85432](https://github.com/stablyai/orca/pull/85432) | fix(agents): open the chat, not another session, from dashboard cards and worker rows |
 | [#84064](https://github.com/stablyai/orca/pull/84064) | fix(agent-status): keep a Claude turn working while its Stop hooks still run |
 | [#83502](https://github.com/stablyai/orca/pull/83502) | fix(mobile): list only agents the bot's computer can run in bot Settings |
 | [#83396](https://github.com/stablyai/orca/pull/83396) | fix(orchestration): hold mail when a narrow pane wraps the Claude question footer |
