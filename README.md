@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 170 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 174 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,14 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (62)</summary>
+<summary>Merged PR log — stablyai/orca (66)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#86565](https://github.com/stablyai/orca/pull/86565) | fix(chat): fill the bolt on Fast chips when Fast is on |
+| [#86144](https://github.com/stablyai/orca/pull/86144) | fix(file-search): match Greek names whose sigma ends a word in the files sidebar |
+| [#85928](https://github.com/stablyai/orca/pull/85928) | fix(csv): sort adjacent negative int64 values correctly in the table view |
+| [#85432](https://github.com/stablyai/orca/pull/85432) | fix(agents): open the chat, not another session, from dashboard cards and worker rows |
 | [#84064](https://github.com/stablyai/orca/pull/84064) | fix(agent-status): keep a Claude turn working while its Stop hooks still run |
 | [#83502](https://github.com/stablyai/orca/pull/83502) | fix(mobile): list only agents the bot's computer can run in bot Settings |
 | [#83396](https://github.com/stablyai/orca/pull/83396) | fix(orchestration): hold mail when a narrow pane wraps the Claude question footer |
