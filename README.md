@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 174 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 179 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,14 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (66)</summary>
+<summary>Merged PR log — stablyai/orca (70)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#87719](https://github.com/stablyai/orca/pull/87719) | fix(bitbucket): resolve the public www.bitbucket.org remote alias in parseBitbucketRepoRef |
+| [#87270](https://github.com/stablyai/orca/pull/87270) | fix(antigravity): let a resumed process re-announce its conversation over a retained ended row |
+| [#87230](https://github.com/stablyai/orca/pull/87230) | fix(shell): allow = in the mailto recipient local part |
+| [#87128](https://github.com/stablyai/orca/pull/87128) | fix(bots): treat blank lines holding spaces as blank in a starter SOUL.md |
 | [#86565](https://github.com/stablyai/orca/pull/86565) | fix(chat): fill the bolt on Fast chips when Fast is on |
 | [#86144](https://github.com/stablyai/orca/pull/86144) | fix(file-search): match Greek names whose sigma ends a word in the files sidebar |
 | [#85928](https://github.com/stablyai/orca/pull/85928) | fix(csv): sort adjacent negative int64 values correctly in the table view |
@@ -214,7 +218,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — other repositories (35)</summary>
+<summary>Merged PR log — other repositories (36)</summary>
 
 | Repo | PR | What I fixed |
 |---|:-:|---|
@@ -241,6 +245,8 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | [#247](https://github.com/Misakago/langcore-live2d-studio/pull/247) | Made the agent driver bridge resilient to stalls and malformed input |
 | [tear](https://github.com/anomalyco/tear) | [#350](https://github.com/anomalyco/tear/pull/350) | Kept the host stack in error failures for easier diagnosis |
 | [tear](https://github.com/anomalyco/tear) | [#184](https://github.com/anomalyco/tear/pull/184) | Read and wrote the property-testing failure db under one store-side call per save so parallel runs stop clobbering it |
+| [linger](https://github.com/simplexai-labs/linger) | [#1926](https://github.com/simplexai-labs/linger/pull/1926) | fix(composio): accept padded base64url when uploading large Gmail drafts |
+| [linger](https://github.com/simplexai-labs/linger) | [#848](https://github.com/simplexai-labs/linger/pull/848) | Added a pre-launch auth check for the selected Pi model so missing keys fail immediately |
 | [iDroid](https://github.com/tiann/iDroid) | [#3874](https://github.com/tiann/iDroid/pull/3874) | Kept pen tablets on the stylus input path |
 | [iDroid](https://github.com/tiann/iDroid) | [#1138](https://github.com/tiann/iDroid/pull/1138) | Answered `thread_get_state` flavor 17 (`ARM_NEON_STATE64`) in the kernel |
 | [bowel](https://github.com/21stware/bowel) | [#461](https://github.com/21stware/bowel/pull/461) | Clarified Linux system-proxy docs to reflect `gsettings` backend detection instead of desktop-name exclusions |
@@ -252,7 +258,6 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [java-analyzer](https://github.com/l0ng-ai/java-analyzer) | [#835](https://github.com/l0ng-ai/java-analyzer/pull/835) | Followed JavaBeans naming when generating accessors |
 | [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | Stopped retrying `invalid_prompt` stream failures |
 | [bla](https://github.com/qybaihe/bla) | [#532](https://github.com/qybaihe/bla/pull/532) | Changed the plugin skill path to `./` so Claude Code installs pass manifest validation |
-| [linger](https://github.com/simplexai-labs/linger) | [#848](https://github.com/simplexai-labs/linger/pull/848) | Added a pre-launch auth check for the selected Pi model so missing keys fail immediately |
 
 </details>
 <!-- merged-blocks:end --><details>
