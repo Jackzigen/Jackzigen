@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 174 个 PR，明细都在下方索引。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 179 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,10 +51,14 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — stablyai/orca（66）</summary>
+<summary>已合并 PR 索引 — stablyai/orca（70）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#87719](https://github.com/stablyai/orca/pull/87719) | fix(bitbucket): resolve the public www.bitbucket.org remote alias in parseBitbucketRepoRef |
+| [#87270](https://github.com/stablyai/orca/pull/87270) | fix(antigravity): let a resumed process re-announce its conversation over a retained ended row |
+| [#87230](https://github.com/stablyai/orca/pull/87230) | fix(shell): allow = in the mailto recipient local part |
+| [#87128](https://github.com/stablyai/orca/pull/87128) | fix(bots): treat blank lines holding spaces as blank in a starter SOUL.md |
 | [#86565](https://github.com/stablyai/orca/pull/86565) | fix(chat): fill the bolt on Fast chips when Fast is on |
 | [#86144](https://github.com/stablyai/orca/pull/86144) | fix(file-search): match Greek names whose sigma ends a word in the files sidebar |
 | [#85928](https://github.com/stablyai/orca/pull/85928) | fix(csv): sort adjacent negative int64 values correctly in the table view |
@@ -214,7 +218,7 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — 其他仓库（35）</summary>
+<summary>已合并 PR 索引 — 其他仓库（36）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
@@ -241,6 +245,8 @@
 | [langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | [#247](https://github.com/Misakago/langcore-live2d-studio/pull/247) | agent driver 桥接对卡死与畸形输入容错 |
 | [tear](https://github.com/anomalyco/tear) | [#350](https://github.com/anomalyco/tear/pull/350) | 错误失败中保留主机堆栈便于诊断 |
 | [tear](https://github.com/anomalyco/tear) | [#184](https://github.com/anomalyco/tear/pull/184) | 属性测试失败库每次保存只做一次 store 层读写，并行运行不再互相覆盖 |
+| [linger](https://github.com/simplexai-labs/linger) | [#1926](https://github.com/simplexai-labs/linger/pull/1926) | fix(composio): accept padded base64url when uploading large Gmail drafts |
+| [linger](https://github.com/simplexai-labs/linger) | [#848](https://github.com/simplexai-labs/linger/pull/848) | 启动前校验所选Pi模型凭证，缺密钥时立即报错不再中途崩 |
 | [iDroid](https://github.com/tiann/iDroid) | [#3874](https://github.com/tiann/iDroid/pull/3874) | 保持数位板设备走手写笔（stylus）输入路径 |
 | [iDroid](https://github.com/tiann/iDroid) | [#1138](https://github.com/tiann/iDroid/pull/1138) | 内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
 | [bowel](https://github.com/21stware/bowel) | [#461](https://github.com/21stware/bowel/pull/461) | 修正Linux代理文档，改按gsettings后端判断 |
@@ -252,7 +258,6 @@
 | [java-analyzer](https://github.com/l0ng-ai/java-analyzer) | [#835](https://github.com/l0ng-ai/java-analyzer/pull/835) | 生成访问器时遵循 JavaBeans 命名 |
 | [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | 遇到 `invalid_prompt` 流式失败时不再重试 |
 | [bla](https://github.com/qybaihe/bla) | [#532](https://github.com/qybaihe/bla/pull/532) | 插件skill路径改./开头，修复Claude安装校验 |
-| [linger](https://github.com/simplexai-labs/linger) | [#848](https://github.com/simplexai-labs/linger/pull/848) | 启动前校验所选Pi模型凭证，缺密钥时立即报错不再中途崩 |
 
 </details>
 <!-- merged-blocks:end --><details>
