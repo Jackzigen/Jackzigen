@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 179 个 PR，明细都在下方索引。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 183 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,10 +51,13 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — stablyai/orca（70）</summary>
+<summary>已合并 PR 索引 — stablyai/orca（74）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#90423](https://github.com/stablyai/orca/pull/90423) | fix(muse): load the model list when an effort entry uses tier |
+| [#90118](https://github.com/stablyai/orca/pull/90118) | fix(sidebar): keep options menu open when picking a card style |
+| [#89232](https://github.com/stablyai/orca/pull/89232) | fix(cursor): show the dashboard's current monthly usage on team-limited accounts |
 | [#87719](https://github.com/stablyai/orca/pull/87719) | fix(bitbucket): resolve the public www.bitbucket.org remote alias in parseBitbucketRepoRef |
 | [#87270](https://github.com/stablyai/orca/pull/87270) | fix(antigravity): let a resumed process re-announce its conversation over a retained ended row |
 | [#87230](https://github.com/stablyai/orca/pull/87230) | fix(shell): allow = in the mailto recipient local part |
@@ -75,6 +78,7 @@
 | [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
 | [#81502](https://github.com/stablyai/orca/pull/81502) | fix(antigravity): drop a remembered bare model once it lists as one grouped selector |
 | [#80869](https://github.com/stablyai/orca/pull/80869) | fix(terminal): start a pane once its sleeping recipe VM is awake |
+| [#80487](https://github.com/stablyai/orca/pull/80487) | fix(bots): read a connected host's bot list again when its read fails |
 | [#80165](https://github.com/stablyai/orca/pull/80165) | 修复 Antigravity 菜单在按 Gemini API key 计费时隐藏已存 Google 账户的问题 |
 | [#79795](https://github.com/stablyai/orca/pull/79795) | 修复机器人群聊打开时停在历史中间的问题，现在直达最新消息并跟随到底 |
 | [#79761](https://github.com/stablyai/orca/pull/79761) | 在弹出窗口设置菜单恢复 Open-as 选项，Agent 仪表盘可切回窗口内显示 |
