@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 179 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 183 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,13 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (70)</summary>
+<summary>Merged PR log — stablyai/orca (74)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#90423](https://github.com/stablyai/orca/pull/90423) | fix(muse): load the model list when an effort entry uses tier |
+| [#90118](https://github.com/stablyai/orca/pull/90118) | fix(sidebar): keep options menu open when picking a card style |
+| [#89232](https://github.com/stablyai/orca/pull/89232) | fix(cursor): show the dashboard's current monthly usage on team-limited accounts |
 | [#87719](https://github.com/stablyai/orca/pull/87719) | fix(bitbucket): resolve the public www.bitbucket.org remote alias in parseBitbucketRepoRef |
 | [#87270](https://github.com/stablyai/orca/pull/87270) | fix(antigravity): let a resumed process re-announce its conversation over a retained ended row |
 | [#87230](https://github.com/stablyai/orca/pull/87230) | fix(shell): allow = in the mailto recipient local part |
@@ -75,6 +78,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [#81843](https://github.com/stablyai/orca/pull/81843) | fix(native-chat): show a background command from its launching tool call when the exact read has none |
 | [#81502](https://github.com/stablyai/orca/pull/81502) | fix(antigravity): drop a remembered bare model once it lists as one grouped selector |
 | [#80869](https://github.com/stablyai/orca/pull/80869) | fix(terminal): start a pane once its sleeping recipe VM is awake |
+| [#80487](https://github.com/stablyai/orca/pull/80487) | fix(bots): read a connected host's bot list again when its read fails |
 | [#80165](https://github.com/stablyai/orca/pull/80165) | Kept the saved Google account visible in the Antigravity menu even when chats bill a Gemini API key |
 | [#79795](https://github.com/stablyai/orca/pull/79795) | Made bot group chats open at the newest message and stick to the end instead of stopping partway up history |
 | [#79761](https://github.com/stablyai/orca/pull/79761) | Restored the Open-as picker in the pop-out menu so the Agent Dashboard can switch back to in-window |
