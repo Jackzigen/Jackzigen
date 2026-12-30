@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 183 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 184 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,11 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (74)</summary>
+<summary>Merged PR log — stablyai/orca (75)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#95253](https://github.com/stablyai/orca/pull/95253) | i18n: translate customCliUnavailable + usage status bar keys in all 10 locales |
 | [#90423](https://github.com/stablyai/orca/pull/90423) | fix(muse): load the model list when an effort entry uses tier |
 | [#90118](https://github.com/stablyai/orca/pull/90118) | fix(sidebar): keep options menu open when picking a card style |
 | [#89232](https://github.com/stablyai/orca/pull/89232) | fix(cursor): show the dashboard's current monthly usage on team-limited accounts |
