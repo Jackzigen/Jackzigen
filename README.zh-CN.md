@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- merged-bullet:begin -->
-- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**rea**、**langcore-live2d-studio** 提交过定向修复及其他多个仓库——目前累计合入 184 个 PR，明细都在下方索引。
+- **开源贡献：** 持续参与 **openidea**、**orca**，曾在 **Vibe-Trading** 连续深耕两个月，并为 **rust-anything**、**cc-switch**、**safe-anything**、**FreeHand**、**rea** 提交过定向修复及其他多个仓库——目前累计合入 190 个 PR，明细都在下方索引。
 <!-- merged-bullet:end -->
 
 我主要向自己正在深耕的领域代码库以及日常依赖的工具提交贡献。因为我本身在构建股票研究 Agent，曾在 `Vibe-Trading`（HKUDS）里连续投入两个月，围绕其数据管道、回测引擎与 Agent 运行时排查并解决问题，并与维护者紧密迭代。其余大多数补丁也遵循同样的原则：要么是日常开发工具里遇到的卡点，要么是绕不过去的 iOS 缺陷。
@@ -51,10 +51,11 @@
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>已合并 PR 索引 — stablyai/orca（75）</summary>
+<summary>已合并 PR 索引 — stablyai/orca（76）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#99560](https://github.com/stablyai/orca/pull/99560) | fix(sidebar): match the working spinner to the agent row on workspace cards |
 | [#95253](https://github.com/stablyai/orca/pull/95253) | i18n: translate customCliUnavailable + usage status bar keys in all 10 locales |
 | [#90423](https://github.com/stablyai/orca/pull/90423) | fix(muse): load the model list when an effort entry uses tier |
 | [#90118](https://github.com/stablyai/orca/pull/90118) | fix(sidebar): keep options menu open when picking a card style |
@@ -134,10 +135,11 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — l0ng-ai/openidea（49）</summary>
+<summary>已合并 PR 索引 — l0ng-ai/openidea（50）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#15909](https://github.com/l0ng-ai/openidea/pull/15909) | fix(agents): keep subagent chip dividers inside their rows on phones |
 | [#13820](https://github.com/l0ng-ai/openidea/pull/13820) | fix(spell): check only the contents of string literals, not prefix or quotes |
 | [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | 让渲染后的 {@link} 可点击跳转到对应声明 |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | 修复等长  覆写不重绘导致控制台进度行卡住不刷新 |
@@ -191,10 +193,11 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — HKUDS/Vibe-Trading（24）</summary>
+<summary>已合并 PR 索引 — HKUDS/Vibe-Trading（25）</summary>
 
 | PR | 修了什么 |
 |:-:|---|
+| [#2632](https://github.com/HKUDS/Vibe-Trading/pull/2632) | fix(channels): keep allow_loopback literal-only and fail closed on empty resolution |
 | [#2192](https://github.com/HKUDS/Vibe-Trading/pull/2192) | 给引自源文档的裸整数补齐来源标签，修复引用溯源漏标未带单位数字的问题 |
 | [#2185](https://github.com/HKUDS/Vibe-Trading/pull/2185) | 放行折行表头下的百分比单元格，避免合法占比被误拦截 |
 | [#2108](https://github.com/HKUDS/Vibe-Trading/pull/2108) | 百分点数值匹配裸声明，修复财报ROE与利润率变动被误删 |
@@ -223,7 +226,7 @@
 </details>
 
 <details>
-<summary>已合并 PR 索引 — 其他仓库（36）</summary>
+<summary>已合并 PR 索引 — 其他仓库（39）</summary>
 
 | 仓库 | PR | 修了什么 |
 |---|:-:|---|
@@ -243,6 +246,9 @@
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | `FastAPI(debug=True)` 与 `Starlette(debug=True)` 构造参数纳入 `code.debug-enabled` 检出 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | 补全Flask两种DEBUG开关检测，不再漏报漏洞 |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | 未知MCP工具返JSON-RPC错误，不伪装工具输出 |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | 遇到 `invalid_prompt` 流式失败时不再重试 |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#549](https://github.com/microsoft/FreeHand/pull/549) | Retry errors reported inside an Anthropic stream |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#542](https://github.com/microsoft/FreeHand/pull/542) | fix(providers): retry an Anthropic stream that ends with zero events |
 | [rea](https://github.com/morluto/rea) | [#21409](https://github.com/morluto/rea/pull/21409) | `--update` 拒绝应答中对 csv/tsv 降级为 json 建议 |
 | [rea](https://github.com/morluto/rea) | [#15422](https://github.com/morluto/rea/pull/15422) | managed 边界校验接受 `inspect_native_exports` 证据，PE/ELF 覆盖不再误降级为不支持 |
 | [rea](https://github.com/morluto/rea) | [#3023](https://github.com/morluto/rea/pull/3023) | 新增配置持久化Provider设置，CLI与MCP生效 |
@@ -255,13 +261,13 @@
 | [iDroid](https://github.com/tiann/iDroid) | [#3874](https://github.com/tiann/iDroid/pull/3874) | 保持数位板设备走手写笔（stylus）输入路径 |
 | [iDroid](https://github.com/tiann/iDroid) | [#1138](https://github.com/tiann/iDroid/pull/1138) | 内核支持响应 `thread_get_state` flavor 17（`ARM_NEON_STATE64`） |
 | [bowel](https://github.com/21stware/bowel) | [#461](https://github.com/21stware/bowel/pull/461) | 修正Linux代理文档，改按gsettings后端判断 |
+| [bob](https://github.com/Bndrwe/bob) | [#346](https://github.com/Bndrwe/bob/pull/346) | glb_shapes: match parts by name when glb_uv split one differently |
 | [pinky](https://github.com/DIYgod/pinky) | [#284](https://github.com/DIYgod/pinky/pull/284) | 断链前先关无障碍，修复iPhone息屏CPU飙90% |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#592](https://github.com/OpenMontageInc/OpenMontage/pull/592) | 去掉videoSrc前缀，修复Remotion渲染报错 |
 | [humanoit](https://github.com/azakhary/humanoit) | [#75](https://github.com/azakhary/humanoit/pull/75) | 服装烘焙失败时向助手报告求解器原因 |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#534](https://github.com/erkamyaman/sleepytoken/pull/534) | 输出目录缺失时明确提示尚未运行过夜间任务 |
 | [phonebox](https://github.com/ersinkoc/phonebox) | [#2252](https://github.com/ersinkoc/phonebox/pull/2252) | 企业账户月消费上限按配额展示 |
 | [java-analyzer](https://github.com/l0ng-ai/java-analyzer) | [#835](https://github.com/l0ng-ai/java-analyzer/pull/835) | 生成访问器时遵循 JavaBeans 命名 |
-| [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | 遇到 `invalid_prompt` 流式失败时不再重试 |
 | [bla](https://github.com/qybaihe/bla) | [#532](https://github.com/qybaihe/bla/pull/532) | 插件skill路径改./开头，修复Claude安装校验 |
 
 </details>
