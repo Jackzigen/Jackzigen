@@ -25,7 +25,7 @@ Before AI agents, I spent 12 years shipping production iOS apps — including te
 ## Open-source contributions
 
 <!-- merged-bullet:begin -->
-- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **rea**, and **langcore-live2d-studio**, and several other repositories — 184 PRs merged so far, all indexed below.
+- **Open-source contributions:** ongoing work in **openidea** and **orca**, a two-month stretch in **Vibe-Trading**, targeted fixes across **rust-anything**, **cc-switch**, **safe-anything**, **FreeHand**, and **rea**, and several other repositories — 190 PRs merged so far, all indexed below.
 <!-- merged-bullet:end -->
 
 I contribute to codebases in domains I actively work in and tools I rely on every day. Because I build stock-research agents myself, I spent two months inside `Vibe-Trading` (HKUDS), working through issues across its data pipeline, backtest engine, and agent runtime in close iteration with the maintainers. Most other patches follow the same pattern: friction in my daily dev tools, or an iOS bug I can't walk past.
@@ -51,10 +51,11 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 
 <!-- merged-blocks:begin -->
 <details>
-<summary>Merged PR log — stablyai/orca (75)</summary>
+<summary>Merged PR log — stablyai/orca (76)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#99560](https://github.com/stablyai/orca/pull/99560) | fix(sidebar): match the working spinner to the agent row on workspace cards |
 | [#95253](https://github.com/stablyai/orca/pull/95253) | i18n: translate customCliUnavailable + usage status bar keys in all 10 locales |
 | [#90423](https://github.com/stablyai/orca/pull/90423) | fix(muse): load the model list when an effort entry uses tier |
 | [#90118](https://github.com/stablyai/orca/pull/90118) | fix(sidebar): keep options menu open when picking a card style |
@@ -134,10 +135,11 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — l0ng-ai/openidea (49)</summary>
+<summary>Merged PR log — l0ng-ai/openidea (50)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#15909](https://github.com/l0ng-ai/openidea/pull/15909) | fix(agents): keep subagent chip dividers inside their rows on phones |
 | [#13820](https://github.com/l0ng-ai/openidea/pull/13820) | fix(spell): check only the contents of string literals, not prefix or quotes |
 | [#13259](https://github.com/l0ng-ai/openidea/pull/13259) | Made rendered {@link} targets clickable so doc comments jump straight to the named declaration |
 | [#12682](https://github.com/l0ng-ai/openidea/pull/12682) | Repaints carriage-return progress lines even when the overwrite is the same length, fixing stuck console output |
@@ -191,10 +193,11 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — HKUDS/Vibe-Trading (24)</summary>
+<summary>Merged PR log — HKUDS/Vibe-Trading (25)</summary>
 
 | PR | What I fixed |
 |:-:|---|
+| [#2632](https://github.com/HKUDS/Vibe-Trading/pull/2632) | fix(channels): keep allow_loopback literal-only and fail closed on empty resolution |
 | [#2192](https://github.com/HKUDS/Vibe-Trading/pull/2192) | Quoted bare integers pulled from read documents with source labels so grounding stops dropping unlabelled numbers |
 | [#2185](https://github.com/HKUDS/Vibe-Trading/pull/2185) | Released wrapped multi-line percentage headers so valid percent cells stop getting redacted as amounts |
 | [#2108](https://github.com/HKUDS/Vibe-Trading/pull/2108) | Matched percentage-point figures to bare declarations so CN margin and ROE moves stop getting redacted |
@@ -223,7 +226,7 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 </details>
 
 <details>
-<summary>Merged PR log — other repositories (36)</summary>
+<summary>Merged PR log — other repositories (39)</summary>
 
 | Repo | PR | What I fixed |
 |---|:-:|---|
@@ -243,6 +246,9 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#525](https://github.com/erkamyaman/safe-anything/pull/525) | Reported `FastAPI(debug=True)` and `Starlette(debug=True)` constructor switches as `code.debug-enabled` |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#349](https://github.com/erkamyaman/safe-anything/pull/349) | Detected Flask `app.debug` and `app.config` DEBUG flags so unsafe debuggers stop slipping past scans |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | [#348](https://github.com/erkamyaman/safe-anything/pull/348) | Returned JSON-RPC `-32602` for unknown MCP tools instead of wrapping protocol errors as tool output |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | Stopped retrying `invalid_prompt` stream failures |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#549](https://github.com/microsoft/FreeHand/pull/549) | Retry errors reported inside an Anthropic stream |
+| [FreeHand](https://github.com/microsoft/FreeHand) | [#542](https://github.com/microsoft/FreeHand/pull/542) | fix(providers): retry an Anthropic stream that ends with zero events |
 | [rea](https://github.com/morluto/rea) | [#21409](https://github.com/morluto/rea/pull/21409) | Degraded csv/tsv to json in the `--update` refusal answer |
 | [rea](https://github.com/morluto/rea) | [#15422](https://github.com/morluto/rea/pull/15422) | Accepted `inspect_native_exports` Evidence in managed boundary checks so PE/ELF coverage stops degrading to unsupported |
 | [rea](https://github.com/morluto/rea) | [#3023](https://github.com/morluto/rea/pull/3023) | Persisted provider settings in `~/.config/rea/rea.json` across CLI and MCP runs with env precedence |
@@ -255,13 +261,13 @@ Additional merged fixes across other repositories—including `rust-anything`, `
 | [iDroid](https://github.com/tiann/iDroid) | [#3874](https://github.com/tiann/iDroid/pull/3874) | Kept pen tablets on the stylus input path |
 | [iDroid](https://github.com/tiann/iDroid) | [#1138](https://github.com/tiann/iDroid/pull/1138) | Answered `thread_get_state` flavor 17 (`ARM_NEON_STATE64`) in the kernel |
 | [bowel](https://github.com/21stware/bowel) | [#461](https://github.com/21stware/bowel/pull/461) | Clarified Linux system-proxy docs to reflect `gsettings` backend detection instead of desktop-name exclusions |
+| [bob](https://github.com/Bndrwe/bob) | [#346](https://github.com/Bndrwe/bob/pull/346) | glb_shapes: match parts by name when glb_uv split one differently |
 | [pinky](https://github.com/DIYgod/pinky) | [#284](https://github.com/DIYgod/pinky/pull/284) | Delivered accessibility-off before dropping the iOS tunnel so idle phones stop pinning CPU at 90% |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#592](https://github.com/OpenMontageInc/OpenMontage/pull/592) | Dropped the `public/` prefix from `videoSrc` so Remotion talking-head caption renders stop throwing TypeError |
 | [humanoit](https://github.com/azakhary/humanoit) | [#75](https://github.com/azakhary/humanoit/pull/75) | Reported the solver reason for failed garment bakes to assistants |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#534](https://github.com/erkamyaman/sleepytoken/pull/534) | Reported that no night has run yet when the output folder is missing |
 | [phonebox](https://github.com/ersinkoc/phonebox) | [#2252](https://github.com/ersinkoc/phonebox/pull/2252) | Showed an Enterprise account's monthly spend limit as quota |
 | [java-analyzer](https://github.com/l0ng-ai/java-analyzer) | [#835](https://github.com/l0ng-ai/java-analyzer/pull/835) | Followed JavaBeans naming when generating accessors |
-| [FreeHand](https://github.com/microsoft/FreeHand) | [#825](https://github.com/microsoft/FreeHand/pull/825) | Stopped retrying `invalid_prompt` stream failures |
 | [bla](https://github.com/qybaihe/bla) | [#532](https://github.com/qybaihe/bla/pull/532) | Changed the plugin skill path to `./` so Claude Code installs pass manifest validation |
 
 </details>
